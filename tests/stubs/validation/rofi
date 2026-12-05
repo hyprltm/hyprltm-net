@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+if [ -n "${ROFI_STDIN_LOG:-}" ] && [ ! -t 0 ]; then
+    cat >> "$ROFI_STDIN_LOG"
+fi
+if [ -f "$ROFI_REPLY_FILE" ]; then
+    cat "$ROFI_REPLY_FILE"
+fi
+exit 0

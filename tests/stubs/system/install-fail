@@ -1,0 +1,3 @@
+#!/bin/sh
+printf '%s\n' "$0 $*" >> "$PROBE_FAILURE_LOG"
+exit 1

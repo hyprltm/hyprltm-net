@@ -1,0 +1,8 @@
+saved|wpa-psk|0|0|yes
+open||0|0|yes
+owe|owe|0|0|yes
+open-none|none|0|0|yes|0
+wep|none|0|0|yes|1
+refused|wpa-psk|0|10|no
+agent|wpa-psk|1|0|yes
+enterprise|wpa-eap|0|0|yes

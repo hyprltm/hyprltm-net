@@ -1,0 +1,10 @@
+Wi-Fi still on is reported for off|disabled|1|0|false|enabled|enabled|missing|disabled|yes|no| Wi-Fi
+Wi-Fi off is not reported|disabled|1|0|false|enabled|disabled|missing|disabled|yes|no|
+no rfkill switch still counts as Wi-Fi on|enabled|1|0|false|missing|enabled|missing|disabled|yes|no|
+a hard blocked Wi-Fi is reported for on|enabled|1|0|false|disabled|enabled|missing|disabled|yes|no| Wi-Fi
+Cellular is reported when it stays on|disabled|0|1|false|enabled|enabled|missing|enabled|no|no| Cellular (WWAN)
+both radios are reported in order|disabled|1|1|false|enabled|enabled|enabled|enabled|no|no| Wi-Fi Cellular (WWAN)
+Bluetooth still on is reported|disabled|0|0|true|enabled|enabled|missing|disabled|yes|no| Bluetooth
+Bluetooth off is not reported|disabled|0|0|true|enabled|enabled|missing|disabled|no|no|
+an off Bluetooth is reported for on|enabled|0|0|true|enabled|enabled|missing|disabled|no|no| Bluetooth
+a silent Bluetooth daemon is reported|disabled|0|0|true|enabled|enabled|missing|disabled|yes|yes| Bluetooth

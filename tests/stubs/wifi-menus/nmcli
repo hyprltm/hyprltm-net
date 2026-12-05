@@ -1,0 +1,50 @@
+#!/usr/bin/env bash
+set -u
+
+work="$HYPRLTM_TEST_WORK"
+printf '%s\n' "$*" >> "$NMCLI_LOG"
+last="${!#}"
+remove_active() {
+    local uuid="$1"
+    grep -vxF -- "$uuid" "$ACTIVE_FILE" > "$ACTIVE_FILE.tmp" 2>/dev/null || true
+    mv -- "$ACTIVE_FILE.tmp" "$ACTIVE_FILE"
+}
+case "$*" in
+    "--colors no --escape yes --terse --fields UUID,TYPE,STATE connection show")
+        awk -F: 'NF >= 3 { print $1":"$2":"$3; next } { print }' "$NMCLI_CONNECTION_ROWS"
+        ;;
+    "-e no -g connection.id connection show uuid "*)
+        grep -F "$last:" "$NMCLI_CONNECTION_ROWS" | head -n 1 | cut -d: -f4-
+        ;;
+    "--colors no --escape no --terse --fields UUID connection show --active")
+        [ "${ACTIVE_QUERY_RC:-0}" -eq 0 ] || exit "$ACTIVE_QUERY_RC"
+        cat "$ACTIVE_FILE"
+        ;;
+    "--get-values connection.autoconnect connection show "*)
+        printf 'yes\n'
+        ;;
+    "--get-values 802-11-wireless.cloned-mac-address connection show "*)
+        printf '%s\n' "${MAC_READBACK:-}"
+        ;;
+    "connection modify "*)
+        [ "${MODIFY_RC:-0}" -eq 0 ] || { printf 'modify failed\n' >&2; exit "$MODIFY_RC"; }
+        ;;
+    "connection delete uuid "*)
+        printf 'connection delete uuid %s\n' "$last" >> "$DELETE_LOG"
+        [ "${DELETE_RC:-0}" -eq 0 ] || exit "$DELETE_RC"
+        remove_active "$last"
+        ;;
+    "connection down uuid "*)
+        printf '%s\n' "$last" >> "$DOWN_LOG"
+        [ "${DOWN_RC:-0}" -eq 0 ] || exit "$DOWN_RC"
+        [ "${DOWN_REMOVES:-no}" != yes ] || remove_active "$last"
+        ;;
+    "connection up uuid "*)
+        printf '%s\n' "$last" >> "$UP_LOG"
+        [ "${UP_RC:-0}" -eq 0 ] || exit "$UP_RC"
+        if [ "${UP_ADDS:-yes}" = yes ]; then
+            grep -qxF -- "$last" "$ACTIVE_FILE" 2>/dev/null || printf '%s\n' "$last" >> "$ACTIVE_FILE"
+        fi
+        ;;
+esac
+exit 0

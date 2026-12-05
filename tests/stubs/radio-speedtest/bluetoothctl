@@ -1,0 +1,10 @@
+#!/bin/sh
+printf '%s\n' "$*" >> "$BT_LOG"
+printf 'bt|%s\n' "$*" >> "$EVENT_LOG"
+[ -z "$BT_SILENT" ] || exit 0
+case "$1" in
+    show) printf 'Controller 00:11:22:33:44:55\n\tPowered: %s\n' "$(cat "$BT_STATE")" ;;
+    power) [ -f "$BT_REFUSE" ] && exit 0
+        case "$2" in on) printf 'yes\n' > "$BT_STATE" ;; off) printf 'no\n' > "$BT_STATE" ;; esac ;;
+esac
+exit 0

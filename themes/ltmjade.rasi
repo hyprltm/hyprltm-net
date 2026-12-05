@@ -1,0 +1,30 @@
+// ltmjade: the LTMJade palette on the standard layout.
+// Select with ROFI_THEME_NAME=ltmjade.
+
+@theme "hyprltm-net"
+
+* {
+    background: rgba(15, 23, 19, 0.94);
+    window-frame: #1f2e27;
+    search-field: #1f2e27;
+    search-field-text: #e2efe6;
+    selected-row: #1f2e27;
+    selected-row-text: #e2efe6;
+    scrollbar-track: #1f2e27;
+    scrollbar-handle: #8aa79a;
+
+    foreground: #e2efe6;
+    prompt: #6fd3a8;
+    placeholder: #8aa79a;
+
+    accent: #b8c46a;
+
+    warning-message: #e8c66a;
+    success-message: #8fdc9a;
+    info-message: #78cfd8;
+    error-message: #ef7d7d;
+
+    message-background: transparent;
+    message-border: #78cfd8;
+    message-text: #78cfd8;
+}

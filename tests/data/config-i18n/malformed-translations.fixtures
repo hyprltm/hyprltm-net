@@ -1,0 +1,7 @@
+bad-missing1missing = failsmissing = names file:line2missing =tr_ok=1\ntr_broken\n
+bad-code1a line of shell code failsa line of shell code is not executed--tr_ok=1\ntouch @PWNED@\n
+bad-key1bad key failsbad key names file:line2bad keytr_ok=1\nBad_Key=2\n
+bad-duplicate1duplicate key failsduplicate key reports the second line2duplicate key tr_duptr_dup=1\ntr_dup=2\n
+crlf0a CRLF file loadsa CRLF file reports nothing--tr_crlf_ok=1\r\n
+bad-internal-cr1a carriage return inside a record failsa carriage return inside a record names file:line1carriage return inside a linetr_cr_internal=a\rb\n
+bom0a byte-order mark loads the filea byte-order mark names file:line1ignoring byte-order mark\xEF\xBB\xBFtr_bom_ok=1\n

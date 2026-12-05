@@ -1,0 +1,7 @@
+ :20:OWE:owe-net:02:00:00:00:01:01OWE is encryptedLOW SEC owe-net (20%)
+ :20:WPA3:sae-net:02:00:00:00:01:02WPA3 is encryptedLOW SEC sae-net (20%)
+ :20:WPA2 WPA3:transition-net:02:00:00:00:01:03a WPA2/WPA3 transition network is encryptedLOW SEC transition-net (20%)
+ :20:WEP:wep-net:02:00:00:00:01:04WEP keeps the open iconLOW OPEN wep-net (20%)
+ :20:WPA2 802.1X:enterprise-net:02:00:00:00:01:05802.1X is encryptedLOW SEC enterprise-net (20%)
+ :20:WPA2:wpa2-net:02:00:00:00:01:06WPA2 is encryptedLOW SEC wpa2-net (20%)
+ :20:--:open-net:02:00:00:00:01:07an open network keeps the open iconLOW OPEN open-net (20%)

@@ -1,0 +1,7 @@
+E	1	the schema version is present	^  "schema": 1,
+E	1	the wifi block reports the interface	^    "interface": "wl0",
+E	1	the wifi block reports the connection	^    "connected": true$
+F	1	the active array holds the connection	"type": "802-11-wireless"
+F	2	a quoted, colon, and backslash name survives	Cafe:Guest \"quoted\" \\ back
+F	1	a device without a connection is null	"connection": null
+E	4	status --json spawns no extra key	^  "(schema|wifi|active|devices)":

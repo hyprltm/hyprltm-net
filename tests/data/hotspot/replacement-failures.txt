@@ -1,0 +1,8 @@
+add|ADD_STATUS=1|yes|Failed to create hotspot. (Error: add failed|0|0|0|-
+uuid|UUID_BY_ID_STATUS=1|yes|Failed to create hotspot.|-|0|0|-
+rename|RENAME_STATUS=1|yes|Failed to create hotspot. (Error: rename failed)|1|0|0|-
+activation|ACTIVATE_STATUS=1|yes|Failed to create hotspot. (Error: activation failed|1|0|0|0
+cleanup|ACTIVATE_STATUS=1 DELETE_NEW_STATUS=1|no|Error: cleanup failed|-|-|-|-
+inactive|CONNECTION_ACTIVE=no|yes|The access point did not come up. The profile was removed.|1|0|-|0
+wrong-mode|CREATED_MODE=infra|yes|Not an access point profile.|1|0|0|-
+mode-query|MODE_QUERY_RC=1|yes|Failed to create hotspot. (N/A)|1|0|0|-

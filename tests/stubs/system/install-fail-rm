@@ -1,0 +1,6 @@
+#!/bin/sh
+for argument do target=$argument; done
+if [ "$target" = "$PROBE_FAIL_PATH" ]; then
+    exit 1
+fi
+exec "$PROBE_REAL_RM" "$@"

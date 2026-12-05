@@ -1,0 +1,17 @@
+# Translation records are data: some prompt keys intentionally end with a space, and blank lines are preserved.
+*.lang whitespace=-blank-at-eol,-blank-at-eof
+
+# Case tables include byte-exact values such as trailing spaces and empty fields.
+# Their whitespace is test data, not a formatting defect.
+*.fixtures whitespace=-blank-at-eol,-blank-at-eof
+
+# A checkout is the program: a CRLF shebang breaks the ./ invocation the README
+# documents, an embedded CR in a translation or config record is rejected, and a
+# CR after an @import name becomes part of the filename the theme chain looks for.
+# Overriding is per attribute, so this does not undo the rule above.
+*.sh text eol=lf
+*.lang text eol=lf
+*.conf.example text eol=lf
+*.rasi text eol=lf
+*.rasi.template text eol=lf
+*.tpl text eol=lf

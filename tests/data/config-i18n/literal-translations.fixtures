@@ -1,0 +1,11 @@
+quotes stay literaltr_literal_quote="it's" and 'quoted'
+a value starting with # is not a commenttr_literal_hash=# not a comment
+only the first = splitstr_literal_equals=a=b=c
+a variable reference is literaltr_literal_variable=${HOME}
+\n decodes to a newlinetr_literal_newline=first\nsecond
+\t is not decodedtr_literal_tab=first\tsecond
+a trailing space is part of the valuetr_literal_trailing=ends with a space 
+dollar expansion is literaltr_literal_dollar=$HOME and $(touch @WORK@)
+command substitution is literal@COMMAND@path
+backticks are literaltr_literal_backtick=`touch @WORK@`
+a semicolon is literaltr_literal_semicolon=; touch @WORK@

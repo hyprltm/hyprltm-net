@@ -1,0 +1,23 @@
+#!/bin/sh
+state="$NM_STATE"
+printf '%s\n' "$*" >> "$state/calls"
+case "$*" in
+    *"device status")
+        [ -f "$state/device-fail" ] && exit 7
+        cat "$state/devices" ;;
+    "--colors no --get-values WIFI general") cat "$state/wifi-sw" ;;
+    "-t -f WIFI-HW,WIFI radio")
+        [ -f "$state/radio-empty" ] && exit 0
+        printf '%s:%s\n' "$(cat "$state/wifi-hw")" "$(cat "$state/wifi-sw")" ;;
+    "radio wifi on")
+        [ -f "$state/refuse" ] && exit 0
+        printf 'enabled\n' > "$state/wifi-sw" ;;
+    "radio wifi off")
+        [ -f "$state/refuse" ] && exit 0
+        printf 'disabled\n' > "$state/wifi-sw" ;;
+    *"connection show --active") cat "$state/active" ;;
+    "-e no -t -f 802-11-wireless.ssid,802-11-wireless.mode connection show "*)
+        [ -f "$state/profile-fields" ] && cat "$state/profile-fields" ;;
+    "-e no -g connection.id connection show "*) printf 'saved-profile\n' ;;
+esac
+exit 0

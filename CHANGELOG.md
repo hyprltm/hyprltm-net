@@ -2,6 +2,51 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v0.6.0] - 2026-12-05
+
+### Added
+- Adds four themes and reworks LTMNight: LTMPaper, LTMAmber, LTMIce, and LTMJade join the existing LTMNight, each selectable through `ROFI_THEME_NAME`
+- Adds wallpaper-generated themes: `ROFI_THEME_NAME=auto` follows matugen, Wallust, or Omarchy output and falls back to the bundled set
+- Adds generated transparency: values 1 through 99 apply one `rgba()` window background to every generated theme and Rofi surface; 100 disables the override
+- Adds a command line: `--help`, `--version`, and `status [--json]` work without Rofi or a display; JSON uses a versioned `schema` key
+- Adds Wi-Fi keyboard actions: Ctrl+Q/R/S/X/O share a QR code, rename, edit a password, forget a connection, and show details; F5 rescans
+- Adds QR sharing for saved profiles: Ctrl+Q builds the payload, sends the password to `qrencode` on standard input, and opens the image in a private runtime directory; open and OWE networks use a `nopass` payload without a secret query
+- Adds VPN details: a read-only view of type, state, autoconnect, routes, and DNS
+- Adds a VPN profile browser for OpenVPN and WireGuard: toggle, autoconnect, rename, and forget work for either type
+- Adds compositor corner radius and a text-only fallback: menus read Hyprland `decoration:rounding`, and every icon is dropped when font coverage is missing
+- Adds WPA3 hotspot support with SAE passphrase rules: any nonempty single-line passphrase is accepted, while WPA2 keeps the 8 to 63 printable ASCII character and 64-hex rules
+- Adds explicit installer source mode: `bash setup.sh --checkout` installs a trusted local tree; a downloaded or piped installer fetches the repository into a private temporary directory
+- Adds a test suite that catches parser, secret, menu, installer-rollback, and release-metadata regressions: changes are checked automatically before release, while the required manual tests still run
+
+### Changed
+- Moves Wi-Fi, WEP, 802.1X, and WireGuard secrets off the command line: activation uses a `0600` passwd-file deleted when `nmcli` returns, and QR images are `0600` inside a `0700` per-run directory
+- Parses configuration and translations as data instead of sourcing them: allowlist parsers reject executable content, the 18 non-English locales ship as `.lang` data beside English, and a missing value falls back to English
+- Reworks the theme system: seven per-surface tokens, environment-first controls, `ROFI_THEME_NAME=auto` by default, one font family in the shared default theme that every bundled theme loads, and a bold-underline match cue
+- Reworks the menu layout: a fixed Available Networks submenu, Cancel-first warnings, one context icon per selection menu, and a documented keyboard path
+- Moves the theme set under `~/.local/share/hyprltm-net/themes`: `~/.config/hyprltm/themes` remains the customization path
+- Stops installing bundled themes into `~/.config/rofi/themes`: the installer leaves that directory alone
+- Records every installed path in a manifest: normal uninstall removes runtime files and retains themes, producer inputs, and configuration; `--purge` removes retained assets after fingerprint verification and reports deletion failures, and a reinstall keeps the configuration record so that verification still works
+- Reworks dependency installation: the installer follows `ID_LIKE` derivatives and installs `rofi` on Arch, Debian, Fedora, and SUSE
+- Requires Rofi 2.0 or later: the installer refuses older versions because Wayland support begins with 2.0
+- Passes SSIDs, profile names, and backend output as menu rows or escaped message text instead of placing them inside Rofi markup: prompts stay literal with markup disabled
+- Asks before destructive actions: active VPN disconnect, managed VPN disconnect, and full Airplane Mode use Cancel-first confirmations
+- Fails command-line status as a whole: a rejected query prints one English stderr error, emits no partial snapshot, and exits 1
+
+### Removed
+- Removes the repository-root theme files: `ltmnight.rasi` and `hyprltm-net.rasi` now live under `themes/`
+- Removes unused active-row and urgent-row styling, and three unused palette tokens: `surface`, `on-surface`, and `shadow`
+
+### Fixed
+- Hardens the installer: a failed install or upgrade restores the previous installation; a per-user `flock` serializes concurrent runs; the completion banner waits for every step
+- Keeps the old hotspot profile until the replacement is active: a failed replacement removes only the new profile, and an inactive activation is reported as a failure
+- Bounds the Airplane Mode Wi-Fi query and checks VPN UUID snapshots before a profile change: a hung radio query and a failed snapshot cannot mislead the action
+- Shows the full captive portal message and names address removals: destructive confirmations carry the warning icon
+- Reads the active WEP transmit key slot instead of always slot 0: a profile with `wep-tx-keyidx` 1 to 3 shares and edits the key it actually uses
+- Keeps a no-selection custom key from rescanning the network list: only F5, Refresh, and state-changing actions rescan
+- Enforces the documented WPA2 printable-ASCII passphrase rule and reports SSID length in octets: a non-ASCII passphrase no longer passes only because its UTF-8 byte count fits
+- Translates the complete startup theme warnings: each locale places the theme name in its own sentence instead of appending an English tail
+- Sets the launcher and uninstaller to `755` and modules, translations, themes, and configuration to `644` under any caller umask: the installed command is executable, and a reinstall repairs a mode changed by hand
+
 ## [v0.5.0] - 2026-06-19
 
 ### Added

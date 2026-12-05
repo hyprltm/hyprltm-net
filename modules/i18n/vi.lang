@@ -1,0 +1,390 @@
+# =============================================================================
+#                               TRANSLATIONS
+# =============================================================================
+
+tr_checking_wifi_status=Đang kiểm tra trạng thái Wi-Fi... Vui lòng chờ.
+tr_checking_radio_states=Đang kiểm tra trạng thái radio...
+tr_scanning_networks=Đang quét các mạng... Vui lòng chờ.
+tr_wifi_scan_invalid=Lần quét Wi-Fi đã bỏ qua dữ liệu mạng không hợp lệ.
+tr_wifi_scan_failed=Quét Wi-Fi thất bại. Kiểm tra NetworkManager có đang chạy không rồi quét lại.
+tr_connecting_to=Đang kết nối tới
+tr_disconnecting_from=Đang ngắt kết nối từ
+tr_please_wait=... Vui lòng chờ.
+tr_disable_message=Tắt Wi-Fi
+tr_enable_message=Bật Wi-Fi
+tr_interface_message=Giao diện:
+tr_known_connections_message=Kết nối đã biết
+tr_available_networks_message=Mạng khả dụng
+tr_available_vpn_profiles_message=Hồ sơ VPN khả dụng
+tr_autoconnect_message=Tự động kết nối
+tr_ipv4_config_message=Cấu hình IPv4
+tr_ipv6_config_message=Cấu hình IPv6
+tr_connection_details_message=Chi tiết kết nối
+tr_ip_addr=Địa chỉ IP
+tr_gateway=Cổng
+tr_signal_strength=Cường độ tín hiệu
+tr_speed=Tốc độ
+tr_frequency=Tần số
+tr_mac_addr=Địa chỉ MAC
+tr_device=Giao diện
+tr_autoip_message=IP tự động
+tr_autodns_message=DNS tự động
+tr_address_message=Địa chỉ
+tr_dns_config_message=Cấu hình DNS
+tr_gateway_message=Cổng:
+tr_forget_message=Quên kết nối
+tr_wireguard_enable_message=Chuyển đổi VPN
+tr_rename_connection_message=Đổi tên kết nối
+tr_hidden_message=Kết nối tới mạng ẩn
+tr_refresh_scan_message=Làm mới quét
+tr_no_configured_vpns=Không có kết nối VPN nào được cấu hình.
+tr_no_saved_connections=Không tìm thấy kết nối đã lưu.
+tr_no_active_connection=Không có kết nối đang hoạt động.
+tr_no_wifi_interface=Không phát hiện giao diện Wi-Fi.
+tr_no_ethernet_device=Không tìm thấy thiết bị Ethernet.
+tr_no_wifi_networks_found=Không tìm thấy mạng Wi-Fi nào.
+tr_hotspot_menu_prompt=Trình quản lý điểm phát sóng
+tr_hotspot_status_label=Điểm phát sóng Wi-Fi
+tr_connect_wired_connection=Kết nối tới mạng có dây:
+tr_manage_wired_connections=Quản lý kết nối có dây
+tr_import_vpn_message=Nhập VPN từ tệp
+tr_import_vpn_prompt=Nhập đường dẫn đầy đủ tới tệp .conf hoặc .ovpn:
+tr_status_message=Trạng thái:
+tr_status_connected_to=Đã kết nối tới
+tr_status_connected=Đã kết nối
+tr_status_disconnected=Đã ngắt kết nối
+
+tr_status_disabled=Đã tắt
+tr_connect_now_message=Kết nối ngay
+tr_disconnect_message=Ngắt kết nối ngay
+tr_notice_import_success_summary=Đã nhập VPN
+tr_notice_import_success_body=Đã nhập kết nối VPN thành công.
+tr_notice_import_error_summary=Lỗi nhập
+tr_notice_import_error_body=Không thể nhập kết nối VPN.
+tr_vpn_import_leftover=Hồ sơ VPN đã nhập vẫn còn sau khi hoàn tác thất bại.
+tr_vpn_import_unidentified=Hồ sơ VPN đã nhập vẫn còn vì không thể xác định UUID mới của hồ sơ.
+tr_notice_file_not_found_body=Không tìm thấy tệp tại đường dẫn đã chỉ định.
+
+tr_airplane_mode_message=Chế độ máy bay
+tr_airplane_on=Chế độ máy bay đã bật
+tr_airplane_off=Chế độ máy bay đã tắt
+
+tr_qrcode_message=Chia sẻ qua mã QR
+tr_qrcode_generating=Đang tạo mã QR...
+tr_qrcode_error=Không thể tạo mã QR. Đã cài qrencode chưa?
+tr_qrcode_no_password=Không thể chia sẻ mạng khi chưa có mật khẩu đã lưu.
+
+tr_hotspot_message=Tạo điểm phát sóng
+tr_hotspot_ssid_prompt=Nhập SSID điểm phát sóng:
+tr_hotspot_password_prompt=Nhập mật khẩu điểm phát sóng (tối thiểu 8 ký tự):
+tr_hotspot_ssid_length=Tên mạng phải có từ 1 đến 32 octet.
+tr_hotspot_password_length=Mật khẩu phải có từ 8 đến 63 ký tự ASCII, hoặc 64 chữ số thập lục phân.
+tr_hotspot_starting=Đang khởi động Hotspot...
+tr_hotspot_stopping=Đang dừng Hotspot...
+tr_hotspot_creating=Đang tạo điểm phát sóng...
+tr_hotspot_success=Đã tạo điểm phát sóng thành công!
+tr_hotspot_error=Không thể tạo điểm phát sóng.
+tr_notice_unknown_vpn_type_body=Loại tệp VPN không xác định. Sử dụng .conf hoặc .ovpn.
+tr_vpn_no_openvpn=Thiếu plugin OpenVPN: hãy cài NetworkManager-openvpn rồi nhập lại tệp.
+
+tr_select_interface_prompt=Chọn giao diện:
+tr_ask_password_prompt=Nhập mật khẩu:
+tr_menu_dns_prompt=Nhập DNS (ví dụ: 8.8.8.8):
+tr_menu_dns_sure_prompt_1=Xóa DNS 
+tr_menu_dns_sure_prompt_2=?
+tr_menu_ip_config_gateway_prompt=Nhập cổng (ví dụ: 192.168.1.1):
+tr_menu_addresses_prompt=Nhập hoặc chọn địa chỉ (ví dụ: 192.168.1.10/24):
+tr_menu_addresses_sure_prompt_1=Xóa địa chỉ 
+tr_menu_addresses_sure_prompt_2=?
+tr_forget_connection_sure_prompt_1=Quên 
+tr_forget_connection_sure_prompt_2=?
+tr_forget_connection_confirm=Có, quên
+tr_failed_forget=Không thể quên kết nối.
+tr_mac_failed=Cài đặt địa chỉ MAC không thay đổi.
+tr_menu_addresses_last_sure=Xóa địa chỉ này sẽ xóa cổng mặc định và chuyển hồ sơ sang địa chỉ tự động:
+tr_menu_ip_auto_clear_sure=Chuyển sang địa chỉ tự động sẽ xóa các địa chỉ hiện tại và cổng mặc định:
+tr_rename_connection_prompt=Nhập tên mới cho kết nối:
+tr_connect_hidden_prompt=Nhập tên mạng ẩn:
+
+tr_notice_connected_summary=Đã kết nối
+tr_notice_disconnected_summary=Đã ngắt kết nối
+tr_notice_error_summary=Lỗi kết nối
+tr_notice_connected_body=Đã kết nối thành công tới
+tr_notice_disconnected_body=Đã ngắt kết nối thành công từ
+tr_notice_error_body=Không thể kết nối tới
+tr_notice_error_disconnect_body=Không thể ngắt kết nối từ
+
+tr_show_password_message=Hiện mật khẩu
+tr_hide_password_message=Ẩn mật khẩu
+tr_confirm_password_message=Xác nhận mật khẩu
+tr_edit_password_message=Sửa mật khẩu
+tr_edit_password_prompt=Nhập mật khẩu mới:
+tr_password_updated_summary=Đã cập nhật mật khẩu
+tr_password_updated_body=Đã cập nhật mật khẩu thành công cho
+tr_password_update_failed_summary=Cập nhật thất bại
+tr_password_update_failed_body=Không thể cập nhật mật khẩu cho
+
+tr_captive_portal_title=Đã phát hiện cổng bắt buộc
+tr_captive_portal_message=Bạn cần đăng nhập vào mạng để truy cập internet.
+tr_open_browser=Mở trang đăng nhập
+
+tr_speedtest_menu=Kiểm tra tốc độ
+tr_speedtest_running=Đang kiểm tra tốc độ kết nối...
+tr_speedtest_error=Kiểm tra tốc độ thất bại (Bạn có đang trực tuyến?)
+tr_speedtest_no_curl=Kiểm tra tốc độ yêu cầu curl. Vui lòng cài đặt curl.
+tr_speedtest_no_ping=Kiểm tra tốc độ yêu cầu ping. Vui lòng cài đặt iputils/ping.
+tr_ping=Ping
+
+# Error dialog
+tr_try_again=Thử lại
+
+# Dialog / window titles
+tr_success=Thành công
+tr_error=Lỗi
+tr_password_actions=Thao tác mật khẩu
+tr_connection_failed=Kết nối thất bại
+
+# Status menu
+tr_active_connection_details=Chi tiết kết nối đang hoạt động
+tr_all_device_status=Trạng thái tất cả thiết bị
+
+# Main menu
+tr_wifi=Wi-Fi
+tr_on=BẬT
+tr_off=TẮT
+tr_open_short=Mở
+tr_secured_short=Bảo mật
+tr_active_short=Hoạt động
+tr_bt_label=Bluetooth
+tr_mobile_label=Di động (WWAN)
+tr_no_modem=Không có modem
+tr_no_adapter=Không có bộ điều hợp
+
+tr_wired=Có dây
+tr_vpn_short=VPN
+tr_saved_connections=Kết nối đã lưu
+tr_status_short=Trạng thái
+
+# Connection profile
+tr_disconnecting=Đang ngắt kết nối...
+tr_disconnected_body=Đã ngắt kết nối từ
+tr_connection_renamed=Kết nối đã được đổi tên.
+tr_failed_rename=Không thể đổi tên kết nối.
+tr_failed_disconnect=Không thể ngắt kết nối.
+tr_mac_randomization=Ngẫu nhiên hóa MAC
+tr_mac_disabled=Đã tắt ngẫu nhiên hóa MAC
+tr_mac_enabled=Đã bật ngẫu nhiên hóa MAC
+
+# Hotspot
+tr_create_hotspot=Tạo điểm phát sóng mới
+tr_manage_saved_hotspots=Quản lý điểm phát sóng đã lưu
+tr_delete_hotspot_profile=Xóa hồ sơ điểm phát sóng
+tr_stop_hotspot=Dừng điểm phát sóng
+tr_enable_hotspot=Bật điểm phát sóng
+tr_hotspot_started=Đã khởi động điểm phát sóng
+tr_hotspot_active=Đang hoạt động:
+tr_failed_start_hotspot=Không thể khởi động điểm phát sóng.
+tr_hotspot_profile_deleted=Đã xóa hồ sơ điểm phát sóng.
+tr_disconnecting_wifi=Đang ngắt kết nối Wi-Fi...
+tr_hotspot_created=Đã tạo điểm phát sóng
+
+# Wired
+tr_connect_wired=Kết nối tới mạng có dây
+
+# IP config prompts
+tr_enter_ip=Nhập địa chỉ IP (ví dụ
+tr_enter_gateway=Nhập cổng (Không bắt buộc, ví dụ
+tr_enter_dns=Nhập máy chủ DNS (Không bắt buộc, ví dụ 8.8.8.8)
+tr_enter_dns_simple=Nhập máy chủ DNS (ví dụ 1.1.1.1)
+
+# QR
+tr_scan_to_connect=Quét để kết nối
+
+# Misc
+tr_proceed=Tiếp tục
+tr_info=Thông tin
+
+# Airplane mode
+tr_enable_wifi=Bật Wi-Fi
+tr_disable_wifi_only=Chỉ tắt Wi-Fi
+tr_full_airplane=Chế độ máy bay đầy đủ
+tr_airplane_options=Tùy chọn chế độ máy bay
+tr_disabling_radios=Đang tắt tất cả các bộ phát sóng...
+tr_enabling_radios=Đang bật tất cả các bộ phát sóng...
+tr_radio_change_failed=Không thể thay đổi các radio này:
+tr_disabling_wifi=Đang tắt Wi-Fi...
+tr_enabling_wifi=Đang bật Wi-Fi...
+tr_wifi_turned_off=Đã tắt Wi-Fi
+tr_wifi_turned_on=Đã bật Wi-Fi
+
+# BT Tether
+tr_bt_is_off=Bluetooth đã tắt
+tr_cancel=Hủy
+tr_manage=Quản lý
+
+# Connection messages
+tr_cancelled_no_password=Đã hủy kết nối. Không có mật khẩu.
+tr_invalid_option=Đã chọn tùy chọn không hợp lệ:
+
+# Startup errors (loaded before core)
+tr_startup_no_rofi=Lỗi: chưa cài đặt rofi. Vui lòng cài đặt để sử dụng tập lệnh này.
+tr_startup_no_nmcli=Lỗi: chưa cài đặt nmcli. Vui lòng cài đặt NetworkManager và nmcli.
+tr_startup_temp_dir=Không thể tạo thư mục tạm.
+tr_startup_bad_theme=Cảnh báo: ROFI_NETWORK_MANAGER_THEME "{value}" không tìm thấy hoặc không đọc được. Quay lại phát hiện tự động.
+tr_warn_missing_rasi=Cảnh báo: không tìm thấy ltmnight.rasi bên cạnh
+tr_warn_missing_rasi_colors=. Màu sắc có thể hiển thị không chính xác.
+
+# Connection error details
+tr_clean_incorrect_pwd=Sai mật khẩu hoặc thiếu thông tin đăng nhập.
+tr_clean_network_not_found=Không tìm thấy mạng. Có thể ngoài phạm vi phủ sóng.
+tr_clean_refused=Kết nối thất bại. Mạng đã từ chối kết nối.
+tr_clean_timeout=Kết nối đã hết thời gian chờ. Mạng quá chậm hoặc không thể truy cập.
+tr_clean_cancelled=Đã hủy thao tác.
+
+tr_gathering_details=Đang thu thập thông tin...
+tr_bt_power_failed=Không thể bật nguồn Bluetooth
+
+tr_warn_no_notification=Không tìm thấy dịch vụ thông báo
+tr_warn_no_notification_desc=Bạn có thể tiếp tục nhưng sẽ không nhận được thông báo trên màn hình.
+tr_saved_hotspots_title=Điểm phát sóng đã lưu
+tr_no_saved_hotspots=Không tìm thấy hồ sơ điểm phát sóng đã lưu.
+tr_hotspot_no_dnsmasq=Thiếu phụ thuộc: 'dnsmasq'\nCần thiết để gán địa chỉ IP (DHCP) cho các thiết bị đã kết nối.\nCài đặt bằng trình quản lý gói của bạn.
+tr_btctl_not_found=không tìm thấy bluetoothctl
+tr_no_saved_wired=Không có kết nối có dây nào đã lưu để kết nối.
+tr_wifi_disconnect_title=Yêu cầu ngắt kết nối Wi-Fi
+tr_hotspot_will_disconnect=Bật điểm phát sóng sẽ ngắt kết nối Wi-Fi hiện tại.\nTiếp tục?
+tr_hotspot_disconnect_msg=Bật điểm phát sóng sẽ ngắt kết nối bạn khỏi mạng Wi-Fi hiện tại.\nThẻ của bạn không thể làm cả hai cùng lúc.
+
+tr_bt_tether_menu=Kết nối qua Bluetooth
+tr_bt_scanning=Đang quét thiết bị Bluetooth...
+tr_bt_no_devices=Không tìm thấy thiết bị Bluetooth.
+tr_bt_no_adapter=Không tìm thấy bộ điều hợp Bluetooth.
+tr_bt_power_on=Bật nguồn Bluetooth
+tr_bt_powering=Đang bật nguồn Bluetooth...
+tr_bt_creating_profile=Đang tạo hồ sơ Bluetooth tether...
+tr_bt_create_failed=Không thể tạo hồ sơ Bluetooth tether
+tr_bt_connect=Kết nối
+tr_bt_pair_connect=Ghép đôi & Kết nối
+tr_bt_rescan=Quét lại
+tr_bt_pairing=Đang ghép đôi...
+tr_bt_pair_failed=Ghép đôi thất bại
+tr_bt_connecting=Đang kết nối...
+tr_bt_select_device=Chọn thiết bị:
+tr_ssid=SSID
+tr_manage_vpn_profiles=Quản lý hồ sơ VPN
+tr_channel_short=K
+tr_not_available=Không khả dụng
+tr_download=Tải xuống
+tr_upload=Tải lên
+tr_disconnect_sure_prompt_1=Ngắt kết nối khỏi 
+tr_disconnect_sure_prompt_2=?
+tr_no_saved_profile=Không có hồ sơ đã lưu cho mạng này. Hãy kết nối một lần để lưu.
+tr_wifi_profile_ambiguous=Có nhiều hồ sơ đã lưu khớp với mạng này. Chọn một hồ sơ từ Kết nối đã lưu.
+tr_8021x_password_prompt=Nhập mật khẩu 802.1X:
+tr_active_connection_details_prompt=Chi tiết kết nối đang hoạt động:
+tr_back=Quay lại
+tr_dismiss=Bỏ qua
+tr_edit_private_key_message=Sửa khóa riêng
+tr_edit_wep_key_message=Sửa khóa WEP
+tr_exit=Thoát
+tr_hotspot_band_2ghz=2,4 GHz
+tr_hotspot_band_5ghz=5 GHz
+tr_hotspot_band_auto=Tự động
+tr_hotspot_band_label=Băng tần:
+tr_hotspot_band_prompt=Chọn băng tần hotspot:
+tr_hotspot_channel_auto=Tự động
+tr_hotspot_channel_invalid=Kênh phải từ 1 đến 14 trên 2,4 GHz hoặc từ 32 đến 177 trên 5 GHz.
+tr_hotspot_channel_label=Kênh:
+tr_hotspot_channel_prompt=Kênh (để trống để tự động):
+tr_hotspot_clients=Thiết bị đã kết nối
+tr_hotspot_clients_failed=Không thể đọc các thiết bị đã kết nối.
+tr_hotspot_clients_none=Không có thiết bị nào kết nối.
+tr_hotspot_no_iw=Cài iw để liệt kê thiết bị đã kết nối.
+tr_hotspot_not_access_point=Không phải hồ sơ điểm truy cập.
+tr_hotspot_not_running=Điểm truy cập không khởi động. Hồ sơ đã bị xóa.
+tr_hotspot_open_warning_msg=Bất kỳ ai ở gần đều có thể tham gia mạng mở và đọc lưu lượng.
+tr_hotspot_open_warning_title=Hotspot mở
+tr_hotspot_password_hint=Mật khẩu không được hiển thị ở đây. Dùng Chia sẻ bằng mã QR để gửi.
+tr_hotspot_security_label=Bảo mật:
+tr_hotspot_security_open=Mạng mở (không mật khẩu)
+tr_hotspot_security_prompt=Chọn bảo mật hotspot:
+tr_hotspot_security_wpa2=WPA2 Cá nhân
+tr_hotspot_security_wpa3=WPA3 Cá nhân
+tr_invalid_dns_server=Nhập địa chỉ IP máy chủ DNS đơn giản, tùy chọn theo sau là # và tên máy chủ.
+tr_invalid_gateway=Nhập địa chỉ cổng mặc định hợp lệ không có độ dài tiền tố.
+tr_invalid_ipv4_address=Nhập địa chỉ IPv4 hợp lệ có độ dài tiền tố, ví dụ 192.168.1.10/24.
+tr_invalid_ipv6_address=Nhập địa chỉ IPv6 hợp lệ có độ dài tiền tố, ví dụ 2001:db8::1/64.
+tr_network_manager_prompt=Trình quản lý mạng:
+tr_ok=OK
+tr_private_key_updated_body=Đã cập nhật khóa riêng thành công cho
+tr_private_key_updated_summary=Đã cập nhật khóa riêng
+tr_private_key_update_failed_body=Không thể cập nhật khóa riêng cho
+tr_private_key_update_failed_summary=Cập nhật khóa riêng thất bại
+tr_qrcode_unsupported=Không thể chia sẻ loại bảo mật mạng này bằng mã QR.
+
+# Stored secret state
+tr_secret_unavailable_title=Bí mật không khả dụng
+tr_secret_refused_auth=NetworkManager yêu cầu xác thực trước khi cấp bí mật này, và phiên này chưa xác thực.\n\nHãy chạy lệnh này trong terminal để xác thực rồi thử lại:\nnmcli --show-secrets connection show
+tr_secret_refused=NetworkManager không cấp bí mật này cho phiên này.
+tr_secret_held_elsewhere=NetworkManager không giữ bản sao của mật khẩu này. Nó được cung cấp bởi keyring của môi trường máy tính hoặc một tác nhân bí mật khác, nên không có gì để mã hóa ở đây.
+tr_remove=Xóa
+tr_saved_connections_menu_prompt=Kết nối đã lưu:
+tr_secret_invalid_character=Không được phép xuống dòng trong giá trị bí mật.
+tr_secret_not_stored=Giá trị bí mật mới chưa được lưu.
+tr_secret_reactivate_body=Lưu giá trị bí mật mới sẽ kích hoạt kết nối một lần. Tiếp tục để cập nhật bí mật cho
+tr_secret_reactivate_hotspot_body=Lưu giá trị bí mật mới sẽ khởi động hoặc khởi động lại hotspot. Tiếp tục để cập nhật bí mật cho
+tr_secret_reactivate_title=Thay thế bí mật đã lưu
+tr_secret_required=Bí mật không được để trống.
+tr_secret_restored=Đã khôi phục bí mật trước đó.
+tr_secret_restore_failed=Không thể khôi phục bí mật trước đó.
+tr_secret_saved_activation_failed=Đã lưu bí mật mới nhưng không thể kích hoạt kết nối bằng nó.
+tr_startup_unknown_theme=Cảnh báo: ROFI_THEME_NAME "{value}". Quay lại bảng màu hyprltm-net đi kèm.
+tr_status_menu_prompt=Trạng thái:
+tr_vpn_autoconnect_label=Tự động kết nối:
+tr_vpn_details_message=Hiển thị chi tiết VPN
+tr_vpn_dns4_label=DNS IPv4:
+tr_vpn_dns6_label=DNS IPv6:
+tr_vpn_menu_prompt=VPN:
+tr_vpn_none=Không có
+tr_vpn_not_active=VPN không hoạt động.
+tr_vpn_routes4_label=Tuyến IPv4:
+tr_vpn_routes6_label=Tuyến IPv6:
+tr_vpn_still_active=VPN vẫn đang hoạt động.
+tr_vpn_type_label=Loại:
+tr_vpn_type_wireguard=WireGuard
+tr_warn_theme_producers=Cảnh báo: có nhiều bảng màu được tạo đã cài đặt; đang dùng {value}. Cũng đã cài đặt: {others}.
+tr_warn_missing_icon_font=Cảnh báo: không có phông chữ đã cài đặt nào bao phủ các glyph biểu tượng. Hãy cài đặt Nerd Font (ví dụ: ttf-jetbrains-mono-nerd) hoặc thay đổi cài đặt icon_*.
+tr_icons_hidden=Biểu tượng bị ẩn: chưa cài Nerd Font.
+tr_wep_key_type_mismatch=Khóa không khớp với loại khóa WEP được lưu trong hồ sơ.
+tr_wep_key_updated_body=Đã cập nhật khóa WEP thành công cho
+tr_wep_key_updated_summary=Đã cập nhật khóa WEP
+tr_wep_key_update_failed_body=Không thể cập nhật khóa WEP cho
+tr_wep_key_update_failed_summary=Cập nhật khóa WEP thất bại
+tr_wifi_anonymous_identity_prompt=Nhập danh tính ẩn danh (tùy chọn):
+tr_wifi_ca_cert_missing=Không tìm thấy chứng chỉ CA:
+tr_wifi_ca_cert_prompt=Nhập đường dẫn chứng chỉ CA (trống cho kho hệ thống):
+tr_wifi_eap_peap=PEAP (MSCHAPv2)
+tr_wifi_eap_ttls_mschapv2=TTLS (MSCHAPv2)
+tr_wifi_eap_ttls_pap=TTLS (PAP)
+tr_wifi_enterprise_prompt=Chọn phương thức EAP:
+tr_wifi_identity_prompt=Nhập danh tính doanh nghiệp:
+tr_wifi_identity_required=Danh tính doanh nghiệp không được để trống.
+tr_wifi_menu_prompt=Wi-Fi:
+tr_wifi_security_enterprise=Doanh nghiệp (802.1X)
+tr_wifi_security_open=Mạng mở (không mật khẩu)
+tr_wifi_security_personal=Mật khẩu WPA2/WPA3
+tr_wifi_security_prompt=Chọn bảo mật mạng:
+tr_wifi_security_sae=Chỉ WPA3 (SAE)
+tr_wifi_security_unsupported=Bảo mật Wi-Fi không được hỗ trợ:
+tr_wifi_security_wep=Khóa WEP (không an toàn)
+tr_wifi_transition_compat=Tương thích (WPA2/WPA3)
+tr_wifi_transition_prompt=Mạng này hỗ trợ WPA2 và WPA3. Chọn chế độ kết nối:
+tr_wifi_transition_sae=Chỉ WPA3 (SAE)
+tr_wifi_wep_key_prompt=Nhập khóa WEP:
+tr_wifi_wep_title=Mạng WEP không an toàn
+tr_wifi_wep_warning=WEP đã lỗi thời và không an toàn. Chỉ tiếp tục nếu không thể nâng cấp mạng.
+tr_wired_menu_prompt=Có dây:
+tr_wireguard_key_invalid=Khóa riêng WireGuard phải là 44 ký tự base64 giải mã thành 32 byte.
+tr_wireguard_private_key_prompt=Nhập khóa riêng WireGuard:
+tr_wpa_psk_invalid=Mật khẩu WPA phải từ 8 đến 63 ký tự ASCII, hoặc 64 chữ số thập lục phân.
+

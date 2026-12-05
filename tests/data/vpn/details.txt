@@ -1,0 +1,4 @@
+office|u-vpn-1|Office VPN|no
+home|u-vpn-2|Home: VPN|no
+wireguard|u-wg-1|Work VPN|no
+active-wireguard|u-wg-1|Work VPN|yes

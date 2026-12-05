@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+printf '%q ' "$@" >> "$SYSTEM_STATS_ARGV_LOG"
+printf '\n' >> "$SYSTEM_STATS_ARGV_LOG"
+case "$*" in
+    *"--config -"*) cat >> "$SYSTEM_STATS_STDIN_LOG" ;;
+esac
+url="${!#}"
+case "$url" in
+    */repos/hyprltm/hyprltm-net) cat "$SYSTEM_STATS_FIXTURES/repository.json" ;;
+    *'?per_page=100&page=1') cat "$SYSTEM_STATS_FIXTURES/stars-first.json" ;;
+    *'?per_page=100&page=2') cat "$SYSTEM_STATS_FIXTURES/stars-empty.json" ;;
+    *)
+        printf 'stub curl: unexpected url %s\n' "$url" >&2
+        exit 22
+        ;;
+esac

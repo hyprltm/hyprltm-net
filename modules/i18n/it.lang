@@ -1,0 +1,390 @@
+# =============================================================================
+#                               TRADUZIONI
+# =============================================================================
+
+tr_checking_wifi_status=Controllo stato Wi-Fi... Attendere prego.
+tr_checking_radio_states=Controllo stato radio...
+tr_scanning_networks=Scansione reti... Attendere prego.
+tr_wifi_scan_invalid=La scansione Wi-Fi ha ignorato dati di rete non validi.
+tr_wifi_scan_failed=Scansione Wi-Fi non riuscita. Verifica che NetworkManager sia in esecuzione, poi ripeti la scansione.
+tr_connecting_to=Connessione a
+tr_disconnecting_from=Disconnessione da
+tr_please_wait=... Attendere prego.
+tr_disable_message=Disattiva Wi-Fi
+tr_enable_message=Attiva Wi-Fi
+tr_interface_message=Interfaccia:
+tr_known_connections_message=Connessioni note
+tr_available_networks_message=Reti disponibili
+tr_available_vpn_profiles_message=Profili VPN disponibili
+tr_autoconnect_message=Connessione automatica
+tr_ipv4_config_message=Configurazione IPv4
+tr_ipv6_config_message=Configurazione IPv6
+tr_connection_details_message=Dettagli connessione
+tr_ip_addr=Indirizzo IP
+tr_gateway=Gateway
+tr_signal_strength=Potenza segnale
+tr_speed=Velocità collegamento
+tr_frequency=Frequenza
+tr_mac_addr=Indirizzo MAC
+tr_device=Interfaccia
+tr_autoip_message=IP automatico
+tr_autodns_message=DNS automatico
+tr_address_message=Indirizzi
+tr_dns_config_message=Configurazione DNS
+tr_gateway_message=Gateway:
+tr_forget_message=Dimentica connessione
+tr_wireguard_enable_message=Attiva/Disattiva VPN
+tr_rename_connection_message=Rinomina connessione
+tr_hidden_message=Connetti a rete nascosta
+tr_refresh_scan_message=Aggiorna scansione
+tr_no_configured_vpns=Nessuna connessione VPN configurata.
+tr_no_saved_connections=Nessuna connessione salvata trovata.
+tr_no_active_connection=Nessuna connessione attiva.
+tr_no_wifi_interface=Nessuna interfaccia Wi-Fi rilevata.
+tr_no_ethernet_device=Nessun dispositivo Ethernet trovato.
+tr_no_wifi_networks_found=Nessuna rete Wi-Fi trovata.
+tr_hotspot_menu_prompt=Gestione hotspot
+tr_hotspot_status_label=Hotspot Wi-Fi
+tr_connect_wired_connection=Connetti a connessione cablata:
+tr_manage_wired_connections=Gestisci connessioni cablate
+tr_import_vpn_message=Importa VPN da file
+tr_import_vpn_prompt=Inserisci percorso completo del file .conf o .ovpn:
+tr_status_message=Stato:
+tr_status_connected_to=Connesso a
+tr_status_connected=Connesso
+tr_status_disconnected=Disconnesso
+
+tr_status_disabled=Disabilitato
+tr_connect_now_message=Connetti ora
+tr_disconnect_message=Disconnetti ora
+tr_notice_import_success_summary=VPN importata
+tr_notice_import_success_body=Connessione VPN importata con successo.
+tr_notice_import_error_summary=Errore importazione
+tr_notice_import_error_body=Impossibile importare la connessione VPN.
+tr_vpn_import_leftover=Il profilo VPN importato rimane dopo il fallimento del rollback.
+tr_vpn_import_unidentified=Il profilo VPN importato rimane perché non è stato possibile identificarne il nuovo UUID.
+tr_notice_file_not_found_body=File non trovato nel percorso specificato.
+
+tr_airplane_mode_message=Modalità aereo
+tr_airplane_on=Modalità aereo attivata
+tr_airplane_off=Modalità aereo disattivata
+
+tr_qrcode_message=Condividi tramite QR Code
+tr_qrcode_generating=Generazione QR Code...
+tr_qrcode_error=Impossibile generare il QR code. qrencode è installato?
+tr_qrcode_no_password=Impossibile condividere la rete senza password salvata.
+
+tr_hotspot_message=Crea hotspot
+tr_hotspot_ssid_prompt=Inserisci SSID hotspot:
+tr_hotspot_password_prompt=Inserisci password hotspot (min 8 caratteri):
+tr_hotspot_ssid_length=Il nome della rete deve essere di 1-32 ottetti.
+tr_hotspot_password_length=La password deve essere di 8-63 caratteri ASCII, oppure 64 cifre esadecimali.
+tr_hotspot_starting=Avvio hotspot...
+tr_hotspot_stopping=Arresto hotspot...
+tr_hotspot_creating=Creazione hotspot...
+tr_hotspot_success=Hotspot creato con successo!
+tr_hotspot_error=Creazione hotspot fallita.
+tr_notice_unknown_vpn_type_body=Tipo file VPN sconosciuto. Usa .conf o .ovpn.
+tr_vpn_no_openvpn=Plugin OpenVPN mancante: installa NetworkManager-openvpn e importa di nuovo il file.
+
+tr_select_interface_prompt=Seleziona interfaccia:
+tr_ask_password_prompt=Inserisci password:
+tr_menu_dns_prompt=Inserisci DNS (es., 8.8.8.8):
+tr_menu_dns_sure_prompt_1=Rimuovi DNS 
+tr_menu_dns_sure_prompt_2=?
+tr_menu_ip_config_gateway_prompt=Inserisci gateway (es., 192.168.1.1):
+tr_menu_addresses_prompt=Digita o seleziona indirizzo (es., 192.168.1.10/24):
+tr_menu_addresses_sure_prompt_1=Rimuovi indirizzo 
+tr_menu_addresses_sure_prompt_2=?
+tr_forget_connection_sure_prompt_1=Dimentica 
+tr_forget_connection_sure_prompt_2=?
+tr_forget_connection_confirm=Sì, dimentica
+tr_failed_forget=Impossibile dimenticare la connessione.
+tr_mac_failed=L'impostazione dell'indirizzo MAC non è cambiata.
+tr_menu_addresses_last_sure=Rimuovere questo indirizzo cancella il gateway e passa il profilo all'indirizzamento automatico:
+tr_menu_ip_auto_clear_sure=Passare all'indirizzamento automatico cancella gli indirizzi correnti e il gateway:
+tr_rename_connection_prompt=Inserisci nuovo nome per la connessione:
+tr_connect_hidden_prompt=Inserisci nome rete nascosta:
+
+tr_notice_connected_summary=Connesso
+tr_notice_disconnected_summary=Disconnesso
+tr_notice_error_summary=Errore di connessione
+tr_notice_connected_body=Connesso con successo a
+tr_notice_disconnected_body=Disconnesso con successo da
+tr_notice_error_body=Connessione fallita a
+tr_notice_error_disconnect_body=Disconnessione fallita da
+
+tr_show_password_message=Mostra password
+tr_hide_password_message=Nascondi password
+tr_confirm_password_message=Conferma password
+tr_edit_password_message=Modifica password
+tr_edit_password_prompt=Inserisci nuova password:
+tr_password_updated_summary=Password aggiornata
+tr_password_updated_body=Password aggiornata con successo per
+tr_password_update_failed_summary=Aggiornamento fallito
+tr_password_update_failed_body=Aggiornamento password fallito per
+
+tr_captive_portal_title=Portale captive rilevato
+tr_captive_portal_message=Devi accedere alla rete per ottenere accesso a internet.
+tr_open_browser=Apri pagina di login
+
+tr_speedtest_menu=Test velocità
+tr_speedtest_running=Test velocità connessione...
+tr_speedtest_error=Test velocità fallito (Sei online?)
+tr_speedtest_no_curl=Il test di velocità richiede curl. Installa curl.
+tr_speedtest_no_ping=Il test di velocità richiede ping. Installa iputils/ping.
+tr_ping=Ping
+
+# Finestra di dialogo errori
+tr_try_again=Riprova
+
+# Titoli finestre / dialoghi
+tr_success=Operazione riuscita
+tr_error=Errore
+tr_password_actions=Azioni password
+tr_connection_failed=Connessione fallita
+
+# Menu stato
+tr_active_connection_details=Dettagli connessione attiva
+tr_all_device_status=Stato tutti i dispositivi
+
+# Menu principale
+tr_wifi=Wi-Fi
+tr_on=ON
+tr_off=OFF
+tr_open_short=Aperta
+tr_secured_short=Protetta
+tr_active_short=Attiva
+tr_bt_label=Bluetooth
+tr_mobile_label=Cellulare (WWAN)
+tr_no_modem=Nessun modem
+tr_no_adapter=Nessun adattatore
+
+tr_wired=Cablato
+tr_vpn_short=VPN
+tr_saved_connections=Connessioni salvate
+tr_status_short=Stato
+
+# Profilo connessione
+tr_disconnecting=Disconnessione...
+tr_disconnected_body=Disconnesso da
+tr_connection_renamed=Connessione rinominata.
+tr_failed_rename=Rinomina connessione fallita.
+tr_failed_disconnect=Disconnessione fallita.
+tr_mac_randomization=Randomizzazione MAC
+tr_mac_disabled=Randomizzazione MAC disattivata
+tr_mac_enabled=Randomizzazione MAC attivata
+
+# Hotspot
+tr_create_hotspot=Crea nuovo hotspot
+tr_manage_saved_hotspots=Gestisci hotspot salvati
+tr_delete_hotspot_profile=Elimina profilo hotspot
+tr_stop_hotspot=Arresta hotspot
+tr_enable_hotspot=Attiva hotspot
+tr_hotspot_started=Hotspot avviato
+tr_hotspot_active=Attivo:
+tr_failed_start_hotspot=Avvio hotspot fallito.
+tr_hotspot_profile_deleted=Profilo hotspot eliminato.
+tr_disconnecting_wifi=Disconnessione Wi-Fi...
+tr_hotspot_created=Hotspot creato
+
+# Cablato
+tr_connect_wired=Connetti a connessione cablata
+
+# Richieste configurazione IP
+tr_enter_ip=Inserisci indirizzo IP (es.
+tr_enter_gateway=Inserisci gateway (opzionale, es.
+tr_enter_dns=Inserisci server DNS (opzionale, es. 8.8.8.8)
+tr_enter_dns_simple=Inserisci server DNS (es. 1.1.1.1)
+
+# QR
+tr_scan_to_connect=Scansiona per connetterti
+
+# Varie
+tr_proceed=Procedi
+tr_info=Informazioni
+
+# Modalità aereo
+tr_enable_wifi=Attiva Wi-Fi
+tr_disable_wifi_only=Disattiva solo Wi-Fi
+tr_full_airplane=Modalità aereo completa
+tr_airplane_options=Opzioni modalità aereo
+tr_disabling_radios=Disattivazione tutte le radio...
+tr_enabling_radios=Attivazione tutte le radio...
+tr_radio_change_failed=Impossibile modificare queste radio:
+tr_disabling_wifi=Disattivazione Wi-Fi...
+tr_enabling_wifi=Attivazione Wi-Fi...
+tr_wifi_turned_off=Wi-Fi disattivato
+tr_wifi_turned_on=Wi-Fi attivato
+
+# BT Tether
+tr_bt_is_off=Bluetooth è spento
+tr_cancel=Annulla
+tr_manage=Gestisci
+
+# Messaggi connessione
+tr_cancelled_no_password=Connessione annullata. Nessuna password fornita.
+tr_invalid_option=Opzione non valida selezionata:
+
+# Errori all'avvio (caricati prima del core)
+tr_startup_no_rofi=Errore: rofi non è installato. Installalo per usare questo script.
+tr_startup_no_nmcli=Errore: nmcli non è installato. Installa NetworkManager e nmcli.
+tr_startup_temp_dir=Impossibile creare una directory temporanea.
+tr_startup_bad_theme=Avviso: ROFI_NETWORK_MANAGER_THEME "{value}" non trovato o non leggibile. Si torna al rilevamento automatico.
+tr_warn_missing_rasi=Attenzione: ltmnight.rasi non trovato accanto a
+tr_warn_missing_rasi_colors=. I colori potrebbero non essere visualizzati correttamente.
+
+# Dettagli errori connessione
+tr_clean_incorrect_pwd=Password errata o credenziali mancanti.
+tr_clean_network_not_found=Rete non trovata. Potrebbe essere fuori portata.
+tr_clean_refused=Connessione fallita. La rete ha rifiutato la connessione.
+tr_clean_timeout=Tempo scaduto. La rete è troppo lenta o irraggiungibile.
+tr_clean_cancelled=Operazione annullata.
+
+tr_gathering_details=Raccolta dettagli...
+tr_bt_power_failed=Accensione Bluetooth fallita
+
+tr_warn_no_notification=Nessun servizio notifiche trovato
+tr_warn_no_notification_desc=Puoi continuare, ma non riceverai notifiche desktop.
+tr_saved_hotspots_title=Hotspot salvati
+tr_no_saved_hotspots=Nessun profilo hotspot salvato trovato.
+tr_hotspot_no_dnsmasq=Dipendenza mancante: 'dnsmasq'\nNecessario per assegnare indirizzi IP (DHCP) ai dispositivi connessi.\nInstallalo con il tuo gestore di pacchetti.
+tr_btctl_not_found=bluetoothctl non trovato
+tr_no_saved_wired=Nessuna connessione cablata salvata a cui connettersi.
+tr_wifi_disconnect_title=Disconnessione Wi-Fi necessaria
+tr_hotspot_will_disconnect=L'avvio dell'hotspot disconnetterà il Wi-Fi attuale.\nProcedere?
+tr_hotspot_disconnect_msg=L'avvio dell'hotspot ti disconnetterà dalla rete Wi-Fi attuale.\nLa scheda non può fare entrambe le cose contemporaneamente.
+
+tr_bt_tether_menu=Connetti tramite Bluetooth
+tr_bt_scanning=Scansione dispositivi Bluetooth...
+tr_bt_no_devices=Nessun dispositivo Bluetooth trovato.
+tr_bt_no_adapter=Nessun adattatore Bluetooth trovato.
+tr_bt_power_on=Accendi Bluetooth
+tr_bt_powering=Accensione Bluetooth...
+tr_bt_creating_profile=Creazione profilo tether Bluetooth...
+tr_bt_create_failed=Creazione profilo tether Bluetooth fallita
+tr_bt_connect=Connetti
+tr_bt_pair_connect=Associa & Connetti
+tr_bt_rescan=Riscansiona
+tr_bt_pairing=Associazione...
+tr_bt_pair_failed=Associazione fallita
+tr_bt_connecting=Connessione...
+tr_bt_select_device=Seleziona dispositivo:
+tr_ssid=SSID
+tr_manage_vpn_profiles=Gestisci profili VPN
+tr_channel_short=C
+tr_not_available=Non disponibile
+tr_download=Download
+tr_upload=Upload
+tr_disconnect_sure_prompt_1=Disconnetti da 
+tr_disconnect_sure_prompt_2=?
+tr_no_saved_profile=Nessun profilo salvato per questa rete. Connettiti una volta per salvarlo.
+tr_wifi_profile_ambiguous=Più profili salvati corrispondono a questa rete. Scegline uno nella sezione Connessioni salvate.
+tr_8021x_password_prompt=Inserisci la password 802.1X:
+tr_active_connection_details_prompt=Dettagli connessione attiva:
+tr_back=Indietro
+tr_dismiss=Ignora
+tr_edit_private_key_message=Modifica chiave privata
+tr_edit_wep_key_message=Modifica chiave WEP
+tr_exit=Esci
+tr_hotspot_band_2ghz=2,4 GHz
+tr_hotspot_band_5ghz=5 GHz
+tr_hotspot_band_auto=Automatica
+tr_hotspot_band_label=Banda:
+tr_hotspot_band_prompt=Seleziona la banda dell'hotspot:
+tr_hotspot_channel_auto=Automatico
+tr_hotspot_channel_invalid=Il canale deve essere tra 1 e 14 su 2,4 GHz o tra 32 e 177 su 5 GHz.
+tr_hotspot_channel_label=Canale:
+tr_hotspot_channel_prompt=Canale (vuoto per automatico):
+tr_hotspot_clients=Dispositivi connessi
+tr_hotspot_clients_failed=Impossibile leggere i dispositivi connessi.
+tr_hotspot_clients_none=Nessun dispositivo connesso.
+tr_hotspot_no_iw=Installa iw per elencare i dispositivi connessi.
+tr_hotspot_not_access_point=Non è un profilo access point.
+tr_hotspot_not_running=L'access point non si è avviato. Il profilo è stato rimosso.
+tr_hotspot_open_warning_msg=Chiunque nelle vicinanze può unirsi a una rete aperta e leggerne il traffico.
+tr_hotspot_open_warning_title=Hotspot aperto
+tr_hotspot_password_hint=La password non è mostrata qui. Usa Condividi tramite QR code per distribuirla.
+tr_hotspot_security_label=Sicurezza:
+tr_hotspot_security_open=Rete aperta (nessuna password)
+tr_hotspot_security_prompt=Seleziona la sicurezza dell'hotspot:
+tr_hotspot_security_wpa2=WPA2 Personal
+tr_hotspot_security_wpa3=WPA3 Personal
+tr_invalid_dns_server=Inserisci un indirizzo IP del server DNS semplice, facoltativamente seguito da # e da un nome server.
+tr_invalid_gateway=Inserisci un indirizzo gateway valido senza lunghezza del prefisso.
+tr_invalid_ipv4_address=Inserisci un indirizzo IPv4 valido con lunghezza del prefisso, ad esempio 192.168.1.10/24.
+tr_invalid_ipv6_address=Inserisci un indirizzo IPv6 valido con lunghezza del prefisso, ad esempio 2001:db8::1/64.
+tr_network_manager_prompt=Gestore rete:
+tr_ok=OK
+tr_private_key_updated_body=Chiave privata aggiornata correttamente per
+tr_private_key_updated_summary=Chiave privata aggiornata
+tr_private_key_update_failed_body=Impossibile aggiornare la chiave privata per
+tr_private_key_update_failed_summary=Aggiornamento chiave privata non riuscito
+tr_qrcode_unsupported=Questo tipo di sicurezza di rete non può essere condiviso con un codice QR.
+
+# Stored secret state
+tr_secret_unavailable_title=Segreto non disponibile
+tr_secret_refused_auth=NetworkManager richiede l'autenticazione prima di rilasciare questo segreto, e questa sessione non l'ha fornita.\n\nEsegui questo comando in un terminale per autenticarti, poi riprova:\nnmcli --show-secrets connection show
+tr_secret_refused=NetworkManager non ha rilasciato questo segreto a questa sessione.
+tr_secret_held_elsewhere=NetworkManager non conserva alcuna copia di questa password. La fornisce il portachiavi del desktop o un altro agente di segreti, quindi qui non c'è nulla da codificare.
+tr_remove=Rimuovi
+tr_saved_connections_menu_prompt=Connessioni salvate:
+tr_secret_invalid_character=Un'interruzione di riga non è consentita in un segreto.
+tr_secret_not_stored=Il nuovo segreto non è stato salvato.
+tr_secret_reactivate_body=Salvare un nuovo segreto attiva la connessione una volta. Continua per aggiornare il segreto di
+tr_secret_reactivate_hotspot_body=Salvare un nuovo segreto avvia o riavvia l'hotspot. Continua per aggiornare il segreto di
+tr_secret_reactivate_title=Sostituisci segreto salvato
+tr_secret_required=Il segreto non può essere vuoto.
+tr_secret_restored=Il segreto precedente è stato ripristinato.
+tr_secret_restore_failed=Impossibile ripristinare il segreto precedente.
+tr_secret_saved_activation_failed=Il nuovo segreto è stato salvato, ma non è stato possibile attivare la connessione con esso.
+tr_startup_unknown_theme=Avviso: ROFI_THEME_NAME "{value}". Si torna alla palette hyprltm-net inclusa.
+tr_status_menu_prompt=Stato:
+tr_vpn_autoconnect_label=Connessione automatica:
+tr_vpn_details_message=Mostra dettagli VPN
+tr_vpn_dns4_label=DNS IPv4:
+tr_vpn_dns6_label=DNS IPv6:
+tr_vpn_menu_prompt=VPN:
+tr_vpn_none=Nessuno
+tr_vpn_not_active=La VPN non è diventata attiva.
+tr_vpn_routes4_label=Route IPv4:
+tr_vpn_routes6_label=Route IPv6:
+tr_vpn_still_active=La VPN è ancora attiva.
+tr_vpn_type_label=Tipo:
+tr_vpn_type_wireguard=WireGuard
+tr_warn_theme_producers=Avviso: è installata più di una palette generata; uso di {value}. Installate anche: {others}.
+tr_warn_missing_icon_font=Avviso: nessun font installato copre i glifi delle icone. Installa un Nerd Font (ad esempio ttf-jetbrains-mono-nerd) o modifica le impostazioni icon_*.
+tr_icons_hidden=Icone nascoste: nessun Nerd Font installato.
+tr_wep_key_type_mismatch=La chiave non corrisponde al tipo di chiave WEP salvato nel profilo.
+tr_wep_key_updated_body=Chiave WEP aggiornata correttamente per
+tr_wep_key_updated_summary=Chiave WEP aggiornata
+tr_wep_key_update_failed_body=Impossibile aggiornare la chiave WEP per
+tr_wep_key_update_failed_summary=Aggiornamento chiave WEP non riuscito
+tr_wifi_anonymous_identity_prompt=Inserisci l'identità anonima (facoltativo):
+tr_wifi_ca_cert_missing=Certificato CA non trovato:
+tr_wifi_ca_cert_prompt=Inserisci il percorso del certificato CA (vuoto per l'archivio di sistema):
+tr_wifi_eap_peap=PEAP (MSCHAPv2)
+tr_wifi_eap_ttls_mschapv2=TTLS (MSCHAPv2)
+tr_wifi_eap_ttls_pap=TTLS (PAP)
+tr_wifi_enterprise_prompt=Seleziona il metodo EAP:
+tr_wifi_identity_prompt=Inserisci l'identità aziendale:
+tr_wifi_identity_required=L'identità aziendale non può essere vuota.
+tr_wifi_menu_prompt=Wi-Fi:
+tr_wifi_security_enterprise=Aziendale (802.1X)
+tr_wifi_security_open=Rete aperta (nessuna password)
+tr_wifi_security_personal=Password WPA2/WPA3
+tr_wifi_security_prompt=Seleziona la sicurezza della rete:
+tr_wifi_security_sae=Solo WPA3 (SAE)
+tr_wifi_security_unsupported=Sicurezza Wi-Fi non supportata:
+tr_wifi_security_wep=Chiave WEP (non sicura)
+tr_wifi_transition_compat=Compatibilità (WPA2/WPA3)
+tr_wifi_transition_prompt=Questa rete supporta WPA2 e WPA3. Seleziona la modalità di connessione:
+tr_wifi_transition_sae=Solo WPA3 (SAE)
+tr_wifi_wep_key_prompt=Inserisci la chiave WEP:
+tr_wifi_wep_title=Rete WEP non sicura
+tr_wifi_wep_warning=WEP è obsoleto e non sicuro. Continua solo se la rete non può essere aggiornata.
+tr_wired_menu_prompt=Cablata:
+tr_wireguard_key_invalid=La chiave privata WireGuard deve avere 44 caratteri base64 che decodificano 32 byte.
+tr_wireguard_private_key_prompt=Inserisci la chiave privata WireGuard:
+tr_wpa_psk_invalid=Una password WPA deve avere da 8 a 63 caratteri ASCII, o 64 cifre esadecimali.
+

@@ -1,91 +1,205 @@
 #!/usr/bin/env bash
 
-# Colors - LTMNight Palette
-GREEN='\033[0;32m'
-RED='\033[0;31m'
-YELLOW='\033[1;33m'
-PURPLE='\033[0;35m'
-CYAN='\033[0;36m'
-NC='\033[0m'
+GREEN='\033[0;32m'   # ltmnight7 (#50fa7b)
+RED='\033[0;31m'     # ltmnight4 (#ff5555)
+YELLOW='\033[1;33m'  # ltmnight6 (#f1fa8c)
+PURPLE='\033[0;35m'  # ltmnight9 (#bd93f9)
+CYAN='\033[0;36m'    # ltmnight8 (#8be9fd)
+NC='\033[0m'         # No Color
 
 echo -e "${PURPLE}╔══════════════════════════════════════════╗${NC}"
 echo -e "${PURPLE}║      ${RED}HyprLTM-Net Uninstaller${PURPLE}             ║${NC}"
 echo -e "${PURPLE}╚══════════════════════════════════════════╝${NC}"
 echo ""
 
-# Define paths
-SCRIPT_PATH="$HOME/.local/bin/hyprltm-net"
-DESKTOP_ENTRY="$HOME/.local/share/applications/hyprltm-net.desktop"
-ICON_PATH="$HOME/.local/share/icons/hicolor/scalable/apps/hyprltm-net.svg"
-THEME_PATH_1="$HOME/.config/rofi/themes/hyprltm-net.rasi"
-THEME_PATH_2="$HOME/.config/rofi/themes/ltmnight.rasi"
-CONFIG_DIR="$HOME/.config/hyprltm"
+DATA_DIR="${XDG_DATA_HOME:-$HOME/.local/share}/hyprltm-net"
+BIN_DIR="$HOME/.local/bin"
+CONFIG_DIR="${XDG_CONFIG_HOME:-$HOME/.config}/hyprltm"
+MANIFEST="$DATA_DIR/.installed-files"
 
-# Confirmation
-echo -e "${YELLOW}This will remove HyprLTM-Net and its associated files.${NC}"
-read -p "Are you sure you want to uninstall? [y/N] " confirm
-if [[ ! "$confirm" =~ ^[Yy]$ ]]; then
-    echo -e "${CYAN}Uninstallation cancelled.${NC}"
+usage() {
+    printf '%s\n' \
+        'Usage: uninstall.sh [--purge]' \
+        '  --purge   also remove retained themes, producer inputs, and configuration' >&2
+}
+
+PURGE=false
+while [ "$#" -gt 0 ]; do
+    case "$1" in
+        --purge) PURGE=true ;;
+        -h|--help)
+            printf '%s\n' \
+                'Usage: uninstall.sh [--purge]' \
+                '  --purge   also remove retained themes, producer inputs, and configuration'
+            exit 0
+            ;;
+        *)
+            usage
+            exit 2
+            ;;
+    esac
+    shift
+done
+
+# Without a manifest there is nothing this script can remove safely. A manual install,
+# or an install made by an older version, is left for the user to inspect and delete.
+if [ ! -e "$MANIFEST" ]; then
+    echo -e "${YELLOW}No install manifest found at $MANIFEST.${NC}"
+    echo "Nothing was removed. If you installed manually, delete the files you copied:"
+    echo "  $DATA_DIR"
+    echo "  $BIN_DIR/hyprltm-net"
+    echo "  any hyprltm-net*.rasi and ltmnight.rasi files an older version left in your rofi theme directory"
     exit 0
 fi
+
+if [ ! -f "$MANIFEST" ] || [ ! -r "$MANIFEST" ]; then
+    echo -e "${RED}Error: the install manifest at $MANIFEST is not a readable file.${NC}" >&2
+    echo "Nothing was removed." >&2
+    exit 1
+fi
+
+if [ "$PURGE" = true ]; then
+    echo -e "${YELLOW}This removes HyprLTM-Net's bundled runtime files, bundled themes,"
+    echo -e "Omarchy and Wallust producer inputs, and the configuration file it created."
+    echo -e "Files you changed yourself are kept.${NC}"
+else
+    echo -e "${YELLOW}This removes HyprLTM-Net's bundled runtime files.${NC}"
+    echo "Bundled themes, Omarchy and Wallust producer inputs, and configuration are kept."
+    echo "Use --purge to remove those retained assets too."
+fi
+read -r -p "Continue? [y/N] " confirm
+if [[ ! "$confirm" =~ ^[Yy]$ ]]; then
+    echo -e "${CYAN}Uninstallation canceled.${NC}"
+    exit 0
+fi
+
+# Serialize with the installer. The lock lives in the state directory so purging
+# the data directory cannot delete a file another process still holds.
+if ! command -v flock >/dev/null 2>&1; then
+    echo -e "${RED}Error: flock is required to serialize installs. It ships with util-linux.${NC}" >&2
+    echo "Nothing was removed." >&2
+    exit 1
+fi
+lock_dir="${XDG_STATE_HOME:-$HOME/.local/state}/hyprltm-net"
+mkdir -p -- "$lock_dir" || {
+    echo -e "${RED}Error: could not create $lock_dir.${NC}" >&2
+    echo "Nothing was removed." >&2
+    exit 1
+}
+exec {install_lock_fd}>"$lock_dir/install.lock" || {
+    echo -e "${RED}Error: could not open the install lock.${NC}" >&2
+    echo "Nothing was removed." >&2
+    exit 1
+}
+flock -w 30 "$install_lock_fd" || {
+    echo -e "${RED}Error: another install or uninstall is still running.${NC}" >&2
+    echo "Nothing was removed." >&2
+    exit 1
+}
 
 echo ""
 echo -e "${CYAN}Removing files...${NC}"
 
-# Remove script
-if [ -f "$SCRIPT_PATH" ]; then
-    rm "$SCRIPT_PATH"
-    echo -e "  ${GREEN}✓${NC} Removed $SCRIPT_PATH"
-else
-    echo -e "  ${YELLOW}!${NC} Script not found at $SCRIPT_PATH (already removed?)"
+removed=0
+kept=0
+removal_failed=0
+manifest_read_status=0
+
+remove_verified_file() {
+    local path="$1"
+    local fingerprint="$2"
+
+    if [ ! -e "$path" ]; then
+        return 0
+    fi
+    if [ "$(sha256sum "$path" | cut -d' ' -f1)" = "$fingerprint" ]; then
+        if rm -f -- "$path"; then
+            removed=$((removed + 1))
+            echo -e "  ${GREEN}✓${NC} Removed $path"
+        else
+            removal_failed=1
+            echo -e "  ${RED}✗${NC} Could not remove $path"
+            return 1
+        fi
+    else
+        kept=$((kept + 1))
+        echo -e "  ${YELLOW}!${NC} Kept $path (modified since install)"
+    fi
+}
+
+while IFS=$'\t' read -r kind fingerprint path || [ -n "$path" ]; do
+    [ -n "$path" ] || continue
+
+    case "$kind" in
+        symlink)
+            if [ -L "$path" ] && [ "$(readlink "$path")" = "$fingerprint" ]; then
+                if rm -f -- "$path"; then
+                    removed=$((removed + 1))
+                    echo -e "  ${GREEN}✓${NC} Removed $path"
+                else
+                    removal_failed=1
+                    echo -e "  ${RED}✗${NC} Could not remove $path"
+                fi
+            elif [ -e "$path" ] || [ -L "$path" ]; then
+                kept=$((kept + 1))
+                echo -e "  ${YELLOW}!${NC} Kept $path (not the symlink this install created)"
+            fi
+            ;;
+        file)
+            remove_verified_file "$path" "$fingerprint" || removal_failed=1
+            ;;
+        theme)
+            if [ "$PURGE" = true ]; then
+                remove_verified_file "$path" "$fingerprint" || removal_failed=1
+            else
+                kept=$((kept + 1))
+            fi
+            ;;
+        config)
+            if [ "$PURGE" = true ]; then
+                remove_verified_file "$path" "$fingerprint" || removal_failed=1
+            elif [ -e "$path" ]; then
+                kept=$((kept + 1))
+            fi
+            ;;
+    esac
+done < "$MANIFEST" || manifest_read_status=$?
+
+if [ "$manifest_read_status" -ne 0 ]; then
+    echo -e "${RED}Error: could not read the install manifest at $MANIFEST.${NC}" >&2
+    echo "Nothing was removed." >&2
+    exit 1
 fi
 
-MOD_DIR="$HOME/.local/bin/modules"
-if [ -d "$MOD_DIR" ]; then
-    rm -rf "$MOD_DIR"
-    echo -e "  ${GREEN}✓${NC} Removed modules directory $MOD_DIR"
+# Keep the manifest after a non-purge run so --purge can remove retained assets; prune empty runtime directories now.
+rmdir "$DATA_DIR/themes/producers" "$DATA_DIR/themes" "$DATA_DIR/modules/i18n" "$DATA_DIR/modules" 2>/dev/null
+if [ "$PURGE" = true ]; then
+    if [ "$removal_failed" -eq 0 ]; then
+        if rm -f -- "$MANIFEST"; then
+            rmdir "$DATA_DIR" 2>/dev/null
+            rmdir "$CONFIG_DIR" 2>/dev/null && echo -e "  ${GREEN}✓${NC} Removed $CONFIG_DIR"
+        else
+            removal_failed=1
+            echo -e "  ${RED}✗${NC} Could not remove $MANIFEST"
+        fi
+    fi
 fi
 
-# Remove Desktop Entry
-if [ -f "$DESKTOP_ENTRY" ]; then
-    rm "$DESKTOP_ENTRY"
-    echo -e "  ${GREEN}✓${NC} Removed $DESKTOP_ENTRY"
-else
-    echo -e "  ${YELLOW}!${NC} Desktop Entry not found (skipping)"
+echo ""
+echo -e "${CYAN}Removed $removed files, kept $kept.${NC}"
+if [ "$removal_failed" -ne 0 ]; then
+    echo -e "  ${RED}✗${NC} Some files could not be removed. The install manifest was kept." >&2
+    exit 1
+fi
+if [ "$kept" -gt 0 ]; then
+    if [ "$PURGE" = true ]; then
+        echo -e "${YELLOW}Kept files were modified after install.${NC}"
+    else
+        echo -e "${YELLOW}Kept files are retained themes, Omarchy or Wallust producer inputs,${NC}"
+        echo -e "${YELLOW}configuration, or files modified after install.${NC}"
+    fi
 fi
 
-# Remove Icon
-if [ -f "$ICON_PATH" ]; then
-    rm "$ICON_PATH"
-    echo -e "  ${GREEN}✓${NC} Removed $ICON_PATH"
-else
-    echo -e "  ${YELLOW}!${NC} Icon not found (skipping)"
-fi
-
-# Remove Themes
-if [ -f "$THEME_PATH_1" ]; then
-    rm "$THEME_PATH_1"
-    echo -e "  ${GREEN}✓${NC} Removed $THEME_PATH_1"
-else
-    echo -e "  ${YELLOW}!${NC} Theme hyprltm-net.rasi not found (skipping)"
-fi
-
-if [ -f "$THEME_PATH_2" ]; then
-    rm "$THEME_PATH_2"
-    echo -e "  ${GREEN}✓${NC} Removed $THEME_PATH_2"
-else
-    echo -e "  ${YELLOW}!${NC} Theme ltmnight.rasi not found (skipping)"
-fi
-
-# Remove Config Directory
-if [ -d "$CONFIG_DIR" ]; then
-    rm -rf "$CONFIG_DIR"
-    echo -e "  ${GREEN}✓${NC} Removed configuration directory $CONFIG_DIR"
-else
-    echo -e "  ${YELLOW}!${NC} Config directory not found (skipping)"
-fi
-
-# Reminder for manual cleanup
 echo ""
 echo -e "${PURPLE}╔══════════════════════════════════════════╗${NC}"
 echo -e "${PURPLE}║      ${GREEN}Uninstallation Complete!${PURPLE}            ║${NC}"
@@ -93,13 +207,10 @@ echo -e "${PURPLE}╚═══════════════════�
 echo ""
 echo -e "${YELLOW}Manual Cleanup Reminders:${NC}"
 echo -e "  1. Remove keybind from Hyprland config${NC}:"
-echo -e "     ${RED}# hyprlang (~/.config/hypr/hyprland.conf):${NC}"
-echo -e "     ${RED}bind = SUPER, N, exec, hyprltm-net${NC}"
-echo -e "     ${RED}# Lua (~/.config/hypr/hyprland.lua):${NC}"
+echo -e "     ${RED}# ~/.config/hypr/hyprland.lua:${NC}"
 echo -e "     ${RED}hl.bind(\"SUPER + N\", hl.dsp.exec_cmd(\"hyprltm-net\"))${NC}"
 echo ""
 echo -e "  2. Remove on-click from ${CYAN}~/.config/waybar/config.jsonc${NC}:"
 echo -e "     ${RED}\"on-click\": \"hyprltm-net\"${NC}"
 echo ""
 echo -e "${CYAN}Thank you for using HyprLTM-Net!${NC}"
-

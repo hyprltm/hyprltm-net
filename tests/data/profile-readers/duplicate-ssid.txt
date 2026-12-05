@@ -1,0 +1,3 @@
+uuid-ap:wifi::Same:5G
+uuid-station:802-11-wireless::Same:5G
+uuid-station-two:wifi::Same:5G

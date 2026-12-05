@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -u
+
+for arg in "$@"; do
+    if [ "$arg" = 'mainbox { children: [message]; }' ]; then
+        printf '%s\n' "$$" > "$SPINNER_PID_FILE"
+        temp_dir=$(find "$TMPDIR" -mindepth 1 -maxdepth 1 -type d | head -n 1)
+        if [ -n "$temp_dir" ]; then
+            printf 'secret material\n' > "$temp_dir/spinner-material"
+            printf 'yes\n' > "$SPINNER_MATERIAL_FILE"
+        fi
+        trap '' TERM HUP
+        sleep 0.1
+        kill -TERM "$PPID"
+        exec sleep 30
+    fi
+done
+
+rows=$(cat)
+printf '%s\n' "$rows" | head -n 1

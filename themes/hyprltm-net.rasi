@@ -1,0 +1,13 @@
+//     __  __                 __   ________  ___       _   __    __
+//    / / / /_  ______  _____/ /  /_  __/  |/  /      / | / /___/ /_
+//   / /_/ / / / / __ \/ ___/ /    / / / /|_/ /_____ /  |/ / _  / __/
+//  / __  / /_/ / /_/ / /  / /___ / / / /  / /_____ / /|  /  __/ /_
+// /_/ /_/\__, / .___/_/  /_____//_/ /_/  /_/      /_/ |_/\___/\__/
+//       /____/_/
+
+// Copyright © 2025-2026 Djalel Oukid (sniper1720)
+
+// The documented entry point. The default palette lives in ltmnight.rasi,
+// which loads the shared geometry; this name stays so existing palettes and
+// ROFI_THEME_NAME=hyprltm-net keep resolving to a complete theme.
+@theme "ltmnight"

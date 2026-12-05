@@ -1,0 +1,39 @@
+#!/usr/bin/env bash
+set -u
+printf '%s\n' "$*" >> "$NMCLI_CALLS"
+last="${!#}"
+case " $* " in
+    *" --fields UUID,TYPE,STATE connection show "*)
+        [ "${NMCLI_CONNECTION_RC:-0}" -eq 0 ] || exit "$NMCLI_CONNECTION_RC"
+        awk -F: 'NF >= 3 { print $1":"$2":"$3; next } { print }' "$NMCLI_CONNECTION_ROWS" ;;
+    *" -g connection.id connection show uuid "*)
+        [ "${NMCLI_NAME_RC:-0}" -eq 0 ] || exit "$NMCLI_NAME_RC"
+        grep -F "$last:" "$NMCLI_CONNECTION_ROWS" | head -n 1 | cut -d: -f4- ;;
+    *" --fields UUID connection show --active "*)
+        [ "${NMCLI_ACTIVE_RC:-0}" -eq 0 ] || exit "$NMCLI_ACTIVE_RC"
+        cat "$NMCLI_ACTIVE_UUIDS" ;;
+    *" --fields UUID,TYPE,DEVICE connection show --active "*) cat "$NMCLI_ACTIVE_ROWS" ;;
+    *" -t -f 802-11-wireless.ssid,802-11-wireless.mode connection show "*)
+        [ "${NMCLI_FAIL_UUID:-}" != "$last" ] || exit 7
+        [ "${NMCLI_PAIR_RC:-0}" -eq 0 ] || exit "$NMCLI_PAIR_RC"
+        [ "${NMCLI_LEGACY:-0}" != 1 ] || exit 0
+        [ ! -f "$NMCLI_SSID_DIR/$last" ] || printf '802-11-wireless.ssid:%s\n' "$(cat "$NMCLI_SSID_DIR/$last")"
+        [ ! -f "$NMCLI_MODE_DIR/$last" ] || printf '802-11-wireless.mode:%s\n' "$(cat "$NMCLI_MODE_DIR/$last")"
+        ;;
+    *" -g 802-11-wireless.ssid connection show "*)
+        [ "${NMCLI_FAIL_UUID:-}" != "$last" ] || exit 7
+        [ "${NMCLI_SSID_RC:-0}" -eq 0 ] || exit "$NMCLI_SSID_RC"
+        [ ! -f "$NMCLI_SSID_DIR/$last" ] || cat "$NMCLI_SSID_DIR/$last" ;;
+    *" 802-11-wireless.mode connection show "*)
+        [ "${NMCLI_FAIL_UUID:-}" != "$last" ] || exit 7
+        [ "${NMCLI_MODE_RC:-0}" -eq 0 ] || exit "$NMCLI_MODE_RC"
+        [ -f "$NMCLI_MODE_DIR/$last" ] && cat "$NMCLI_MODE_DIR/$last" ;;
+    *" -g bluetooth.bdaddr connection show "*)
+        [ "${NMCLI_BDADDR_RC:-0}" -eq 0 ] || exit "$NMCLI_BDADDR_RC"
+        [ ! -f "$NMCLI_BDADDR_DIR/$last" ] || cat "$NMCLI_BDADDR_DIR/$last" ;;
+    *" connection up uuid "*)
+        printf '%s\n' "$last" >> "$NMCLI_UP_LOG"
+        [ "$NMCLI_UP_RC" -eq 0 ] || exit "$NMCLI_UP_RC"
+        [ "$NMCLI_UP_ADDS" != yes ] || printf '%s\n' "$last" >> "$NMCLI_ACTIVE_UUIDS"
+        ;;
+esac

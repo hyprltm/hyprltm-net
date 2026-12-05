@@ -1,0 +1,7 @@
+# Translation keys are assigned in modules/i18n.sh and consumed across modules,
+# so SC2034 and SC2154 are disabled globally. Tests source the modules under
+# set -u, so undefined variables still fail on exercised paths.
+shell=bash
+external-sources=true
+source-path=SCRIPTDIR
+disable=SC2034,SC2154

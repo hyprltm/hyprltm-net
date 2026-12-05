@@ -1,0 +1,389 @@
+# =============================================================================
+#                               TRANSLATIONS - Bengali
+# =============================================================================
+
+tr_checking_wifi_status=Wi-Fi অবস্থা পরীক্ষা করা হচ্ছে... দয়া করে অপেক্ষা করুন।
+tr_checking_radio_states=রেডিও অবস্থা পরীক্ষা করা হচ্ছে...
+tr_scanning_networks=নেটওয়ার্ক স্ক্যান করা হচ্ছে... দয়া করে অপেক্ষা করুন।
+tr_wifi_scan_invalid=Wi-Fi স্ক্যান বিকৃত নেটওয়ার্ক ডেটা উপেক্ষা করেছে।
+tr_wifi_scan_failed=Wi-Fi স্ক্যান ব্যর্থ হয়েছে। NetworkManager চলছে কি না যাচাই করে আবার স্ক্যান করুন।
+tr_connecting_to=সংযোগ করা হচ্ছে
+tr_disconnecting_from=সংযোগ বিচ্ছিন্ন করা হচ্ছে
+tr_please_wait=... দয়া করে অপেক্ষা করুন
+tr_disable_message=Wi-Fi বন্ধ করুন
+tr_enable_message=Wi-Fi চালু করুন
+tr_interface_message=ইন্টারফেস:
+tr_known_connections_message=পরিচিত সংযোগ
+tr_available_networks_message=উপলব্ধ নেটওয়ার্ক
+tr_available_vpn_profiles_message=উপলব্ধ VPN প্রোফাইল
+tr_autoconnect_message=স্বয়ংক্রিয় সংযোগ
+tr_ipv4_config_message=IPv4 কনফিগারেশন
+tr_ipv6_config_message=IPv6 কনফিগারেশন
+tr_connection_details_message=সংযোগের বিবরণ
+tr_ip_addr=IP ঠিকানা
+tr_gateway=গেটওয়ে
+tr_signal_strength=সিগন্যাল শক্তি
+tr_speed=লিঙ্ক গতি
+tr_frequency=ফ্রিকোয়েন্সি
+tr_mac_addr=MAC ঠিকানা
+tr_device=ইন্টারফেস
+tr_autoip_message=স্বয়ংক্রিয় IP
+tr_autodns_message=স্বয়ংক্রিয় DNS
+tr_address_message=ঠিকানাসমূহ
+tr_dns_config_message=DNS কনফিগারেশন
+tr_gateway_message=গেটওয়ে:
+tr_forget_message=সংযোগ ভুলে যান
+tr_wireguard_enable_message=VPN টগল করুন
+tr_rename_connection_message=সংযোগের নাম পরিবর্তন
+tr_hidden_message=লুকানো নেটওয়ার্কে সংযোগ করুন
+tr_refresh_scan_message=স্ক্যান রিফ্রেশ করুন
+tr_no_configured_vpns=কোনো VPN সংযোগ কনফিগার করা নেই।
+tr_no_saved_connections=কোনো সংরক্ষিত সংযোগ পাওয়া যায়নি।
+tr_no_active_connection=কোনো সক্রিয় সংযোগ নেই।
+tr_no_wifi_interface=কোনো Wi-Fi ইন্টারফেস পাওয়া যায়নি।
+tr_no_ethernet_device=কোনো Ethernet ডিভাইস পাওয়া যায়নি।
+tr_no_wifi_networks_found=কোনো Wi-Fi নেটওয়ার্ক পাওয়া যায়নি।
+tr_hotspot_menu_prompt=হটস্পট ব্যবস্থাপক
+tr_hotspot_status_label=Wi-Fi হটস্পট
+tr_connect_wired_connection=তারযুক্ত সংযোগে সংযোগ করুন:
+tr_manage_wired_connections=তারযুক্ত সংযোগ পরিচালনা
+tr_import_vpn_message=ফাইল থেকে VPN আমদানি
+tr_import_vpn_prompt=.conf বা .ovpn ফাইলের সম্পূর্ণ পথ দিন:
+tr_status_message=অবস্থা:
+tr_status_connected_to=সংযুক্ত
+tr_status_connected=সংযুক্ত
+tr_status_disconnected=সংযোগ বিচ্ছিন্ন
+tr_status_disabled=নিষ্ক্রিয়
+tr_connect_now_message=এখনই সংযোগ করুন
+tr_disconnect_message=এখনই বিচ্ছিন্ন করুন
+tr_notice_import_success_summary=VPN আমদানি হয়েছে
+tr_notice_import_success_body=VPN সংযোগ সফলভাবে আমদানি হয়েছে।
+tr_notice_import_error_summary=আমদানি ত্রুটি
+tr_notice_import_error_body=VPN সংযোগ আমদানি করতে ব্যর্থ।
+tr_vpn_import_leftover=রোলব্যাক ব্যর্থ হওয়ায় আমদানি করা VPN প্রোফাইলটি রয়ে গেছে।
+tr_vpn_import_unidentified=আমদানি করা VPN প্রোফাইলটি রয়ে গেছে, কারণ এর নতুন UUID শনাক্ত করা যায়নি।
+tr_notice_file_not_found_body=নির্দিষ্ট পাথে ফাইল পাওয়া যায়নি।
+
+tr_airplane_mode_message=বিমান মোড
+tr_airplane_on=বিমান মোড চালু
+tr_airplane_off=বিমান মোড বন্ধ
+
+tr_qrcode_message=QR কোডের মাধ্যমে শেয়ার
+tr_qrcode_generating=QR কোড জেনারেট করা হচ্ছে...
+tr_qrcode_error=QR কোড জেনারেট করা যায়নি। qrencode কি ইনস্টল আছে?
+tr_qrcode_no_password=সংরক্ষিত পাসওয়ার্ড ছাড়া নেটওয়ার্ক শেয়ার করা যাবে না।
+
+tr_hotspot_message=হটস্পট তৈরি করুন
+tr_hotspot_ssid_prompt=হটস্পট SSID দিন:
+tr_hotspot_password_prompt=হটস্পট পাসওয়ার্ড দিন (সর্বনিম্ন ৮ অক্ষর):
+tr_hotspot_ssid_length=নেটওয়ার্কের নাম ১ থেকে ৩২ বাইটের হতে হবে।
+tr_hotspot_password_length=পাসওয়ার্ড ৮ থেকে ৬৩ ASCII অক্ষরের হতে হবে, অথবা ৬৪টি হেক্সাডেসিমেল অঙ্ক।
+tr_hotspot_starting=হটস্পট শুরু করা হচ্ছে...
+tr_hotspot_stopping=হটস্পট বন্ধ করা হচ্ছে...
+tr_hotspot_creating=হটস্পট তৈরি করা হচ্ছে...
+tr_hotspot_success=হটস্পট সফলভাবে তৈরি হয়েছে!
+tr_hotspot_error=হটস্পট তৈরি করতে ব্যর্থ।
+tr_notice_unknown_vpn_type_body=অজানা VPN ফাইলের ধরন। .conf বা .ovpn ব্যবহার করুন।
+tr_vpn_no_openvpn=OpenVPN প্লাগইন নেই: NetworkManager-openvpn ইনস্টল করুন, তারপর ফাইলটি আবার আমদানি করুন।
+
+tr_select_interface_prompt=ইন্টারফেস নির্বাচন করুন:
+tr_ask_password_prompt=পাসওয়ার্ড দিন:
+tr_menu_dns_prompt=DNS দিন (যেমন, 8.8.8.8):
+tr_menu_dns_sure_prompt_1=DNS সরান 
+tr_menu_dns_sure_prompt_2=?
+tr_menu_ip_config_gateway_prompt=গেটওয়ে দিন (যেমন, 192.168.1.1):
+tr_menu_addresses_prompt=ঠিকানা টাইপ বা নির্বাচন করুন (যেমন, 192.168.1.10/24):
+tr_menu_addresses_sure_prompt_1=ঠিকানা সরান 
+tr_menu_addresses_sure_prompt_2=?
+tr_forget_connection_sure_prompt_1=ভুলে যান 
+tr_forget_connection_sure_prompt_2=?
+tr_forget_connection_confirm=হ্যাঁ, ভুলে যান
+tr_failed_forget=সংযোগটি ভুলে যাওয়া যায়নি।
+tr_mac_failed=MAC ঠিকানার সেটিং পরিবর্তন হয়নি।
+tr_menu_addresses_last_sure=এই ঠিকানাটি সরালে গেটওয়ে মুছে যাবে এবং প্রোফাইলটি স্বয়ংক্রিয় ঠিকানায় চলে যাবে:
+tr_menu_ip_auto_clear_sure=স্বয়ংক্রিয় ঠিকানায় যাওয়ার আগে বর্তমান ঠিকানা ও গেটওয়ে মুছে যাবে:
+tr_rename_connection_prompt=সংযোগের জন্য নতুন নাম দিন:
+tr_connect_hidden_prompt=লুকানো নেটওয়ার্কের নাম দিন:
+
+tr_notice_connected_summary=সংযুক্ত
+tr_notice_disconnected_summary=বিচ্ছিন্ন
+tr_notice_error_summary=সংযোগ ত্রুটি
+tr_notice_connected_body=সফলভাবে সংযুক্ত হয়েছে
+tr_notice_disconnected_body=সফলভাবে বিচ্ছিন্ন হয়েছে
+tr_notice_error_body=সংযোগ করতে ব্যর্থ
+tr_notice_error_disconnect_body=বিচ্ছিন্ন করতে ব্যর্থ
+
+tr_show_password_message=পাসওয়ার্ড দেখান
+tr_hide_password_message=পাসওয়ার্ড লুকান
+tr_confirm_password_message=পাসওয়ার্ড নিশ্চিত করুন
+tr_edit_password_message=পাসওয়ার্ড সম্পাদনা
+tr_edit_password_prompt=নতুন পাসওয়ার্ড দিন:
+tr_password_updated_summary=পাসওয়ার্ড আপডেট হয়েছে
+tr_password_updated_body=এর জন্য পাসওয়ার্ড সফলভাবে আপডেট হয়েছে
+tr_password_update_failed_summary=আপডেট ব্যর্থ
+tr_password_update_failed_body=এর জন্য পাসওয়ার্ড আপডেট করতে ব্যর্থ
+
+tr_captive_portal_title=ক্যাপটিভ পোর্টাল সনাক্ত
+tr_captive_portal_message=ইন্টারনেট অ্যাক্সেস পেতে নেটওয়ার্কে লগইন করতে হবে।
+tr_open_browser=লগইন পৃষ্ঠা খুলুন
+
+tr_speedtest_menu=গতি পরীক্ষা
+tr_speedtest_running=সংযোগের গতি পরীক্ষা করা হচ্ছে...
+tr_speedtest_error=গতি পরীক্ষা ব্যর্থ (আপনি কি অনলাইনে?)
+tr_speedtest_no_curl=স্পীড টেস্টের জন্য curl প্রয়োজন। দয়া করে curl ইনস্টল করুন।
+tr_speedtest_no_ping=স্পীড টেস্টের জন্য ping প্রয়োজন। দয়া করে iputils/ping ইনস্টল করুন।
+tr_ping=পিং
+
+# Error dialog
+tr_try_again=পুনরায় চেষ্টা
+
+# Dialog / window titles
+tr_success=সফল
+tr_error=ত্রুটি
+tr_password_actions=পাসওয়ার্ড ক্রিয়া
+tr_connection_failed=সংযোগ ব্যর্থ
+
+# Status menu
+tr_active_connection_details=সক্রিয় সংযোগের বিবরণ
+tr_all_device_status=সব ডিভাইসের অবস্থা
+
+# Main menu
+tr_wifi=ওয়াই-ফাই
+tr_on=চালু
+tr_off=বন্ধ
+tr_open_short=খোলা
+tr_secured_short=সুরক্ষিত
+tr_active_short=সক্রিয়
+tr_bt_label=ব্লুটুথ
+tr_mobile_label=সেলুলার (WWAN)
+tr_no_modem=কোনো মডেম নেই
+tr_no_adapter=কোনো অ্যাডাপ্টার নেই
+
+tr_wired=তারযুক্ত
+tr_vpn_short=ভিপিএন
+tr_saved_connections=সংরক্ষিত সংযোগ
+tr_status_short=স্থিতি
+
+# Connection profile
+tr_disconnecting=সংযোগ বিচ্ছিন্ন হচ্ছে...
+tr_disconnected_body=থেকে বিচ্ছিন্ন হয়েছে
+tr_connection_renamed=সংযোগের নাম পরিবর্তন করা হয়েছে।
+tr_failed_rename=সংযোগের নাম পরিবর্তন করতে ব্যর্থ।
+tr_failed_disconnect=বিচ্ছিন্ন করতে ব্যর্থ।
+tr_mac_randomization=MAC র্যান্ডমাইজেশন
+tr_mac_disabled=MAC র্যান্ডমাইজেশন নিষ্ক্রিয়
+tr_mac_enabled=MAC র্যান্ডমাইজেশন সক্রিয়
+
+# Hotspot
+tr_create_hotspot=নতুন হটস্পট তৈরি
+tr_manage_saved_hotspots=সংরক্ষিত হটস্পট পরিচালনা
+tr_delete_hotspot_profile=হটস্পট প্রোফাইল মুছুন
+tr_stop_hotspot=হটস্পট বন্ধ করুন
+tr_enable_hotspot=হটস্পট সক্রিয় করুন
+tr_hotspot_started=হটস্পট শুরু হয়েছে
+tr_hotspot_active=সক্রিয়:
+tr_failed_start_hotspot=হটস্পট শুরু করতে ব্যর্থ।
+tr_hotspot_profile_deleted=হটস্পট প্রোফাইল মুছে ফেলা হয়েছে।
+tr_disconnecting_wifi=Wi-Fi সংযোগ বিচ্ছিন্ন করা হচ্ছে...
+tr_hotspot_created=হটস্পট তৈরি হয়েছে
+
+# Wired
+tr_connect_wired=তারযুক্ত সংযোগে সংযোগ
+
+# IP config prompts
+tr_enter_ip=IP ঠিকানা দিন (যেমন,
+tr_enter_gateway=গেটওয়ে দিন (ঐচ্ছিক, যেমন,
+tr_enter_dns=DNS সার্ভার দিন (ঐচ্ছিক, যেমন 8.8.8.8)
+tr_enter_dns_simple=DNS সার্ভার দিন (যেমন 1.1.1.1)
+
+# QR
+tr_scan_to_connect=স্ক্যান করে সংযোগ করুন
+
+# Misc
+tr_proceed=এগিয়ে যান
+tr_info=তথ্য
+
+# Airplane mode
+tr_enable_wifi=Wi-Fi চালু করুন
+tr_disable_wifi_only=শুধু Wi-Fi বন্ধ করুন
+tr_full_airplane=পূর্ণ বিমান মোড
+tr_airplane_options=বিমান মোড বিকল্প
+tr_disabling_radios=সব রেডিও বন্ধ করা হচ্ছে...
+tr_enabling_radios=সব রেডিও চালু করা হচ্ছে...
+tr_radio_change_failed=এই রেডিওগুলো পরিবর্তন করা যায়নি:
+tr_disabling_wifi=Wi-Fi বন্ধ করা হচ্ছে...
+tr_enabling_wifi=Wi-Fi চালু করা হচ্ছে...
+tr_wifi_turned_off=Wi-Fi বন্ধ হয়েছে
+tr_wifi_turned_on=Wi-Fi চালু হয়েছে
+
+# BT Tether
+tr_bt_is_off=ব্লুটুথ বন্ধ
+tr_cancel=বাতিল
+tr_manage=পরিচালনা
+
+# Connection messages
+tr_cancelled_no_password=সংযোগ বাতিল। কোনো পাসওয়ার্ড দেওয়া হয়নি।
+tr_invalid_option=অবৈধ বিকল্প:
+
+# Startup errors (loaded before core)
+tr_startup_no_rofi=ত্রুটি: rofi ইনস্টল করা নেই। এই স্ক্রিপ্ট ব্যবহার করতে দয়া করে এটি ইনস্টল করুন।
+tr_startup_no_nmcli=ত্রুটি: nmcli ইনস্টল করা নেই। দয়া করে NetworkManager এবং nmcli ইনস্টল করুন।
+tr_startup_temp_dir=একটি অস্থায়ী ডিরেক্টরি তৈরি করা যায়নি।
+tr_startup_bad_theme=সতর্কতা: ROFI_NETWORK_MANAGER_THEME "{value}" পাওয়া যায়নি বা পড়া যায় না। স্বয়ংক্রিয় সনাক্তকরণে ফিরে যাওয়া হচ্ছে।
+tr_warn_missing_rasi=সতর্কতা: ltmnight.rasi এর পাশে পাওয়া যায়নি
+tr_warn_missing_rasi_colors=। রং সঠিকভাবে প্রদর্শিত নাও হতে পারে।
+
+# Connection error details
+tr_clean_incorrect_pwd=ভুল পাসওয়ার্ড বা অনুপস্থিত পরিচয়পত্র।
+tr_clean_network_not_found=নেটওয়ার্ক পাওয়া যায়নি। এটি সীমার বাইরে থাকতে পারে।
+tr_clean_refused=সংযোগ ব্যর্থ। নেটওয়ার্ক সংযোগ প্রত্যাখ্যান করেছে।
+tr_clean_timeout=সংযোগের সময় শেষ। নেটওয়ার্ক খুব ধীর বা অপ্রাপ্য।
+tr_clean_cancelled=কার্যক্রম বাতিল করা হয়েছে।
+
+tr_gathering_details=বিবরণ সংগ্রহ করা হচ্ছে...
+tr_bt_power_failed=ব্লুটুথ চালু করতে ব্যর্থ
+
+tr_warn_no_notification=কোনো বিজ্ঞপ্তি পরিষেবা পাওয়া যায়নি
+tr_warn_no_notification_desc=আপনি চালিয়ে যেতে পারেন, তবে আপনি ডেস্কটপ বিজ্ঞপ্তি পাবেন না।
+tr_saved_hotspots_title=সংরক্ষিত হটস্পট
+tr_no_saved_hotspots=কোনো সংরক্ষিত হটস্পট প্রোফাইল পাওয়া যায়নি।
+tr_hotspot_no_dnsmasq=অনুপস্থিত নির্ভরতা: 'dnsmasq'\nসংযুক্ত ডিভাইসে IP ঠিকানা (DHCP) বরাদ্দ করতে প্রয়োজন।\nআপনার প্যাকেজ ম্যানেজার দিয়ে এটি ইনস্টল করুন।
+tr_btctl_not_found=bluetoothctl পাওয়া যায়নি
+tr_no_saved_wired=সংযোগ করার জন্য কোনো সংরক্ষিত তারযুক্ত সংযোগ নেই।
+tr_wifi_disconnect_title=Wi-Fi বিচ্ছিন্ন প্রয়োজন
+tr_hotspot_will_disconnect=হটস্পট শুরু করলে বর্তমান Wi-Fi সংযোগ বিচ্ছিন্ন হবে।\nএগিয়ে যাবেন?
+tr_hotspot_disconnect_msg=হটস্পট শুরু করলে আপনি বর্তমান Wi-Fi নেটওয়ার্ক থেকে বিচ্ছিন্ন হবেন।\nআপনার কার্ড একসঙ্গে উভয় কাজ করতে পারে না।
+
+tr_bt_tether_menu=ব্লুটুথ টেদারিংয়ে সংযোগ
+tr_bt_scanning=ব্লুটুথ ডিভাইস স্ক্যান করা হচ্ছে...
+tr_bt_no_devices=কোনো ব্লুটুথ ডিভাইস পাওয়া যায়নি।
+tr_bt_no_adapter=কোনো ব্লুটুথ অ্যাডাপ্টার পাওয়া যায়নি।
+tr_bt_power_on=ব্লুটুথ চালু করুন
+tr_bt_powering=ব্লুটুথ চালু করা হচ্ছে...
+tr_bt_creating_profile=ব্লুটুথ টেদার প্রোফাইল তৈরি করা হচ্ছে...
+tr_bt_create_failed=ব্লুটুথ টেদার প্রোফাইল তৈরি করতে ব্যর্থ
+tr_bt_connect=সংযোগ
+tr_bt_pair_connect=পেয়ার ও সংযোগ
+tr_bt_rescan=পুনরায় স্ক্যান
+tr_bt_pairing=পেয়ার করা হচ্ছে...
+tr_bt_pair_failed=পেয়ারিং ব্যর্থ
+tr_bt_connecting=সংযোগ করা হচ্ছে...
+tr_bt_select_device=ডিভাইস নির্বাচন করুন:
+tr_ssid=SSID
+tr_manage_vpn_profiles=VPN প্রোফাইল পরিচালনা করুন
+tr_channel_short=চ
+tr_not_available=উপলভ্য নয়
+tr_download=ডাউনলোড
+tr_upload=আপলোড
+tr_disconnect_sure_prompt_1=সংযোগ বিচ্ছিন্ন করুন: 
+tr_disconnect_sure_prompt_2=?
+tr_no_saved_profile=এই নেটওয়ার্কের জন্য কোনো সংরক্ষিত প্রোফাইল নেই। সংরক্ষণ করতে একবার সংযোগ করুন।
+tr_wifi_profile_ambiguous=এই নেটওয়ার্কের সঙ্গে মিলে যায় এমন সংরক্ষিত প্রোফাইল একাধিক আছে। সংরক্ষিত সংযোগ থেকে একটি বেছে নিন।
+tr_8021x_password_prompt=802.1X পাসওয়ার্ড লিখুন:
+tr_active_connection_details_prompt=সক্রিয় সংযোগের বিবরণ:
+tr_back=ফিরে যান
+tr_dismiss=বাতিল
+tr_edit_private_key_message=ব্যক্তিগত কী সম্পাদনা করুন
+tr_edit_wep_key_message=WEP কী সম্পাদনা করুন
+tr_exit=প্রস্থান
+tr_hotspot_band_2ghz=2.4 GHz
+tr_hotspot_band_5ghz=5 GHz
+tr_hotspot_band_auto=স্বয়ংক্রিয়
+tr_hotspot_band_label=ব্যান্ড:
+tr_hotspot_band_prompt=হটস্পট ব্যান্ড নির্বাচন করুন:
+tr_hotspot_channel_auto=স্বয়ংক্রিয়
+tr_hotspot_channel_invalid=চ্যানেল 2.4 GHz-এ 1 থেকে 14 অথবা 5 GHz-এ 32 থেকে 177 হতে হবে।
+tr_hotspot_channel_label=চ্যানেল:
+tr_hotspot_channel_prompt=চ্যানেল (স্বয়ংক্রিয়ের জন্য খালি):
+tr_hotspot_clients=সংযুক্ত ডিভাইস
+tr_hotspot_clients_failed=সংযুক্ত ডিভাইস পড়া যায়নি।
+tr_hotspot_clients_none=কোনো ডিভাইস সংযুক্ত নেই।
+tr_hotspot_no_iw=সংযুক্ত ডিভাইস তালিকাভুক্ত করতে iw ইনস্টল করুন।
+tr_hotspot_not_access_point=এটি অ্যাক্সেস পয়েন্ট প্রোফাইল নয়।
+tr_hotspot_not_running=অ্যাক্সেস পয়েন্ট শুরু হয়নি। প্রোফাইল সরানো হয়েছে।
+tr_hotspot_open_warning_msg=আশেপাশের যে কেউ খোলা নেটওয়ার্কে যোগ দিয়ে ট্রাফিক পড়তে পারে।
+tr_hotspot_open_warning_title=খোলা হটস্পট
+tr_hotspot_password_hint=পাসওয়ার্ড এখানে দেখানো হয় না। QR কোডে শেয়ার করুন দিয়ে এটি দিন।
+tr_hotspot_security_label=নিরাপত্তা:
+tr_hotspot_security_open=খোলা নেটওয়ার্ক (পাসওয়ার্ড ছাড়া)
+tr_hotspot_security_prompt=হটস্পট নিরাপত্তা নির্বাচন করুন:
+tr_hotspot_security_wpa2=WPA2 পার্সোনাল
+tr_hotspot_security_wpa3=WPA3 পার্সোনাল
+tr_invalid_dns_server=একটি সাধারণ DNS সার্ভার IP ঠিকানা লিখুন, ঐচ্ছিকভাবে # এবং সার্ভার নাম সহ।
+tr_invalid_gateway=উপসর্গ দৈর্ঘ্য ছাড়া একটি বৈধ গেটওয়ে ঠিকানা লিখুন।
+tr_invalid_ipv4_address=উপসর্গ দৈর্ঘ্যসহ একটি বৈধ IPv4 ঠিকানা লিখুন, যেমন 192.168.1.10/24।
+tr_invalid_ipv6_address=উপসর্গ দৈর্ঘ্যসহ একটি বৈধ IPv6 ঠিকানা লিখুন, যেমন 2001:db8::1/64।
+tr_network_manager_prompt=নেটওয়ার্ক ম্যানেজার:
+tr_ok=ঠিক আছে
+tr_private_key_updated_body=ব্যক্তিগত কী সফলভাবে আপডেট হয়েছে:
+tr_private_key_updated_summary=ব্যক্তিগত কী আপডেট হয়েছে
+tr_private_key_update_failed_body=ব্যক্তিগত কী আপডেট করা যায়নি:
+tr_private_key_update_failed_summary=ব্যক্তিগত কী আপডেট ব্যর্থ
+tr_qrcode_unsupported=এই নেটওয়ার্ক নিরাপত্তা ধরনটি QR কোডে শেয়ার করা যায় না।
+
+# Stored secret state
+tr_secret_unavailable_title=গোপন তথ্য উপলব্ধ নেই
+tr_secret_refused_auth=এই গোপন তথ্য প্রকাশ করার আগে NetworkManager-এর প্রমাণীকরণ প্রয়োজন, এবং এই সেশন তা সরবরাহ করেনি।\n\nপ্রমাণীকরণের জন্য টার্মিনালে এটি চালান, তারপর আবার চেষ্টা করুন:\nnmcli --show-secrets connection show
+tr_secret_refused=NetworkManager এই সেশনে এই গোপন তথ্য প্রকাশ করেনি।
+tr_secret_held_elsewhere=NetworkManager এই পাসওয়ার্ডের কোনো অনুলিপি রাখে না। এটি ডেস্কটপ কীরিং বা অন্য গোপন এজেন্ট সরবরাহ করে, তাই এখানে এনকোড করার মতো কিছু নেই।
+tr_remove=সরান
+tr_saved_connections_menu_prompt=সংরক্ষিত সংযোগ:
+tr_secret_invalid_character=গোপন মানে লাইন ব্রেক অনুমোদিত নয়।
+tr_secret_not_stored=নতুন গোপন মান সংরক্ষিত হয়নি।
+tr_secret_reactivate_body=নতুন গোপন মান সংরক্ষণ করলে সংযোগ একবার সক্রিয় হয়। গোপন মান আপডেট করতে চালিয়ে যান:
+tr_secret_reactivate_hotspot_body=নতুন গোপন মান সংরক্ষণ করলে হটস্পট শুরু বা পুনরায় শুরু হয়। গোপন মান আপডেট করতে চালিয়ে যান:
+tr_secret_reactivate_title=সংরক্ষিত গোপন মান প্রতিস্থাপন করুন
+tr_secret_required=গোপন মান খালি হতে পারে না।
+tr_secret_restored=আগের গোপন মান পুনরুদ্ধার হয়েছে।
+tr_secret_restore_failed=আগের গোপন মান পুনরুদ্ধার করা যায়নি।
+tr_secret_saved_activation_failed=নতুন গোপন মান সংরক্ষিত হয়েছে, কিন্তু এটি দিয়ে সংযোগ সক্রিয় করা যায়নি।
+tr_startup_unknown_theme=সতর্কতা: ROFI_THEME_NAME "{value}"। বান্ডল করা hyprltm-net প্যালেটে ফিরে যাওয়া হচ্ছে।
+tr_status_menu_prompt=অবস্থা:
+tr_vpn_autoconnect_label=স্বয়ংক্রিয় সংযোগ:
+tr_vpn_details_message=VPN বিবরণ দেখান
+tr_vpn_dns4_label=IPv4 DNS:
+tr_vpn_dns6_label=IPv6 DNS:
+tr_vpn_menu_prompt=VPN:
+tr_vpn_none=কোনোটি নয়
+tr_vpn_not_active=VPN সক্রিয় হয়নি।
+tr_vpn_routes4_label=IPv4 রুট:
+tr_vpn_routes6_label=IPv6 রুট:
+tr_vpn_still_active=VPN এখনও সক্রিয়।
+tr_vpn_type_label=ধরন:
+tr_vpn_type_wireguard=WireGuard
+tr_warn_theme_producers=সতর্কতা: একাধিক তৈরি করা প্যালেট ইনস্টল আছে; ব্যবহার হচ্ছে {value}। এছাড়াও ইনস্টল করা আছে: {others}।
+tr_warn_missing_icon_font=সতর্কতা: ইনস্টল করা কোনো ফন্ট আইকন গ্লিফ কভার করে না। একটি Nerd Font ইনস্টল করুন (যেমন ttf-jetbrains-mono-nerd) অথবা icon_* সেটিংস পরিবর্তন করুন।
+tr_icons_hidden=আইকন লুকানো: Nerd Font ইনস্টল নেই।
+tr_wep_key_type_mismatch=কীটি প্রোফাইলে সংরক্ষিত WEP কী ধরনের সাথে মেলে না।
+tr_wep_key_updated_body=WEP কী সফলভাবে আপডেট হয়েছে:
+tr_wep_key_updated_summary=WEP কী আপডেট হয়েছে
+tr_wep_key_update_failed_body=WEP কী আপডেট করা যায়নি:
+tr_wep_key_update_failed_summary=WEP কী আপডেট ব্যর্থ
+tr_wifi_anonymous_identity_prompt=বেনামী পরিচয় লিখুন (ঐচ্ছিক):
+tr_wifi_ca_cert_missing=CA সার্টিফিকেট পাওয়া যায়নি:
+tr_wifi_ca_cert_prompt=CA সার্টিফিকেটের পথ লিখুন (সিস্টেম স্টোরের জন্য খালি):
+tr_wifi_eap_peap=PEAP (MSCHAPv2)
+tr_wifi_eap_ttls_mschapv2=TTLS (MSCHAPv2)
+tr_wifi_eap_ttls_pap=TTLS (PAP)
+tr_wifi_enterprise_prompt=EAP পদ্ধতি নির্বাচন করুন:
+tr_wifi_identity_prompt=এন্টারপ্রাইজ পরিচয় লিখুন:
+tr_wifi_identity_required=এন্টারপ্রাইজ পরিচয় খালি হতে পারে না।
+tr_wifi_menu_prompt=Wi-Fi:
+tr_wifi_security_enterprise=এন্টারপ্রাইজ (802.1X)
+tr_wifi_security_open=খোলা নেটওয়ার্ক (পাসওয়ার্ড ছাড়া)
+tr_wifi_security_personal=WPA2/WPA3 পাসওয়ার্ড
+tr_wifi_security_prompt=নেটওয়ার্ক নিরাপত্তা নির্বাচন করুন:
+tr_wifi_security_sae=শুধু WPA3 (SAE)
+tr_wifi_security_unsupported=অসমর্থিত Wi-Fi নিরাপত্তা:
+tr_wifi_security_wep=WEP কী (অনিরাপদ)
+tr_wifi_transition_compat=সামঞ্জস্য (WPA2/WPA3)
+tr_wifi_transition_prompt=এই নেটওয়ার্ক WPA2 এবং WPA3 সমর্থন করে। সংযোগ মোড নির্বাচন করুন:
+tr_wifi_transition_sae=শুধু WPA3 (SAE)
+tr_wifi_wep_key_prompt=WEP কী লিখুন:
+tr_wifi_wep_title=অনিরাপদ WEP নেটওয়ার্ক
+tr_wifi_wep_warning=WEP পুরনো এবং অনিরাপদ। নেটওয়ার্ক আপগ্রেড করা না গেলেই কেবল চালিয়ে যান।
+tr_wired_menu_prompt=তারযুক্ত:
+tr_wireguard_key_invalid=WireGuard ব্যক্তিগত কী 44 base64 অক্ষরের হতে হবে যা 32 বাইটে ডিকোড হয়।
+tr_wireguard_private_key_prompt=WireGuard ব্যক্তিগত কী লিখুন:
+tr_wpa_psk_invalid=WPA পাসওয়ার্ড 8 থেকে 63 ASCII অক্ষর বা 64 হেক্সাডেসিমেল সংখ্যার হতে হবে।
+

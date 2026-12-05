@@ -1,0 +1,42 @@
+name: Tests
+
+# CI stubs application tools. Arch-only installer packages, rofi 2.0, and matugen are outside this runner's scope.
+#
+# scripts/project-stats.sh belongs to the separate assets-only statistics
+# workflow. It is linted with the shipped scripts here, while
+# test-project-stats.sh exercises its API boundary with fixtures.
+#
+# git and jq are the non-coreutils prerequisites the tests use directly; both
+# are installed on the runner image. The tests also use standard shell
+# utilities. ShellCheck comes from the image, so a new check appears as a visible
+# CI change instead of being pinned away.
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - name: Check syntax and lint the shipped scripts
+        run: |
+          for script in hyprltm-net.sh modules/*.sh setup.sh uninstall.sh scripts/*.sh tests/lib.sh tests/run-all.sh tests/test-*.sh; do
+              bash -n "$script"
+          done
+          find tests/stubs -type f -print0 | xargs -0 -r -n1 bash -n
+          shellcheck --version
+          # Test scripts use intentional indirection and fixed assertions, so lint only the shipped scripts.
+          shellcheck hyprltm-net.sh modules/*.sh setup.sh uninstall.sh scripts/*.sh
+
+      - name: Run the test suite
+        run: bash tests/run-all.sh

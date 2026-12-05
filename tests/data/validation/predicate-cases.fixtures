@@ -1,0 +1,35 @@
+IPv6 DNS accepts the compressed formis_valid_ipv6_dns_server2001:4860:4860::8888accepted
+IPv6 DNS accepts an SNI suffixis_valid_ipv6_dns_server2001:db8::53#dns.exampleaccepted
+IPv6 DNS rejects a prefixis_valid_ipv6_dns_server2001:db8::53/64rejected
+IPv6 DNS rejects a bad SNIis_valid_ipv6_dns_server2001:db8::53#bad namerejected
+a single address list is acceptedis_valid_ipv4_cidr_list192.168.1.10/24accepted
+a two address list is acceptedis_valid_ipv4_cidr_list192.168.1.10/24,10.0.0.5/8accepted
+a trailing comma is acceptedis_valid_ipv4_cidr_list192.168.1.10/24,accepted
+an empty slot is skippedis_valid_ipv4_cidr_list192.168.1.10/24,,10.0.0.5/8accepted
+spaces around a comma are trimmedis_valid_ipv4_cidr_list 192.168.1.10/24 , 10.0.0.5/8 accepted
+an empty list is rejectedis_valid_ipv4_cidr_listrejected
+a comma-only list is rejectedis_valid_ipv4_cidr_list,rejected
+one bad entry rejects the listis_valid_ipv4_cidr_list192.168.1.10/24,badrejected
+a DNS list with an SNI entry is acceptedis_valid_ipv4_dns_list1.1.1.1,8.8.8.8#dns.googleaccepted
+a DNS list with a middle empty slot is acceptedis_valid_ipv4_dns_list1.1.1.1,,8.8.8.8accepted
+one bad DNS entry rejects the listis_valid_ipv4_dns_list1.1.1.1,300.1.1.1rejected
+a 1 byte SSID is acceptedis_valid_ssidaaccepted
+a 32 byte SSID is acceptedis_valid_ssid@SSID32@accepted
+a 33 byte SSID is rejectedis_valid_ssid@SSID33@rejected
+a 16 character CJK SSID is 48 bytes and rejectedis_valid_ssid@CJK16@rejected
+a 10 character CJK SSID is 30 bytes and acceptedis_valid_ssid@CJK10@accepted
+an empty SSID is rejectedis_valid_ssidrejected
+an SSID keeps a leading spaceis_valid_ssid netaccepted
+a line break is rejectedis_valid_ssidnet\nmorerejected
+a 7 byte passphrase is rejectedis_valid_wpa_psks3cretrejected
+an 8 byte passphrase is acceptedis_valid_wpa_psks3cret12accepted
+a 63 byte passphrase is acceptedis_valid_wpa_psk@A63@accepted
+64 hexadecimal digits are acceptedis_valid_wpa_psk@A64@accepted
+64 non-hexadecimal characters are rejectedis_valid_wpa_psk@G64@rejected
+a 90 byte passphrase is rejectedis_valid_wpa_psk@CJK30@rejected
+21 CJK characters are rejected as non-ASCIIis_valid_wpa_psk@CJK21@rejected
+22 CJK characters are rejected as non-ASCIIis_valid_wpa_psk@CJK22@rejected
+an empty passphrase is rejectedis_valid_wpa_pskrejected
+SAE accepts 3 charactersis_valid_sae_passwordabcaccepted
+SAE accepts 70 charactersis_valid_sae_password@A70@accepted
+SAE rejects an empty valueis_valid_sae_passwordrejected
