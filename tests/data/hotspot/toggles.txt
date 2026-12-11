@@ -1,0 +1,7 @@
+stop|yes|no|0
+stop-inactive|yes|yes|0
+stop-query-fail|yes|yes|0
+start|no|yes|0
+start-query-fail|no|yes|0
+inactive|no|no|0
+failed|no|yes|1

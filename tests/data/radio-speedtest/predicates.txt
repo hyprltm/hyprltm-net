@@ -1,0 +1,10 @@
+an enabled radio with an enabled switch is on|enabled|enabled|enabled|0
+a missing hardware switch does not block an enabled radio|enabled|missing|enabled|0
+a hard blocked radio is not on|enabled|disabled|enabled|1
+a software disabled radio is not on|enabled|enabled|disabled|1
+a hard blocked radio reached off|disabled|disabled|enabled|0
+a software disabled radio reached off|disabled|missing|disabled|0
+a radio still on did not reach off|disabled|missing|enabled|1
+a fully on radio did not reach off|disabled|enabled|enabled|1
+an empty reply does not pass as on|enabled|EMPTY|EMPTY|1
+an empty reply does not pass as off|disabled|EMPTY|EMPTY|1

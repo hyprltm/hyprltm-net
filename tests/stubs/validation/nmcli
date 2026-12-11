@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+if [ -n "${NMCLI_CALL_LOG:-}" ]; then
+    printf '%s\n' "$*" >> "$NMCLI_CALL_LOG"
+fi
+case " $* " in
+    *" -g SSID device wifi list "*)
+        [ "${NMCLI_WIFI_SSID_RC:-0}" -eq 0 ] || exit "$NMCLI_WIFI_SSID_RC"
+        bssid="${!#}"
+        [ "${NMCLI_WIFI_SSID_FAIL_BSSID:-}" != "$bssid" ] || { printf 'Error: access point lookup failed\n' >&2; exit 8; }
+        case "$bssid" in
+            02:00:00:00:0f:01) printf 'forged-one\nforged-two\n' ;;
+            02:00:00:00:0f:03) printf 'trailing\n\n' ;;
+            *)
+                [ -f "${NMCLI_WIFI_SSIDS:-}" ] || exit 0
+                awk -F: -v b="$bssid" 'index($0, b":") == 1 { sub("^" b ":", ""); print; exit }' "$NMCLI_WIFI_SSIDS"
+                ;;
+        esac
+        ;;
+    *" device wifi list "*)
+        [ "${NMCLI_WIFI_LIST_RC:-0}" -eq 0 ] || exit "$NMCLI_WIFI_LIST_RC"
+        [ -f "${NMCLI_WIFI_LIST:-}" ] && cat "$NMCLI_WIFI_LIST"
+        ;;
+    *" device status "*)
+        [ -f "${NMCLI_DEVICE_STATUS:-}" ] && cat "$NMCLI_DEVICE_STATUS"
+        ;;
+    *" connection show --active "*)
+        [ "${NMCLI_ACTIVE_QUERY_RC:-0}" -eq 0 ] || exit "$NMCLI_ACTIVE_QUERY_RC"
+        [ -f "${NMCLI_ACTIVE:-}" ] && cat "$NMCLI_ACTIVE"
+        ;;
+    *" connection show uuid-1 "*)
+        printf '802-11-wireless.ssid:my-net\n802-11-wireless.mode:infrastructure\n'
+        ;;
+esac
+exit 0

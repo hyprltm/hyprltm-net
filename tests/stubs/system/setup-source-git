@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# Supplies a marked checkout without network access and records clone privacy.
+printf '%s\n' "$*" >> "$SYSTEM_GIT_LOG"
+if [ "$1" = clone ]; then
+    if [ "${SYSTEM_CLONE_FAIL:-0}" = 1 ]; then
+        exit 1
+    fi
+    for argument do destination=$argument; done
+    printf '%s\t%s\n' "$destination" "$(stat -c '%a' "$(dirname "$destination")")" \
+        >> "$SYSTEM_GIT_DIRS"
+    cp -a "$SYSTEM_CLONE_SOURCE/." "$destination"
+fi
+exit 0

@@ -1,0 +1,17 @@
+success|HOME/wg0.conf|~/wg0.conf|ok|ok|ok|yes|NEW|ok|||
+output-fallback|HOME/output.conf|HOME/output.conf|no-new-uuid|ok|ok|yes|NEW|ok|||
+import-fail|HOME/wg2.conf|HOME/wg2.conf|fail|ok|ok|yes|NEW|ok|Import failed|The profile could not be imported (Erreur : impossible d importer le fichier.)|error
+pre-fail|HOME/pre-fail.conf|HOME/pre-fail.conf|ok|pre-fail|ok|yes|NEW|ok|Import failed|The profile could not be imported|error
+post-fail|HOME/post-fail.conf|HOME/post-fail.conf|ok|post-fail|ok|yes|NEW|ok|Import failed|The profile could not be imported|error
+post-fail-unknown|HOME/post-unknown.conf|HOME/post-unknown.conf|ok|post-fail|ok|yes|EMPTY|ok|Import failed|LEFTOVER|error
+modify-fail|HOME/modify-fail.conf|HOME/modify-fail.conf|ok|ok|fail|yes|NEW|ok|Import failed|The profile could not be imported (modify failed)|error
+modify-fail-cleanup-fail|HOME/modify-cleanup-fail.conf|HOME/modify-cleanup-fail.conf|ok|ok|fail|yes|NEW|fail|Import failed|LEFTOVER_DELETE|error
+ambiguous|HOME/ambiguous.conf|HOME/ambiguous.conf|multi-new|ok|ok|yes|EMPTY|ok|Import failed|LEFTOVER|error
+ambiguous-output|HOME/ambiguous-output.conf|HOME/ambiguous-output.conf|multi-new|ok|ok|yes|NEW|ok|||
+unknown|WORK/notes.txt|WORK/notes.txt|ok|ok|ok|yes|NEW|ok|Import failed|Unknown VPN type|error
+plugin-missing|HOME/office.ovpn|HOME/office.ovpn|ok|ok|ok|no|NEW|ok|Import failed|OpenVPN plugin missing|error
+openvpn-success|HOME/home.ovpn|HOME/home.ovpn|ok|ok|ok|yes|NEW|ok|||
+missing|-|WORK/missing.conf|ok|ok|ok|yes|NEW|ok|Import failed|File not found|error
+bare-tilde|-|~|ok|ok|ok|yes|NEW|ok|Import failed|File not found|error
+user-tilde|-|~nobody/wg3.conf|ok|ok|ok|yes|NEW|ok|Import failed|File not found|error
+cancel|-|EMPTY|ok|ok|ok|yes|NEW|ok|||

@@ -1,0 +1,6 @@
+#!/bin/sh
+for argument do destination=$argument; done
+if [ "$destination" = "$PROBE_RESTORE_DESTINATION" ]; then
+    exit 1
+fi
+exec "$PROBE_REAL_CP" "$@"

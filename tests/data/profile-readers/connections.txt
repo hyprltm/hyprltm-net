@@ -1,0 +1,10 @@
+u-wifi-1:802-11-wireless:activated:Home:Net
+u-wifi-ap:802-11-wireless::Cafe AP
+u-wifi-2:802-11-wireless::Home:Net
+u-wg-1:wireguard::Work\VPN
+u-vpn-1:vpn:activated:Office VPN
+u-vpn-2:vpn::Abu al-Mu'tasim
+u-eth-1:802-3-ethernet:activated:Wired:1
+u-eth-2:ethernet::Wired duplicate
+u-bt-1:bluetooth::Phone
+u-loop-1:loopback::lo

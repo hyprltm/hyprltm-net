@@ -1,0 +1,13 @@
+#!/bin/sh
+destination=""
+previous=""
+for argument do previous=$destination; destination=$argument; done
+if [ "$destination" = "$PROBE_FAIL_DESTINATION" ]; then
+    case "$previous" in
+        */hyprltm-net-desktop.*)
+            printf 'late copy failure: %s\n' "$destination" >> "$PROBE_FAILURE_LOG"
+            exit 1
+            ;;
+    esac
+fi
+exec "$PROBE_REAL_CP" "$@"

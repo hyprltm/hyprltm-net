@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -u
+
+call_number=$(cat "$ROFI_COUNT" 2>/dev/null)
+[ -n "$call_number" ] || call_number=0
+call_number=$((call_number + 1))
+printf '%s\n' "$call_number" > "$ROFI_COUNT"
+printf '%s\n' "$@" > "$ROFI_ARGV_DIR/$call_number"
+printf '%s\n' "$@" >> "$ROFI_ARGV_LOG"
+cat > "$ROFI_STDIN_DIR/$call_number"
+selected_row=$(sed -n "${call_number}p" "$ROFI_ROWS")
+menu_status=$(sed -n "${call_number}p" "$ROFI_STATUSES")
+printf '%s' "$selected_row"
+exit "${menu_status:-0}"

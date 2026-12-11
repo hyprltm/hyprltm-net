@@ -1,0 +1,57 @@
+// ltmnight Palette for Rofi
+//
+// A complete theme: the block below supplies the default palette and the import
+// at the end adds the shared geometry, so selecting this file paints the whole
+// menu.
+
+* {
+    // Use a Nerd Font for text and icon glyphs. setup installs JetBrainsMono only on Arch and prints a manual font note elsewhere.
+    font: "JetBrainsMono Nerd Font 12";
+
+    ltmnight0: #282a36; /* Background */
+    ltmnight1: #44475a; /* Current Line / Secondary Background */
+    ltmnight2: #f8f8f2; /* Foreground Text */
+    ltmnight3: #a0a4c0; /* Scrollbar Handle, lightened to clear 3:1 on the track */
+    ltmnight4: #ff5555; /* Red / Errors */
+    ltmnight5: #ffb86c; /* Orange / Warnings */
+    ltmnight6: #f1fa8c; /* Yellow, retained for theme compatibility */
+    ltmnight7: #50fa7b; /* Green / Success */
+    ltmnight8: #8be9fd; /* Cyan / Info */
+    ltmnight9: #bd93f9; /* Purple, retained for theme compatibility */
+    ltmnight10: #ff79c6; /* Pink / Accent */
+    ltmnight11: #a0a4c0; /* Gray, retained for theme compatibility */
+
+
+
+    background: rgba(40, 42, 54, 0.94);
+    foreground: @ltmnight2;
+
+    accent:  @ltmnight10;
+
+    // Each raised surface has its own token, so a generator with distinct
+    // roles can separate them. The bundled palettes point all four fills at
+    // one scale step, which keeps the original look and lets one edit move
+    // them together.
+    window-frame: @ltmnight1;
+    search-field: @ltmnight1;
+    search-field-text: @ltmnight2;
+    selected-row: @ltmnight1;
+    selected-row-text: @ltmnight2;
+    scrollbar-track: @ltmnight1;
+    scrollbar-handle: @ltmnight3;
+
+    prompt: #b8bcd6; /* 4.88:1 on the #44475a field */
+    placeholder: #b8bcd6;
+
+    message-background: transparent;
+    message-border: @ltmnight8;
+    message-text: @ltmnight8;
+
+    error-message: @ltmnight4;
+    warning-message: @ltmnight5;
+    success-message: @ltmnight7;
+    info-message: @ltmnight8;
+}
+
+// The include carries the extension because rofi resolves the name as written.
+@import "hyprltm-net-layout.rasi"

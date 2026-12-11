@@ -1,0 +1,30 @@
+// ltmpaper: the LTMPaper palette on the standard layout.
+// Select with ROFI_THEME_NAME=ltmpaper.
+
+@theme "hyprltm-net"
+
+* {
+    background: rgba(246, 242, 234, 0.94);
+    window-frame: #d8cfc0;
+    search-field: #d8cfc0;
+    search-field-text: #2a2733;
+    selected-row: #d8cfc0;
+    selected-row-text: #2a2733;
+    scrollbar-track: #d8cfc0;
+    scrollbar-handle: #656070;
+
+    foreground: #2a2733;
+    prompt: #4f4a59; /* 5.54:1 on the #d8cfc0 field */
+    placeholder: #4f4a59;
+
+    accent: #8a4a1f;
+
+    warning-message: #8a5a00;
+    success-message: #2b7048;
+    info-message: #2b6f95;
+    error-message: #b23b3b;
+
+    message-background: transparent;
+    message-border: #2b6f95;
+    message-text: #2b6f95;
+}

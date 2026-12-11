@@ -1,0 +1,11 @@
+deactivate|u-vpn-1|Office VPN|activated|0||no|0||yes|
+down-fail|u-vpn-1|Office VPN|activated|1|Error: down failed|no|0||yes|
+down-stays|u-vpn-1|Office VPN|activated|0||yes|0||yes|
+down-zero-still-active|u-vpn-1|Office VPN|activated|0||yes|0||yes|
+down-query-fail|u-vpn-1|Office VPN|activated|0||yes|0||yes|
+activate|u-vpn-2|Home: VPN||0||no|0||yes|
+up-fail|u-vpn-2|Home: VPN||0||no|1|Error: missing plugin|yes|
+retry|u-vpn-2|Home: VPN||0||no|1|Error: missing plugin|yes|Try Again
+up-inactive|u-vpn-2|Home: VPN||0||no|0||no|
+up-query-fail|u-vpn-2|Home: VPN||0||no|0||yes|Cancel
+up-silent|u-vpn-2|Home: VPN||0||no|1||yes|

@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+output=""
+while [ "$#" -gt 0 ]; do
+    case "$1" in
+        -o) output="$2"; shift 2 ;;
+        *) shift ;;
+    esac
+done
+cat > /dev/null
+[ -z "${QR_PATH_LOG:-}" ] || printf '%s\n' "$output" >> "$QR_PATH_LOG"
+if [ -e "$output" ]; then
+    printf 'present\n' > "$QR_ENCODE_STATE"
+else
+    printf 'absent\n' > "$QR_ENCODE_STATE"
+fi
+printf 'PNG' > "$output"
+# Walk to the launcher rather than assuming the immediate parent is the app;
+# this keeps the signal test stable if a caller adds a subshell.
+target=$PPID
+while [ -n "$target" ] && [ "$target" -gt 1 ]; do
+    case "$(ps -o args= -p "$target" 2>/dev/null)" in
+        *hyprltm-net.sh*) break ;;
+    esac
+    target=$(ps -o ppid= -p "$target" 2>/dev/null | tr -d ' ')
+done
+case "$QR_SIGNAL_CASE" in
+    INT) kill -INT "$target" ;;
+    TERM) kill -TERM "$target" ;;
+    KILL) kill -KILL "$target" ;;
+esac
+exit 0

@@ -1,0 +1,104 @@
+name: Tests
+
+# The Ubuntu job is the fast stub runner. The Arch container job installs the
+# real packages in a clean image, runs the suite as a non-root user, and
+# exercises the dependency-install path.
+#
+# git and jq are the non-coreutils prerequisites the tests use directly.
+# diffutils and procps-ng provide cmp and ps. ShellCheck comes from the image,
+# so a new check appears as a visible CI change instead of being pinned away.
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Check syntax and lint the shipped scripts
+        run: |
+          for script in hyprltm-net.sh modules/*.sh setup.sh uninstall.sh tests/lib.sh tests/run-all.sh tests/test-*.sh; do
+              bash -n "$script"
+          done
+          find tests/stubs -type f -print0 | xargs -0 -r -n1 bash -n
+          shellcheck --version
+          # Test scripts use intentional indirection and fixed assertions, so lint only the shipped scripts.
+          shellcheck hyprltm-net.sh modules/*.sh setup.sh uninstall.sh
+
+      - name: Run the test suite
+        run: bash tests/run-all.sh
+
+  arch:
+    name: Arch container
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    container:
+      image: archlinux:latest
+    steps:
+      # The base image has no git or tar, and checkout needs both before the
+      # workspace exists.
+      - name: Install checkout tools
+        run: pacman -Syyu --noconfirm --needed git tar
+
+      - name: Check out the repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Install the runtime and test packages
+        run: |
+          pacman -S --noconfirm --needed \
+              bash coreutils diffutils procps-ng jq \
+              rofi networkmanager qrencode dnsmasq \
+              ttf-jetbrains-mono-nerd sudo
+
+      # The permission tests chmod files, so they must run as a normal user,
+      # not root. The workspace is copied because the bind mount is owned by
+      # the runner, not by tester.
+      - name: Prepare the test user and workspace
+        run: |
+          useradd -m -u 1000 tester
+          printf 'tester ALL=(ALL) NOPASSWD: ALL\n' > /etc/sudoers.d/tester
+          chmod 440 /etc/sudoers.d/tester
+          cp -a "$GITHUB_WORKSPACE" /tmp/repo
+          chown -R tester:tester /tmp/repo
+
+      - name: Run the suite on Arch
+        run: |
+          sudo -u tester env HOME=/home/tester \
+              bash -c 'cd /tmp/repo && bash tests/run-all.sh'
+
+      - name: Install, verify, and uninstall
+        run: |
+          sudo -u tester env HOME=/home/tester bash -c '
+              set -e
+              cd /tmp/repo
+              bash setup.sh --checkout --yes
+              /home/tester/.local/bin/hyprltm-net --version
+              printf "y\n" | /home/tester/.local/share/hyprltm-net/uninstall.sh
+              test -x /home/tester/.local/share/hyprltm-net/uninstall.sh
+          '
+
+      - name: Exercise the dependency install
+        run: |
+          pacman -R --noconfirm rofi networkmanager qrencode dnsmasq ttf-jetbrains-mono-nerd
+          sudo -u tester env HOME=/home/tester/deps-home bash -c '
+              set -e
+              mkdir -p "$HOME"
+              cd /tmp/repo
+              bash setup.sh --checkout --yes
+              command -v rofi nmcli qrencode dnsmasq
+              /home/tester/deps-home/.local/bin/hyprltm-net --version
+              printf "y\n" | /home/tester/deps-home/.local/share/hyprltm-net/uninstall.sh --purge
+          '
+          pacman -Q rofi networkmanager qrencode dnsmasq ttf-jetbrains-mono-nerd

@@ -1,0 +1,23 @@
+#!/bin/sh
+{
+    printf 'CALL\n'
+    for argument in "$@"; do
+        printf '[%s]\n' "$argument"
+    done
+} >> "$ROFI_ARGS_LOG"
+
+rows=$(cat)
+printf '%s\n' "$rows" >> "$ROFI_ROWS_LOG"
+selected_row=""
+while IFS= read -r row; do
+    row_label=${row#"${row%%[![:space:]]*}"}
+    if [ "$row_label" = "$ROFI_EXIT_LABEL" ]; then
+        selected_row=$row
+        break
+    fi
+done <<EOF
+$rows
+EOF
+printf '%s\n' "$selected_row" >> "$ROFI_SELECTION_LOG"
+[ -n "$selected_row" ] || exit 2
+printf '%s\n' "$selected_row"

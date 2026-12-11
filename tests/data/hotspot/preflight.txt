@@ -1,0 +1,5 @@
+cancel-ssid||0|||
+long-ssid|LONG|0|||
+cancel-security|MySpot|3|||
+short-password|MySpot|0|SHORT|HOME|
+cancel-password|MySpot|0|EMPTY|HOME|

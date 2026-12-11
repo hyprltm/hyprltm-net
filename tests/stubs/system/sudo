@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Installer prompts must never reach a real privilege-escalation command.
+printf '%s\n' "$*" >> "$SYSTEM_SUDO_LOG"
+exit 1

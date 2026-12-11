@@ -1,0 +1,88 @@
+#!/usr/bin/env bash
+set -u
+
+work="$HYPRLTM_TEST_WORK"
+args=("$@")
+printf '%s\n' "$*" >> "$work/nmcli.cmd"
+printf 'ARG:%s\n' "${args[@]}" >> "$work/nmcli.log"
+[ "${args[0]:-}" != --wait ] || args=("${args[@]:2}")
+
+case "${args[0]:-} ${args[1]:-} ${args[2]:-} ${args[3]:-}" in
+    "--colors no --escape no")
+        if [[ "$*" == *"--fields UUID connection show --active"* ]]; then
+            [ "${ACTIVE_QUERY_RC:-0}" -eq 0 ] || exit "$ACTIVE_QUERY_RC"
+            cat "$work/active"
+            exit 0
+        fi
+        if [[ "$*" == *"--fields PERMISSION,VALUE general permissions"* ]]; then
+            printf 'org.freedesktop.NetworkManager.settings.modify.own:yes\n'
+            printf 'org.freedesktop.NetworkManager.settings.modify.system:yes\n'
+            exit 0
+        fi
+        ;;
+    "-g connection.type connection show")
+        printf '802-11-wireless\n'
+        ;;
+    "-e no -g connection.type")
+        printf '802-11-wireless\n'
+        ;;
+    "-e no -g connection.permissions")
+        printf 'user:%s:\n' "$(id -un)"
+        ;;
+    "-e no -g 802-11-wireless-security.key-mgmt")
+        printf 'wpa-psk\n'
+        ;;
+    "-e no -g 802-11-wireless-security.psk-flags")
+        printf '0\n'
+        ;;
+    "-s -g 802-11-wireless-security.psk connection")
+        [ ! -f "$work/secret-value" ] || cat "$work/secret-value"
+        ;;
+    "-e no -g connection.uuid")
+        [ "${UUID_BY_ID_RC:-0}" -eq 0 ] || exit "$UUID_BY_ID_RC"
+        [ ! -f "$work/added" ] || printf 'uuid-created\n'
+        ;;
+esac
+case "${args[0]:-} ${args[1]:-}" in
+    "connection add")
+        printf 'x\n' >> "$work/add.count"
+        [ "${ADD_RC:-0}" -eq 0 ] || exit "$ADD_RC"
+        : > "$work/added"
+        ;;
+    "connection up")
+        printf 'x\n' >> "$work/up.count"
+        last="${args[${#args[@]}-1]}"
+        if [ -f "$last" ]; then
+            secret_content=$(cat "$last")
+            printf 'mode=%s\n' "$(stat -c %a "$last")" >> "$work/secret.log"
+            printf 'content=%s\n' "$secret_content" >> "$work/secret.log"
+            case "$secret_content" in
+                802-11-wireless-security.psk:*) printf '%s\n' "${secret_content#802-11-wireless-security.psk:}" > "$work/secret-value" ;;
+            esac
+        fi
+        rc=$(sed -n "$(( $(wc -l < "$work/up.count") ))p" "$work/up.queue")
+        [ -n "$rc" ] || rc=0
+        [ "$rc" -eq 0 ] || exit "$rc"
+        previous=""
+        for arg in "${args[@]}"; do
+            if [ "$previous" = uuid ]; then activated_uuid="$arg"; break; fi
+            previous="$arg"
+        done
+        if [ "${UP_ADDS:-yes}" = yes ] && [ -n "${activated_uuid:-}" ]; then
+            grep -qxF -- "$activated_uuid" "$work/active" 2>/dev/null || printf '%s\n' "$activated_uuid" >> "$work/active"
+        fi
+        ;;
+    "connection modify")
+        printf 'x\n' >> "$work/modify.count"
+        [ "${MODIFY_RC:-0}" -eq 0 ] || exit "$MODIFY_RC"
+        if [[ " $* " == *" 802-11-wireless-security.psk-flags 2 "* ]]; then
+            : > "$work/secret-value"
+        fi
+        ;;
+    "connection delete")
+        printf 'x\n' >> "$work/delete.count"
+        [ "${DELETE_RC:-0}" -eq 0 ] || { printf 'cleanup failed\n' >&2; exit "$DELETE_RC"; }
+        rm -f "$work/added"
+        ;;
+esac
+exit 0

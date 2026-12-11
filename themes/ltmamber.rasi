@@ -1,0 +1,30 @@
+// ltmamber: the LTMAmber palette on the standard layout.
+// Select with ROFI_THEME_NAME=ltmamber.
+
+@theme "hyprltm-net"
+
+* {
+    background: rgba(25, 20, 16, 0.94);
+    window-frame: #2e231a;
+    search-field: #2e231a;
+    search-field-text: #f3e7d7;
+    selected-row: #2e231a;
+    selected-row-text: #f3e7d7;
+    scrollbar-track: #2e231a;
+    scrollbar-handle: #a3907c;
+
+    foreground: #f3e7d7;
+    prompt: #f0a35e;
+    placeholder: #a3907c;
+
+    accent: #e2704f;
+
+    warning-message: #f2d06b;
+    success-message: #a6cf8f;
+    info-message: #8fc7d4;
+    error-message: #ef6f6f;
+
+    message-background: transparent;
+    message-border: #8fc7d4;
+    message-text: #8fc7d4;
+}
