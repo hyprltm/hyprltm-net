@@ -1,0 +1,2 @@
+#!/bin/sh
+printf 'org.freedesktop.Notifications\n'

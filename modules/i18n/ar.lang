@@ -1,0 +1,391 @@
+# =============================================================================
+#                               TRANSLATIONS
+# =============================================================================
+
+tr_checking_wifi_status=جارٍ التحقق من حالة Wi-Fi... الرجاء الانتظار.
+tr_checking_radio_states=جارٍ التحقق من حالة الراديو...
+tr_scanning_networks=جارٍ مسح الشبكات... الرجاء الانتظار.
+tr_wifi_scan_invalid=تجاهل مسح Wi-Fi بيانات شبكة ذات تنسيق غير صالح.
+tr_wifi_scan_failed=فشل مسح Wi-Fi. تحقق من أن NetworkManager يعمل ثم أعد المسح.
+tr_connecting_to=جارٍ الاتصال بـ
+tr_disconnecting_from=جارٍ قطع الاتصال من
+tr_please_wait=... الرجاء الانتظار.
+tr_disable_message=تعطيل Wi-Fi
+tr_enable_message=تمكين Wi-Fi
+tr_interface_message=الواجهة:
+tr_known_connections_message=الاتصالات المعروفة
+tr_available_networks_message=الشبكات المتاحة
+tr_available_vpn_profiles_message=ملفات VPN المتاحة
+tr_autoconnect_message=اتصال تلقائي
+tr_ipv4_config_message=إعدادات IPv4
+tr_ipv6_config_message=إعدادات IPv6
+tr_connection_details_message=تفاصيل الاتصال
+tr_ip_addr=عنوان IP
+tr_gateway=البوابة
+tr_signal_strength=قوة الإشارة
+tr_speed=سرعة الاتصال
+tr_frequency=التردد
+tr_mac_addr=عنوان MAC
+tr_device=الواجهة
+tr_autoip_message=IP تلقائي (DHCP)
+tr_autodns_message=DNS تلقائي
+tr_address_message=العناوين
+tr_gateway_message=البوابة:
+tr_dns_config_message=إعدادات DNS
+tr_forget_message=نسيان الاتصال
+tr_wireguard_enable_message=تبديل VPN
+tr_rename_connection_message=إعادة تسمية الاتصال
+tr_hidden_message=الاتصال بشبكة مخفية
+tr_refresh_scan_message=تحديث المسح
+tr_no_configured_vpns=لا توجد اتصالات VPN مكونة.
+tr_no_saved_connections=لا توجد اتصالات محفوظة.
+tr_no_active_connection=لا يوجد اتصال نشط.
+tr_no_wifi_interface=لا توجد واجهة Wi-Fi.
+tr_no_ethernet_device=لا يوجد جهاز إيثرنت.
+tr_no_wifi_networks_found=لم يتم العثور على شبكات Wi-Fi.
+tr_hotspot_menu_prompt=مدير نقطة الاتصال
+tr_hotspot_status_label=نقطة اتصال Wi-Fi
+tr_hotspot_broadcasting=بث
+tr_connect_wired_connection=اتصل عبر الكابل
+tr_manage_wired_connections=إدارة الاتصالات السلكية
+tr_import_vpn_message=استيراد VPN
+tr_import_vpn_prompt=أدخل مسار ملف VPN:
+tr_status_message=الحالة:
+tr_status_connected_to=متصل بـ
+tr_status_connected=متصل
+tr_status_disconnected=غير متصل
+
+tr_status_disabled=معطل
+tr_connect_now_message=اتصل الآن
+tr_disconnect_message=قطع الاتصال
+tr_notice_import_success_summary=تم الاستيراد بنجاح
+tr_notice_import_success_body=تم استيراد ملف VPN.
+tr_notice_import_error_summary=فشل الاستيراد
+tr_notice_import_error_body=حدث خطأ أثناء استيراد ملف VPN.
+tr_vpn_import_leftover=لا يزال ملف تعريف VPN المستورد موجودًا بعد فشل عملية التراجع.
+tr_vpn_import_unidentified=لا يزال ملف تعريف VPN المستورد موجودًا لأن UUID الجديد الخاص به لم يتم تحديده.
+tr_notice_file_not_found_body=الملف غير موجود:
+
+tr_airplane_mode_message=تم تفعيل وضع الطائرة
+tr_airplane_on=وضع الطائرة مفعل
+tr_airplane_off=وضع الطائرة معطل
+
+tr_qrcode_message=رمز QR للاتصال
+tr_qrcode_generating=جارٍ إنشاء رمز QR...
+tr_qrcode_error=فشل إنشاء رمز QR.
+tr_qrcode_no_password=(بدون كلمة مرور)
+
+tr_hotspot_message=إنشاء نقطة اتصال
+tr_hotspot_ssid_prompt=أدخل اسم نقطة الاتصال:
+tr_hotspot_password_prompt=أدخل كلمة مرور نقطة الاتصال (8 أحرف على الأقل):
+tr_hotspot_ssid_length=يجب أن يكون اسم الشبكة بين 1 و32 بايت.
+tr_hotspot_password_length=يجب أن تكون كلمة المرور من 8 إلى 63 حرفًا ASCII، أو 64 رقمًا ست عشريًا.
+tr_hotspot_creating=جارٍ إنشاء نقطة الاتصال...
+tr_hotspot_starting=جارٍ بدء نقطة الاتصال...
+tr_hotspot_stopping=جارٍ إيقاف نقطة الاتصال...
+tr_hotspot_success=تم إنشاء نقطة الاتصال بنجاح!
+tr_hotspot_error=فشل إنشاء نقطة الاتصال.
+tr_notice_unknown_vpn_type_body=نوع ملف VPN غير معروف. استخدم .conf أو .ovpn.
+tr_vpn_no_openvpn=إضافة OpenVPN مفقودة: ثبّت NetworkManager-openvpn ثم أعد استيراد الملف.
+
+tr_select_interface_prompt=اختر الواجهة:
+tr_ask_password_prompt=أدخل كلمة المرور:
+tr_menu_dns_prompt=أدخل DNS (مثال: 8.8.8.8):
+tr_menu_dns_sure_prompt_1=إزالة DNS 
+tr_menu_dns_sure_prompt_2=؟
+tr_menu_ip_config_gateway_prompt=أدخل البوابة (مثال: 192.168.1.1):
+tr_menu_addresses_prompt=أدخل العناوين (مفصولة بفواصل):
+tr_menu_addresses_sure_prompt_1=إزالة العنوان 
+tr_menu_addresses_sure_prompt_2=؟
+tr_forget_connection_sure_prompt_1=هل أنت متأكد من نسيان 
+tr_forget_connection_sure_prompt_2=؟
+tr_forget_connection_confirm=هل أنت متأكد؟
+tr_failed_forget=تعذر نسيان الاتصال.
+tr_mac_failed=لم يتغير إعداد عنوان MAC.
+tr_menu_addresses_last_sure=إزالة هذا العنوان تمسح البوابة وتحوّل الملف إلى العنونة التلقائية:
+tr_menu_ip_auto_clear_sure=التبديل إلى العنونة التلقائية يمسح العناوين الحالية والبوابة:
+tr_rename_connection_prompt=أدخل الاسم الجديد:
+tr_connect_hidden_prompt=أدخل اسم الشبكة المخفية:
+
+tr_notice_connected_summary=متصل
+tr_notice_disconnected_summary=قطع الاتصال
+tr_notice_error_summary=خطأ في الاتصال
+tr_notice_connected_body=تم الاتصال بنجاح.
+tr_notice_disconnected_body=تم قطع الاتصال.
+tr_notice_error_body=حدث خطأ.
+tr_notice_error_disconnect_body=حدث خطأ أثناء قطع الاتصال.
+
+tr_show_password_message=إظهار كلمة المرور
+tr_hide_password_message=إخفاء كلمة المرور
+tr_confirm_password_message=تأكيد كلمة المرور
+tr_edit_password_message=تعديل كلمة المرور
+tr_edit_password_prompt=أدخل كلمة المرور الجديدة:
+tr_password_updated_summary=نجاح تحديث كلمة المرور
+tr_password_updated_body=تم تحديث كلمة مرور الاتصال بنجاح.
+tr_password_update_failed_summary=فشل تحديث كلمة المرور
+tr_password_update_failed_body=تعذر تحديث كلمة مرور الاتصال.
+
+tr_captive_portal_title=بوابة مقيدة
+tr_captive_portal_message=الكشف عن بوابة مقيدة
+tr_open_browser=فتح المتصفح
+
+tr_speedtest_menu=اختبار السرعة
+tr_speedtest_running=جارٍ اختبار السرعة...
+tr_speedtest_error=فشل اختبار السرعة.
+tr_speedtest_no_curl=اختبار السرعة يتطلب curl. الرجاء تثبيت curl.
+tr_speedtest_no_ping=اختبار السرعة يتطلب ping. الرجاء تثبيت iputils/ping.
+tr_ping=اختبار الاتصال
+
+# Error dialog
+tr_try_again=حاول مرة أخرى
+
+# Dialog / window titles
+tr_success=نجاح
+tr_error=خطأ
+tr_password_actions=إدارة كلمة المرور
+tr_connection_failed=فشل الاتصال
+
+# Status menu
+tr_active_connection_details=تفاصيل الاتصال النشط
+tr_all_device_status=حالة جميع الأجهزة
+
+# Main menu
+tr_wifi=Wi-Fi
+tr_on=تشغيل
+tr_off=إيقاف
+tr_open_short=مفتوح
+tr_secured_short=محمي
+tr_active_short=نشط
+tr_bt_label=بلوتوث
+tr_mobile_label=خلوي (WWAN)
+tr_no_modem=لا يوجد مودم
+tr_no_adapter=لا يوجد محول
+
+tr_wired=سلكي
+tr_vpn_short=VPN
+tr_saved_connections=الاتصالات المحفوظة
+tr_status_short=الحالة
+
+# Connection profile
+tr_disconnecting=جارٍ قطع الاتصال...
+tr_disconnected_body=تم قطع الاتصال عن
+tr_connection_renamed=تمت إعادة تسمية الاتصال
+tr_failed_rename=فشلت إعادة التسمية
+tr_failed_disconnect=فشل قطع الاتصال.
+tr_mac_randomization=عشوائية MAC
+tr_mac_disabled=معطل
+tr_mac_enabled=مفعل
+
+# Hotspot
+tr_create_hotspot=إنشاء نقطة اتصال
+tr_manage_saved_hotspots=إدارة نقاط الاتصال المحفوظة
+tr_delete_hotspot_profile=حذف ملف نقطة الاتصال
+tr_stop_hotspot=إيقاف نقطة الاتصال
+tr_enable_hotspot=تمكين نقطة الاتصال
+tr_hotspot_started=تم بدء نقطة الاتصال
+tr_hotspot_active=نشط:
+tr_failed_start_hotspot=فشل بدء نقطة الاتصال.
+tr_hotspot_profile_deleted=تم حذف ملف نقطة الاتصال.
+tr_disconnecting_wifi=جارٍ قطع اتصال Wi-Fi...
+tr_hotspot_created=تم إنشاء نقطة الاتصال
+
+# Wired
+tr_connect_wired=اتصال سلكي
+
+# IP config prompts
+tr_enter_ip=أدخل IP (مثال:
+tr_enter_gateway=أدخل البوابة (مثال:
+tr_enter_dns=أدخل خادم DNS (اختياري، مثال: 8.8.8.8)
+tr_enter_dns_simple=أدخل خادم DNS (مثال: 1.1.1.1)
+
+# QR
+tr_scan_to_connect=مسح للاتصال
+
+# Misc
+tr_proceed=متابعة
+tr_info=معلومات
+
+# Airplane mode
+tr_enable_wifi=تمكين Wi-Fi فقط
+tr_disable_wifi_only=تعطيل Wi-Fi فقط
+tr_full_airplane=وضع الطائرة الكامل
+tr_airplane_options=خيارات وضع الطائرة
+tr_disabling_radios=جارٍ تعطيل الراديو...
+tr_enabling_radios=جارٍ تمكين الراديو...
+tr_radio_change_failed=تعذر تغيير هذه الأجهزة اللاسلكية:
+tr_disabling_wifi=جارٍ تعطيل Wi-Fi...
+tr_enabling_wifi=جارٍ تمكين Wi-Fi...
+tr_wifi_turned_off=تم إيقاف Wi-Fi
+tr_wifi_turned_on=تم تشغيل Wi-Fi
+
+# BT Tether
+tr_bt_is_off=البلوتوث متوقف
+tr_cancel=إلغاء
+tr_manage=الإدارة
+
+# Connection messages
+tr_cancelled_no_password=تم إلغاء الاتصال. لم يتم تقديم كلمة مرور.
+tr_invalid_option=خيار غير صالح
+
+# Startup errors (loaded before core)
+tr_startup_no_rofi=rofi غير مثبت. يرجى تثبيته.
+tr_startup_no_nmcli=nmcli غير موجود. يرجى تثبيت NetworkManager.
+tr_startup_temp_dir=تعذر إنشاء دليل مؤقت.
+tr_startup_bad_theme=تحذير: ROFI_NETWORK_MANAGER_THEME "{value}" غير موجود أو غير قابل للقراءة. سيتم الرجوع إلى الكشف التلقائي.
+tr_warn_missing_rasi=السمة غير موجودة
+tr_warn_missing_rasi_colors=ملف ألوان السمة غير موجود، استخدام القيم الافتراضية.
+
+# Connection error details
+tr_clean_incorrect_pwd=كلمة المرور غير صحيحة.
+tr_clean_network_not_found=لم يتم العثور على الشبكة.
+tr_clean_refused=تم رفض الاتصال.
+tr_clean_timeout=انتهت مهلة الاتصال.
+tr_clean_cancelled=تم إلغاء العملية.
+
+tr_gathering_details=جارٍ جمع التفاصيل...
+tr_bt_power_failed=فشل تشغيل البلوتوث
+
+tr_warn_no_notification=لم يتم العثور على خدمة إشعارات
+tr_warn_no_notification_desc=يمكنك المتابعة، لكنك لن تتلقى إشعارات سطح المكتب.
+tr_saved_hotspots_title=نقاط الاتصال المحفوظة
+tr_no_saved_hotspots=لم يتم العثور على نقاط اتصال محفوظة.
+tr_hotspot_no_dnsmasq=تبعية مفقودة: 'dnsmasq'\nمطلوب لتعيين عناوين IP للأجهزة المتصلة.\nقم بتثبيته باستخدام مدير الحزم.
+tr_btctl_not_found=bluetoothctl غير موجود
+tr_no_saved_wired=لا توجد اتصالات سلكية محفوظة.
+tr_wifi_disconnect_title=مطلوب قطع اتصال Wi-Fi
+tr_hotspot_will_disconnect=سيؤدي بدء نقطة الاتصال إلى قطع اتصال Wi-Fi الحالي.\nهل تريد المتابعة؟
+tr_hotspot_disconnect_msg=سيؤدي بدء نقطة الاتصال إلى قطع اتصالك بشبكة Wi-Fi الحالية.\nبطاقتك لا تستطيع القيام بالأمرين معًا.
+
+tr_bt_tether_menu=الاتصال عبر البلوتوث
+tr_bt_scanning=جارٍ مسح أجهزة بلوتوث...
+tr_bt_no_devices=لم يتم العثور على أجهزة بلوتوث.
+tr_bt_no_adapter=لم يتم العثور على محول بلوتوث.
+tr_bt_power_on=تشغيل البلوتوث
+tr_bt_powering=جارٍ تشغيل البلوتوث...
+tr_bt_creating_profile=جارٍ إنشاء ملف اتصال بلوتوث...
+tr_bt_create_failed=فشل إنشاء ملف اتصال بلوتوث
+tr_bt_connect=اتصال
+tr_bt_pair_connect=إقران واتصال
+tr_bt_rescan=إعادة مسح
+tr_bt_pairing=جارٍ الإقران...
+tr_bt_pair_failed=فشل الإقران
+tr_bt_connecting=جارٍ الاتصال...
+tr_bt_select_device=اختر الجهاز:
+tr_ssid=SSID
+tr_manage_vpn_profiles=إدارة ملفات تعريف VPN
+tr_channel_short=ق
+tr_not_available=غير متاح
+tr_download=تنزيل
+tr_upload=رفع
+tr_disconnect_sure_prompt_1=قطع الاتصال عن 
+tr_disconnect_sure_prompt_2=؟
+tr_no_saved_profile=لا يوجد ملف تعريف محفوظ لهذه الشبكة. اتصل مرة واحدة لحفظه.
+tr_wifi_profile_ambiguous=توجد عدة ملفات تعريف محفوظة تطابق هذه الشبكة. اختر إحداها من «الاتصالات المحفوظة».
+tr_8021x_password_prompt=أدخل كلمة مرور 802.1X:
+tr_active_connection_details_prompt=تفاصيل الاتصال النشط:
+tr_back=رجوع
+tr_dismiss=تجاهل
+tr_edit_private_key_message=تعديل المفتاح الخاص
+tr_edit_wep_key_message=تعديل مفتاح WEP
+tr_exit=خروج
+tr_hotspot_band_2ghz=2.4 غيغاهرتز
+tr_hotspot_band_5ghz=5 غيغاهرتز
+tr_hotspot_band_auto=تلقائي
+tr_hotspot_band_label=النطاق:
+tr_hotspot_band_prompt=اختر نطاق نقطة الاتصال:
+tr_hotspot_channel_auto=تلقائي
+tr_hotspot_channel_invalid=يجب أن تكون القناة من 1 إلى 14 على 2.4 غيغاهرتز أو من 32 إلى 177 على 5 غيغاهرتز.
+tr_hotspot_channel_label=القناة:
+tr_hotspot_channel_prompt=القناة (فارغة للتلقائي):
+tr_hotspot_clients=الأجهزة المتصلة
+tr_hotspot_clients_failed=تعذر قراءة الأجهزة المتصلة.
+tr_hotspot_clients_none=لا توجد أجهزة متصلة.
+tr_hotspot_no_iw=ثبّت iw لعرض الأجهزة المتصلة.
+tr_hotspot_not_access_point=ليس ملف تعريف نقطة وصول.
+tr_hotspot_not_running=لم تبدأ نقطة الوصول. تمت إزالة ملف التعريف.
+tr_hotspot_open_warning_msg=يمكن لأي شخص قريب الانضمام إلى شبكة مفتوحة وقراءة بياناتها.
+tr_hotspot_open_warning_title=نقطة وصول مفتوحة
+tr_done=تم
+tr_password_label=كلمة المرور:
+tr_hotspot_security_label=الأمان:
+tr_hotspot_security_open=شبكة مفتوحة (بدون كلمة مرور)
+tr_hotspot_security_prompt=اختر أمان نقطة الاتصال:
+tr_hotspot_security_wpa2=WPA2 شخصي
+tr_hotspot_security_wpa3=WPA3 شخصي
+tr_invalid_dns_server=أدخل عنوان IP بسيط لخادم DNS، متبوعًا اختياريًا بـ # واسم الخادم.
+tr_invalid_gateway=أدخل عنوان بوابة صالحًا بدون طول بادئة.
+tr_invalid_ipv4_address=أدخل عنوان IPv4 صالحًا مع طول بادئة، مثل 192.168.1.10/24.
+tr_invalid_ipv6_address=أدخل عنوان IPv6 صالحًا مع طول بادئة، مثل 2001:db8::1/64.
+tr_network_manager_prompt=مدير الشبكة:
+tr_ok=موافق
+tr_private_key_updated_body=تم تحديث المفتاح الخاص بنجاح لـ
+tr_private_key_updated_summary=تم تحديث المفتاح الخاص
+tr_private_key_update_failed_body=تعذر تحديث المفتاح الخاص لـ
+tr_private_key_update_failed_summary=فشل تحديث المفتاح الخاص
+tr_qrcode_unsupported=لا يمكن مشاركة نوع أمان الشبكة هذا برمز QR.
+
+# Stored secret state
+tr_secret_unavailable_title=السر غير متاح
+tr_secret_refused_auth=يطلب NetworkManager المصادقة قبل أن يفرج عن هذا السر، ولم تقدمها هذه الجلسة.\n\nشغّل هذا الأمر في طرفية للمصادقة ثم أعد المحاولة:\nnmcli --show-secrets connection show
+tr_secret_refused=لم يفرج NetworkManager عن هذا السر لهذه الجلسة.
+tr_secret_held_elsewhere=لا يحتفظ NetworkManager بنسخة من كلمة المرور هذه. يوفّرها مخزن مفاتيح سطح المكتب أو وكيل أسرار آخر، لذا لا يوجد ما يمكن ترميزه هنا.
+tr_remove=إزالة
+tr_saved_connections_menu_prompt=الاتصالات المحفوظة:
+tr_secret_invalid_character=لا يُسمح بفاصل أسطر في السر.
+tr_secret_not_stored=لم يتم تخزين السر الجديد.
+tr_secret_reactivate_body=تخزين سر جديد يفعّل الاتصال مرة واحدة. تابع لتحديث السر لـ
+tr_secret_reactivate_hotspot_body=تخزين سر جديد يبدأ نقطة الاتصال أو يعيد تشغيلها. تابع لتحديث السر لـ
+tr_secret_reactivate_title=استبدال السر المحفوظ
+tr_secret_required=لا يمكن أن يكون السر فارغًا.
+tr_secret_restored=تمت استعادة السر السابق.
+tr_secret_restore_failed=تعذرت استعادة السر السابق.
+tr_secret_saved_activation_failed=تم حفظ السر الجديد، لكن تعذر تفعيل الاتصال به.
+tr_startup_unknown_theme=تحذير: ROFI_THEME_NAME "{value}". سيتم الرجوع إلى لوحة hyprltm-net المضمنة.
+tr_status_menu_prompt=الحالة:
+tr_vpn_autoconnect_label=الاتصال التلقائي:
+tr_vpn_details_message=عرض تفاصيل VPN
+tr_vpn_dns4_label=DNS IPv4:
+tr_vpn_dns6_label=DNS IPv6:
+tr_vpn_menu_prompt=VPN:
+tr_vpn_none=لا شيء
+tr_vpn_not_active=لم يصبح VPN نشطًا.
+tr_vpn_routes4_label=مسارات IPv4:
+tr_vpn_routes6_label=مسارات IPv6:
+tr_vpn_still_active=VPN لا يزال نشطًا.
+tr_vpn_type_label=النوع:
+tr_vpn_type_wireguard=WireGuard
+tr_warn_theme_producers=تحذير: تم تثبيت أكثر من لوحة ألوان مُنشأة؛ يتم استخدام {value}. المثبت أيضًا: {others}.
+tr_warn_missing_icon_font=تحذير: لا يوجد خط مثبت يغطي رموز الأيقونات. ثبّت Nerd Font (مثل ttf-jetbrains-mono-nerd) أو غيّر إعدادات icon_*.
+tr_icons_hidden=الأيقونات مخفية: لا يوجد خط Nerd Font مثبت.
+tr_wep_key_type_mismatch=المفتاح لا يطابق نوع مفتاح WEP المخزن في ملف التعريف.
+tr_wep_key_updated_body=تم تحديث مفتاح WEP بنجاح لـ
+tr_wep_key_updated_summary=تم تحديث مفتاح WEP
+tr_wep_key_update_failed_body=تعذر تحديث مفتاح WEP لـ
+tr_wep_key_update_failed_summary=فشل تحديث مفتاح WEP
+tr_wifi_anonymous_identity_prompt=أدخل الهوية المجهولة (اختياري):
+tr_wifi_ca_cert_missing=لم يتم العثور على شهادة CA:
+tr_wifi_ca_cert_prompt=أدخل مسار شهادة CA (فارغ لمخزن النظام):
+tr_wifi_eap_peap=PEAP (MSCHAPv2)
+tr_wifi_eap_ttls_mschapv2=TTLS (MSCHAPv2)
+tr_wifi_eap_ttls_pap=TTLS (PAP)
+tr_wifi_enterprise_prompt=اختر طريقة EAP:
+tr_wifi_identity_prompt=أدخل هوية المؤسسة:
+tr_wifi_identity_required=لا يمكن أن تكون هوية المؤسسة فارغة.
+tr_wifi_menu_prompt=Wi-Fi:
+tr_wifi_security_enterprise=مؤسسي (802.1X)
+tr_wifi_security_open=شبكة مفتوحة (بدون كلمة مرور)
+tr_wifi_security_personal=كلمة مرور WPA2/WPA3
+tr_wifi_security_prompt=اختر أمان الشبكة:
+tr_wifi_security_sae=WPA3 فقط (SAE)
+tr_wifi_security_unsupported=أمان Wi-Fi غير مدعوم:
+tr_wifi_security_wep=مفتاح WEP (غير آمن)
+tr_wifi_transition_compat=التوافق (WPA2/WPA3)
+tr_wifi_transition_prompt=تدعم هذه الشبكة WPA2 وWPA3. اختر وضع الاتصال:
+tr_wifi_transition_sae=WPA3 فقط (SAE)
+tr_wifi_wep_key_prompt=أدخل مفتاح WEP:
+tr_wifi_wep_title=شبكة WEP غير آمنة
+tr_wifi_wep_warning=WEP قديم وغير آمن. تابع فقط إذا كانت الشبكة لا يمكن ترقيتها.
+tr_wired_menu_prompt=سلكي:
+tr_wireguard_key_invalid=يجب أن يتكون مفتاح WireGuard الخاص من 44 حرفًا من base64 تُفك إلى 32 بايت.
+tr_wireguard_private_key_prompt=أدخل مفتاح WireGuard الخاص:
+tr_wpa_psk_invalid=يجب أن تكون كلمة مرور WPA من 8 إلى 63 حرفًا ASCII، أو 64 رقمًا سداسيًا عشريًا.

@@ -1,0 +1,5 @@
+row 0 of three is valid0ok
+the last row is valid2ok
+one past the last row is rejected3bad
+an empty answer is rejectedbad
+a word is rejectedtwobad

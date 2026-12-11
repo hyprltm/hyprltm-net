@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Supplies the single Wi-Fi adapter core.sh expects while loading presentation code.
+set -u
+printf 'wifi:wlan0\n'

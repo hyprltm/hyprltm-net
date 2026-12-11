@@ -1,0 +1,100 @@
+#!/usr/bin/env bash
+# Answers the NetworkManager status queries, including their failure modes.
+set -u
+if [ -n "${NMCLI_CALL_LOG:-}" ]; then
+    printf '%s\n' "$*" >> "$NMCLI_CALL_LOG"
+fi
+failed_query="${NMCLI_FAIL_QUERY:-}"
+mode="${HYPRLTM_NMCLI_MODE:-status}"
+
+if [ "$mode" = "wifi" ]; then
+    printf 'wifi:wlan0\n'
+    exit 0
+fi
+
+case "$*" in
+    "--colors no --escape yes --terse --fields WIFI-HW,WIFI radio")
+        [ "$failed_query" != radio ] && [ "$failed_query" != all ] || { printf 'Error: radio query failed\n' >&2; exit 8; }
+        printf 'enabled:enabled\n'
+        ;;
+    "--colors no --escape yes --terse --fields DEVICE,TYPE,STATE device status")
+        [ "$failed_query" != devices ] && [ "$failed_query" != all ] || { printf 'Error: devices query failed\n' >&2; exit 8; }
+        if [ "$mode" = multi-adapter ]; then
+            printf 'wl0:wifi:disconnected\n'
+            printf 'wl1:wifi:connected\n'
+        elif [ "$mode" = colon-device ]; then
+            printf 'wl\\:0:wifi:connected\n'
+        else
+            printf 'wl0:wifi:connected\n'
+        fi
+        printf 'eth0:ethernet:unavailable\n'
+        ;;
+    "--colors no --escape yes --terse --fields UUID,TYPE,DEVICE connection show --active")
+        [ "$failed_query" != active ] && [ "$failed_query" != all ] || { printf 'Error: active query failed\n' >&2; exit 8; }
+        if [ "$mode" = multi-adapter ]; then
+            printf 'uuid-wl1:802-11-wireless:wl1\n'
+        elif [ "$mode" = colon-device ]; then
+            printf 'uuid-wl0:802-11-wireless:wl\\:0\n'
+        else
+            printf 'uuid-wl0:802-11-wireless:wl0\n'
+        fi
+        ;;
+    "--colors no device status")
+        [ "$failed_query" != table ] && [ "$failed_query" != all ] || { printf 'Error: table query failed\n' >&2; exit 8; }
+        printf 'DEVICE  TYPE      STATE          CONNECTION\n'
+        if [ "$mode" = multi-adapter ]; then
+            printf 'wl0     wifi      disconnected   --\n'
+            printf 'wl1     wifi      connected      Second\n'
+            printf 'eth0    ethernet  unavailable    --\n'
+        elif [ "$mode" = colon-device ]; then
+            printf 'wl:0    wifi      connected      Cafe\033[31mGuest\007\n'
+            printf 'eth0    ethernet  unavailable    --\n'
+        elif [ "$mode" = newline-name ]; then
+            printf 'wl0     wifi      connected      Line\n'
+            printf 'Break\n'
+            printf 'eth0    ethernet  unavailable    --\n'
+        else
+            printf 'wl0     wifi      connected      Cafe\033[31mGuest\007\n'
+            printf 'eth0    ethernet  unavailable    --\n'
+        fi
+        ;;
+    "-e no -g connection.id connection show uuid "*)
+        if [ "$failed_query" = name ] || [ "$failed_query" = all ]; then
+            if [ "${LC_ALL:-}" = C ]; then
+                printf 'Error: name query failed\n' >&2
+            else
+                printf 'Erreur : profil introuvable.\n' >&2
+            fi
+            exit 8
+        fi
+        if [ "$mode" = multi-adapter ]; then
+            printf 'Second\n'
+        elif [ "$mode" = newline-name ]; then
+            printf 'Line\nBreak\n'
+        else
+            printf 'Cafe:Guest "quoted" \\ back\n'
+        fi
+        ;;
+    "-e no -g GENERAL.CONNECTION device show "*)
+        if [ "$failed_query" = name ] || [ "$failed_query" = all ]; then
+            if [ "${LC_ALL:-}" = C ]; then
+                printf 'Error: name query failed\n' >&2
+            else
+                printf 'Erreur : profil introuvable.\n' >&2
+            fi
+            exit 8
+        fi
+        case "${!#}" in
+            eth0) ;;
+            wl1) [ "$mode" != multi-adapter ] || printf 'Second\n' ;;
+            wl0|wl:0)
+                if [ "$mode" = newline-name ]; then
+                    printf 'Line\nBreak\n'
+                else
+                    printf 'Cafe:Guest "quoted" \\ back\n'
+                fi
+                ;;
+        esac
+        ;;
+    *) exit 1 ;;
+esac

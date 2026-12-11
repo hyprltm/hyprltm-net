@@ -1,0 +1,30 @@
+// ltmice: the LTMIce palette on the standard layout.
+// Select with ROFI_THEME_NAME=ltmice.
+
+@theme "hyprltm-net"
+
+* {
+    background: rgba(15, 22, 32, 0.94);
+    window-frame: #1f2c3a;
+    search-field: #1f2c3a;
+    search-field-text: #e3eef7;
+    selected-row: #1f2c3a;
+    selected-row-text: #e3eef7;
+    scrollbar-track: #1f2c3a;
+    scrollbar-handle: #8aa0b4;
+
+    foreground: #e3eef7;
+    prompt: #7cc7ff;
+    placeholder: #8aa0b4;
+
+    accent: #c9a86a;
+
+    warning-message: #f2cf72;
+    success-message: #86dbb0;
+    info-message: #7fe0d4;
+    error-message: #ff8a8a;
+
+    message-background: transparent;
+    message-border: #7fe0d4;
+    message-text: #7fe0d4;
+}

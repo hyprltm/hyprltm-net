@@ -1,0 +1,7 @@
+#!/bin/sh
+seconds="$1"
+shift
+printf 'timeout|%s|%s\n' "$seconds" "$*" >> "$TIMEOUT_LOG"
+printf 'timeout|%s|%s\n' "$seconds" "$*" >> "$EVENT_LOG"
+if [ "$HANG_WIFI_QUERY" = yes ] && [ "$*" = "nmcli radio wifi" ]; then exit 124; fi
+"$@"

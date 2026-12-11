@@ -1,0 +1,10 @@
+still-active|yes|0||yes|0||yes
+down-fail|yes|1|Error: wireguard down failed|no|0||yes
+down-silent|yes|1||no|0||yes
+down-query-fail|yes|0||yes|0||yes
+up-inactive|no|0||no|0||no
+up-query-fail|no|0||no|0||yes
+up-fail|no|0||no|1|Error: wireguard up failed|yes
+up-silent|no|0||no|1||yes
+up-success|no|0||no|0||yes
+down-success|yes|0||no|0||yes

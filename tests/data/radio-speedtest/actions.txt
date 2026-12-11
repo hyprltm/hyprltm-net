@@ -1,0 +1,8 @@
+off-success|enabled|enabled|yes|no|Full Airplane Mode
+off-refused|enabled|enabled|yes|yes|Full Airplane Mode
+on-hard-block|disabled|disabled|no|no|Full Airplane Mode
+on-missing|missing|disabled|no|no|Full Airplane Mode
+wifi-off|enabled|enabled|yes|no|Disable Wi-Fi Only
+wifi-off-refused|enabled|enabled|yes|yes|Disable Wi-Fi Only
+wifi-on-blocked|disabled|disabled|yes|no|Enable Wi-Fi
+wifi-on-missing|missing|disabled|yes|no|Enable Wi-Fi

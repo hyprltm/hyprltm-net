@@ -1,0 +1,391 @@
+# =============================================================================
+#                               TRANSLATIONS
+# =============================================================================
+
+tr_checking_wifi_status=Kontrollerar Wi-Fi-status... Var god vänta.
+tr_checking_radio_states=Kontrollerar radiostatus...
+tr_scanning_networks=Söker efter nätverk... Var god vänta.
+tr_wifi_scan_invalid=Wi-Fi-skanningen ignorerade felaktiga nätverksdata.
+tr_wifi_scan_failed=Wi-Fi-skanningen misslyckades. Kontrollera att NetworkManager körs och skanna igen.
+tr_connecting_to=Ansluter till
+tr_disconnecting_from=Kopplar från
+tr_please_wait=... Var god vänta.
+tr_disable_message=Inaktivera Wi-Fi
+tr_enable_message=Aktivera Wi-Fi
+tr_interface_message=Gränssnitt:
+tr_known_connections_message=Kända anslutningar
+tr_available_networks_message=Tillgängliga nätverk
+tr_available_vpn_profiles_message=Tillgängliga VPN-profiler
+tr_autoconnect_message=Anslut automatiskt
+tr_ipv4_config_message=IPv4-konfiguration
+tr_ipv6_config_message=IPv6-konfiguration
+tr_connection_details_message=Anslutningsdetaljer
+tr_ip_addr=IP-adress
+tr_gateway=Gateway
+tr_signal_strength=Signalstyrka
+tr_speed=Länkhastighet
+tr_frequency=Frekvens
+tr_mac_addr=MAC-adress
+tr_device=Gränssnitt
+tr_autoip_message=Automatisk IP
+tr_autodns_message=Automatisk DNS
+tr_address_message=Adresser
+tr_dns_config_message=DNS-konfiguration
+tr_gateway_message=Gateway:
+tr_forget_message=Glöm anslutning
+tr_wireguard_enable_message=Växla VPN
+tr_rename_connection_message=Byt namn på anslutning
+tr_hidden_message=Anslut till ett dolt nätverk
+tr_refresh_scan_message=Uppdatera sökning
+tr_no_configured_vpns=Inga VPN-anslutningar konfigurerade.
+tr_no_saved_connections=Inga sparade anslutningar hittades.
+tr_no_active_connection=Ingen aktiv anslutning.
+tr_no_wifi_interface=Inget Wi-Fi-gränssnitt upptäckt.
+tr_no_ethernet_device=Ingen Ethernet-enhet hittades.
+tr_no_wifi_networks_found=Inga Wi-Fi-nätverk hittades.
+tr_hotspot_menu_prompt=Hantera hotspot
+tr_hotspot_status_label=Wi-Fi-hotspot
+tr_hotspot_broadcasting=Sänder
+tr_connect_wired_connection=Anslut till kabelansluten anslutning:
+tr_manage_wired_connections=Hantera kabelanslutna anslutningar
+tr_import_vpn_message=Importera VPN från fil
+tr_import_vpn_prompt=Ange fullständig sökväg till .conf- eller .ovpn-fil:
+tr_status_message=Status:
+tr_status_connected_to=Ansluten till
+tr_status_connected=Ansluten
+tr_status_disconnected=Frånkopplad
+
+tr_status_disabled=Inaktiverad
+tr_connect_now_message=Anslut nu
+tr_disconnect_message=Koppla från nu
+tr_notice_import_success_summary=VPN importerad
+tr_notice_import_success_body=VPN-anslutningen importerades.
+tr_notice_import_error_summary=Importfel
+tr_notice_import_error_body=Det gick inte att importera VPN-anslutningen.
+tr_vpn_import_leftover=Den importerade VPN-profilen finns kvar efter att återställningen misslyckades.
+tr_vpn_import_unidentified=Den importerade VPN-profilen finns kvar eftersom dess nya UUID inte kunde identifieras.
+tr_notice_file_not_found_body=Filen hittades inte på angiven sökväg.
+
+tr_airplane_mode_message=Flygplansläge
+tr_airplane_on=Flygplansläge på
+tr_airplane_off=Flygplansläge av
+
+tr_qrcode_message=Dela via QR-kod
+tr_qrcode_generating=Genererar QR-kod...
+tr_qrcode_error=Kunde inte generera QR-kod. Är qrencode installerat?
+tr_qrcode_no_password=Kan inte dela nätverk utan sparat lösenord.
+
+tr_hotspot_message=Skapa hotspot
+tr_hotspot_ssid_prompt=Ange hotspot-SSID:
+tr_hotspot_password_prompt=Ange hotspot-lösenord (minst 8 tecken):
+tr_hotspot_ssid_length=Nätverksnamnet måste vara 1 till 32 oktetter.
+tr_hotspot_password_length=Lösenordet måste vara 8 till 63 ASCII-tecken, eller 64 hexadecimala siffror.
+tr_hotspot_starting=Startar hotspot...
+tr_hotspot_stopping=Stoppar hotspot...
+tr_hotspot_creating=Skapar hotspot...
+tr_hotspot_success=Hotspot skapades!
+tr_hotspot_error=Det gick inte att skapa hotspot.
+tr_notice_unknown_vpn_type_body=Okänd VPN-filtyp. Använd .conf eller .ovpn.
+tr_vpn_no_openvpn=OpenVPN-insticksmodulen saknas: installera NetworkManager-openvpn och importera filen igen.
+
+tr_select_interface_prompt=Välj gränssnitt:
+tr_ask_password_prompt=Ange lösenord:
+tr_menu_dns_prompt=Ange DNS (t.ex. 8.8.8.8):
+tr_menu_dns_sure_prompt_1=Ta bort DNS 
+tr_menu_dns_sure_prompt_2=?
+tr_menu_ip_config_gateway_prompt=Ange gateway (t.ex. 192.168.1.1):
+tr_menu_addresses_prompt=Skriv eller välj adress (t.ex. 192.168.1.10/24):
+tr_menu_addresses_sure_prompt_1=Ta bort adress 
+tr_menu_addresses_sure_prompt_2=?
+tr_forget_connection_sure_prompt_1=Glöm 
+tr_forget_connection_sure_prompt_2=?
+tr_forget_connection_confirm=Ja, glöm
+tr_failed_forget=Det gick inte att glömma anslutningen.
+tr_mac_failed=Inställningen för MAC-adress ändrades inte.
+tr_menu_addresses_last_sure=Att ta bort den här adressen rensar gatewayen och växlar profilen till automatisk adressering:
+tr_menu_ip_auto_clear_sure=Att byta till automatisk adressering rensar de aktuella adresserna och gatewayen:
+tr_rename_connection_prompt=Ange nytt namn för anslutningen:
+tr_connect_hidden_prompt=Ange dolt nätverksnamn:
+
+tr_notice_connected_summary=Ansluten
+tr_notice_disconnected_summary=Frånkopplad
+tr_notice_error_summary=Anslutningsfel
+tr_notice_connected_body=Ansluten till
+tr_notice_disconnected_body=Frånkopplad från
+tr_notice_error_body=Det gick inte att ansluta till
+tr_notice_error_disconnect_body=Det gick inte att koppla från
+
+tr_show_password_message=Visa lösenord
+tr_hide_password_message=Dölj lösenord
+tr_confirm_password_message=Bekräfta lösenord
+tr_edit_password_message=Redigera lösenord
+tr_edit_password_prompt=Ange nytt lösenord:
+tr_password_updated_summary=Lösenord uppdaterat
+tr_password_updated_body=Lösenord uppdaterat för
+tr_password_update_failed_summary=Uppdatering misslyckades
+tr_password_update_failed_body=Det gick inte att uppdatera lösenord för
+
+tr_captive_portal_title=Captive portal upptäckt
+tr_captive_portal_message=Du måste logga in på nätverket för att få internetåtkomst.
+tr_open_browser=Öppna inloggningssida
+
+tr_speedtest_menu=Hastighetstest
+tr_speedtest_running=Testar anslutningshastighet...
+tr_speedtest_error=Hastighetstest misslyckades (Är du online?)
+tr_speedtest_no_curl=Hastighetstest kräver curl. Installera curl.
+tr_speedtest_no_ping=Hastighetstest kräver ping. Installera iputils/ping.
+tr_ping=Ping
+
+# Error dialog
+tr_try_again=Försök igen
+
+# Dialog / window titles
+tr_success=Klart
+tr_error=Fel
+tr_password_actions=Lösenordsåtgärder
+tr_connection_failed=Anslutning misslyckades
+
+# Status menu
+tr_active_connection_details=Aktiv anslutningsdetalj
+tr_all_device_status=All enhetsstatus
+
+# Main menu
+tr_wifi=Wi-Fi
+tr_on=PÅ
+tr_off=AV
+tr_open_short=Öppet
+tr_secured_short=Skyddat
+tr_active_short=Aktiv
+tr_bt_label=Bluetooth
+tr_mobile_label=Mobil (WWAN)
+tr_no_modem=Inget modem
+tr_no_adapter=Ingen adapter
+
+tr_wired=Kabelanslutet
+tr_vpn_short=VPN
+tr_saved_connections=Sparade anslutningar
+tr_status_short=Status
+
+# Connection profile
+tr_disconnecting=Kopplar från...
+tr_disconnected_body=Frånkopplad från
+tr_connection_renamed=Anslutningen har bytt namn.
+tr_failed_rename=Det gick inte att byta namn på anslutningen.
+tr_failed_disconnect=Det gick inte att koppla från.
+tr_mac_randomization=MAC-randomisering
+tr_mac_disabled=MAC-randomisering inaktiverad
+tr_mac_enabled=MAC-randomisering aktiverad
+
+# Hotspot
+tr_create_hotspot=Skapa ny hotspot
+tr_manage_saved_hotspots=Hantera sparade hotspots
+tr_delete_hotspot_profile=Ta bort hotspotprofil
+tr_stop_hotspot=Stoppa hotspot
+tr_enable_hotspot=Aktivera hotspot
+tr_hotspot_started=Hotspot startad
+tr_hotspot_active=Aktiv:
+tr_failed_start_hotspot=Det gick inte att starta hotspot.
+tr_hotspot_profile_deleted=Hotspotprofil borttagen.
+tr_disconnecting_wifi=Kopplar från Wi-Fi...
+tr_hotspot_created=Hotspot skapad
+
+# Wired
+tr_connect_wired=Anslut till kabelansluten anslutning
+
+# IP config prompts
+tr_enter_ip=Ange IP-adress (t.ex.
+tr_enter_gateway=Ange gateway (valfritt, t.ex.
+tr_enter_dns=Ange DNS-server (valfritt, t.ex. 8.8.8.8)
+tr_enter_dns_simple=Ange DNS-server (t.ex. 1.1.1.1)
+
+# QR
+tr_scan_to_connect=Skanna för att ansluta
+
+# Misc
+tr_proceed=Fortsätt
+tr_info=Info
+
+# Airplane mode
+tr_enable_wifi=Aktivera Wi-Fi
+tr_disable_wifi_only=Inaktivera endast Wi-Fi
+tr_full_airplane=Fullt flygplansläge
+tr_airplane_options=Flygplanslägesalternativ
+tr_disabling_radios=Inaktiverar all radio...
+tr_enabling_radios=Aktiverar all radio...
+tr_radio_change_failed=Det gick inte att ändra dessa radioenheter:
+tr_disabling_wifi=Inaktiverar Wi-Fi...
+tr_enabling_wifi=Aktiverar Wi-Fi...
+tr_wifi_turned_off=Wi-Fi avstängt
+tr_wifi_turned_on=Wi-Fi påslaget
+
+# BT Tether
+tr_bt_is_off=Bluetooth är avstängt
+tr_cancel=Avbryt
+tr_manage=Hantera
+
+# Connection messages
+tr_cancelled_no_password=Anslutning avbruten. Inget lösenord angavs.
+tr_invalid_option=Ogiltigt alternativ valt:
+
+# Startup errors (loaded before core)
+tr_startup_no_rofi=Fel: rofi är inte installerat. Installera det för att använda detta skript.
+tr_startup_no_nmcli=Fel: nmcli är inte installerat. Installera NetworkManager och nmcli.
+tr_startup_temp_dir=Det gick inte att skapa en tillfällig katalog.
+tr_startup_bad_theme=Varning: ROFI_NETWORK_MANAGER_THEME "{value}" hittades inte eller kan inte läsas. Återgår till automatisk identifiering.
+tr_warn_missing_rasi=Varning: ltmnight.rasi hittades inte bredvid
+tr_warn_missing_rasi_colors=. Färger kanske inte visas korrekt.
+
+# Connection error details
+tr_clean_incorrect_pwd=Felaktigt lösenord eller saknade inloggningsuppgifter.
+tr_clean_network_not_found=Nätverket hittades inte. Det kan vara utom räckhåll.
+tr_clean_refused=Anslutning misslyckades. Nätverket avvisade anslutningen.
+tr_clean_timeout=Anslutningen tog timeout. Nätverket är för långsamt eller oåtkomligt.
+tr_clean_cancelled=Åtgärden avbröts.
+
+tr_gathering_details=Samlar in detaljer...
+tr_bt_power_failed=Det gick inte att slå på Bluetooth
+
+tr_warn_no_notification=Ingen notifieringstjänst hittades
+tr_warn_no_notification_desc=Du kan fortsätta, men du får inga skrivbordsnotiser.
+tr_saved_hotspots_title=Sparade hotspots
+tr_no_saved_hotspots=Inga sparade hotspotprofiler hittades.
+tr_hotspot_no_dnsmasq=Saknat beroende: 'dnsmasq'\nKrävs för att tilldela IP-adresser (DHCP) till anslutna enheter.\nInstallera det med din pakethanterare.
+tr_btctl_not_found=bluetoothctl hittades inte
+tr_no_saved_wired=Inga sparade kabelanslutna anslutningar att ansluta till.
+tr_wifi_disconnect_title=Wi-Fi-frånkoppling krävs
+tr_hotspot_will_disconnect=Att starta hotspot kommer att koppla från aktuellt Wi-Fi.\nFortsätt?
+tr_hotspot_disconnect_msg=Att starta en hotspot kommer att koppla bort dig från det aktuella Wi-Fi-nätverket.\nDitt kort kan inte göra båda samtidigt.
+
+tr_bt_tether_menu=Anslut till Bluetooth-tether
+tr_bt_scanning=Söker efter Bluetooth-enheter...
+tr_bt_no_devices=Inga Bluetooth-enheter hittades.
+tr_bt_no_adapter=Ingen Bluetooth-adapter hittades.
+tr_bt_power_on=Slå på Bluetooth
+tr_bt_powering=Slår på Bluetooth...
+tr_bt_creating_profile=Skapar Bluetooth-tetherprofil...
+tr_bt_create_failed=Det gick inte att skapa Bluetooth-tetherprofil
+tr_bt_connect=Anslut
+tr_bt_pair_connect=Para ihop & Anslut
+tr_bt_rescan=Sök igen
+tr_bt_pairing=Parar ihop...
+tr_bt_pair_failed=Ihopkoppling misslyckades
+tr_bt_connecting=Ansluter...
+tr_bt_select_device=Välj enhet:
+tr_ssid=SSID
+tr_manage_vpn_profiles=Hantera VPN-profiler
+tr_channel_short=K
+tr_not_available=Inte tillgängligt
+tr_download=Nedladdning
+tr_upload=Uppladdning
+tr_disconnect_sure_prompt_1=Koppla från 
+tr_disconnect_sure_prompt_2=?
+tr_no_saved_profile=Det finns ingen sparad profil för det här nätverket. Anslut en gång för att spara den.
+tr_wifi_profile_ambiguous=Flera sparade profiler matchar det här nätverket. Välj en från Sparade anslutningar.
+tr_8021x_password_prompt=Ange 802.1X-lösenordet:
+tr_active_connection_details_prompt=Information om aktiv anslutning:
+tr_back=Tillbaka
+tr_dismiss=Avfärda
+tr_edit_private_key_message=Redigera privat nyckel
+tr_edit_wep_key_message=Redigera WEP-nyckel
+tr_exit=Avsluta
+tr_hotspot_band_2ghz=2,4 GHz
+tr_hotspot_band_5ghz=5 GHz
+tr_hotspot_band_auto=Automatiskt
+tr_hotspot_band_label=Band:
+tr_hotspot_band_prompt=Välj hotspotband:
+tr_hotspot_channel_auto=Automatiskt
+tr_hotspot_channel_invalid=Kanalen måste vara 1 till 14 på 2,4 GHz eller 32 till 177 på 5 GHz.
+tr_hotspot_channel_label=Kanal:
+tr_hotspot_channel_prompt=Kanal (tom för automatiskt):
+tr_hotspot_clients=Anslutna enheter
+tr_hotspot_clients_failed=Det gick inte att läsa de anslutna enheterna.
+tr_hotspot_clients_none=Inga enheter är anslutna.
+tr_hotspot_no_iw=Installera iw för att lista anslutna enheter.
+tr_hotspot_not_access_point=Inte en åtkomstpunktsprofil.
+tr_hotspot_not_running=Åtkomstpunkten startade inte. Profilen togs bort.
+tr_hotspot_open_warning_msg=Vem som helst i närheten kan gå med i ett öppet nätverk och läsa trafiken.
+tr_hotspot_open_warning_title=Öppen hotspot
+tr_done=Klart
+tr_password_label=Lösenord:
+tr_hotspot_security_label=Säkerhet:
+tr_hotspot_security_open=Öppet nätverk (inget lösenord)
+tr_hotspot_security_prompt=Välj hotspotsäkerhet:
+tr_hotspot_security_wpa2=WPA2 Personal
+tr_hotspot_security_wpa3=WPA3 Personal
+tr_invalid_dns_server=Ange en vanlig IP-adress för DNS-servern, valfritt följd av # och ett servernamn.
+tr_invalid_gateway=Ange en giltig gatewayadress utan prefixlängd.
+tr_invalid_ipv4_address=Ange en giltig IPv4-adress med prefixlängd, till exempel 192.168.1.10/24.
+tr_invalid_ipv6_address=Ange en giltig IPv6-adress med prefixlängd, till exempel 2001:db8::1/64.
+tr_network_manager_prompt=Nätverkshanteraren:
+tr_ok=OK
+tr_private_key_updated_body=Privat nyckel uppdaterad för
+tr_private_key_updated_summary=Privat nyckel uppdaterad
+tr_private_key_update_failed_body=Det gick inte att uppdatera den privata nyckeln för
+tr_private_key_update_failed_summary=Uppdatering av privat nyckel misslyckades
+tr_qrcode_unsupported=Den här nätverkssäkerhetstypen kan inte delas med en QR-kod.
+
+# Stored secret state
+tr_secret_unavailable_title=Hemligt värde otillgängligt
+tr_secret_refused_auth=NetworkManager kräver autentisering innan det lämnar ut det här hemliga värdet, och den här sessionen gav ingen.\n\nKör detta i en terminal för att autentisera och försök sedan igen:\nnmcli --show-secrets connection show
+tr_secret_refused=NetworkManager lämnade inte ut det här hemliga värdet till den här sessionen.
+tr_secret_held_elsewhere=NetworkManager har ingen kopia av det här lösenordet. Det tillhandahålls av skrivbordets nyckelring eller en annan hemlighetsagent, så det finns inget att koda här.
+tr_remove=Ta bort
+tr_saved_connections_menu_prompt=Sparade anslutningar:
+tr_secret_invalid_character=Ett radbrott är inte tillåtet i en hemlighet.
+tr_secret_not_stored=Den nya hemligheten sparades inte.
+tr_secret_reactivate_body=Att spara en ny hemlighet aktiverar anslutningen en gång. Fortsätt för att uppdatera hemligheten för
+tr_secret_reactivate_hotspot_body=Att spara en ny hemlighet startar eller startar om hotspotten. Fortsätt för att uppdatera hemligheten för
+tr_secret_reactivate_title=Ersätt sparad hemlighet
+tr_secret_required=Hemligheten får inte vara tom.
+tr_secret_restored=Den tidigare hemligheten återställdes.
+tr_secret_restore_failed=Den tidigare hemligheten kunde inte återställas.
+tr_secret_saved_activation_failed=Den nya hemligheten sparades, men anslutningen kunde inte aktiveras med den.
+tr_startup_unknown_theme=Varning: ROFI_THEME_NAME "{value}". Återgår till den medföljande hyprltm-net-paletten.
+tr_status_menu_prompt=Status:
+tr_vpn_autoconnect_label=Anslut automatiskt:
+tr_vpn_details_message=Visa VPN-information
+tr_vpn_dns4_label=IPv4-DNS:
+tr_vpn_dns6_label=IPv6-DNS:
+tr_vpn_menu_prompt=VPN:
+tr_vpn_none=Ingen
+tr_vpn_not_active=VPN blev inte aktivt.
+tr_vpn_routes4_label=IPv4-rutter:
+tr_vpn_routes6_label=IPv6-rutter:
+tr_vpn_still_active=VPN är fortfarande aktivt.
+tr_vpn_type_label=Typ:
+tr_vpn_type_wireguard=WireGuard
+tr_warn_theme_producers=Varning: mer än en genererad palett är installerad; använder {value}. Även installerad: {others}.
+tr_warn_missing_icon_font=Varning: inget installerat typsnitt täcker ikonernas glyfer. Installera ett Nerd Font (till exempel ttf-jetbrains-mono-nerd) eller ändra inställningarna för icon_*.
+tr_icons_hidden=Ikoner dolda: inget Nerd Font installerat.
+tr_wep_key_type_mismatch=Nyckeln matchar inte den WEP-nyckeltyp som är sparad i profilen.
+tr_wep_key_updated_body=WEP-nyckel uppdaterad för
+tr_wep_key_updated_summary=WEP-nyckel uppdaterad
+tr_wep_key_update_failed_body=Det gick inte att uppdatera WEP-nyckeln för
+tr_wep_key_update_failed_summary=Uppdatering av WEP-nyckel misslyckades
+tr_wifi_anonymous_identity_prompt=Ange den anonyma identiteten (valfritt):
+tr_wifi_ca_cert_missing=CA-certifikatet hittades inte:
+tr_wifi_ca_cert_prompt=Ange sökvägen till CA-certifikatet (tom för systemlagret):
+tr_wifi_eap_peap=PEAP (MSCHAPv2)
+tr_wifi_eap_ttls_mschapv2=TTLS (MSCHAPv2)
+tr_wifi_eap_ttls_pap=TTLS (PAP)
+tr_wifi_enterprise_prompt=Välj EAP-metod:
+tr_wifi_identity_prompt=Ange företagsidentiteten:
+tr_wifi_identity_required=Företagsidentiteten får inte vara tom.
+tr_wifi_menu_prompt=Wi-Fi:
+tr_wifi_security_enterprise=Företag (802.1X)
+tr_wifi_security_open=Öppet nätverk (inget lösenord)
+tr_wifi_security_personal=WPA2/WPA3-lösenord
+tr_wifi_security_prompt=Välj nätverkssäkerhet:
+tr_wifi_security_sae=Endast WPA3 (SAE)
+tr_wifi_security_unsupported=Wi-Fi-säkerhet som inte stöds:
+tr_wifi_security_wep=WEP-nyckel (osäker)
+tr_wifi_transition_compat=Kompatibilitet (WPA2/WPA3)
+tr_wifi_transition_prompt=Det här nätverket stöder WPA2 och WPA3. Välj anslutningsläge:
+tr_wifi_transition_sae=Endast WPA3 (SAE)
+tr_wifi_wep_key_prompt=Ange WEP-nyckeln:
+tr_wifi_wep_title=Osäkert WEP-nätverk
+tr_wifi_wep_warning=WEP är föråldrat och osäkert. Fortsätt bara om nätverket inte kan uppgraderas.
+tr_wired_menu_prompt=Kabelanslutet:
+tr_wireguard_key_invalid=WireGuards privata nyckel måste vara 44 base64-tecken som avkodas till 32 byte.
+tr_wireguard_private_key_prompt=Ange WireGuards privata nyckel:
+tr_wpa_psk_invalid=Ett WPA-lösenord måste vara 8 till 63 ASCII-tecken eller 64 hexadecimala siffror.

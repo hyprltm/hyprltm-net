@@ -1,0 +1,4 @@
+802-3-ethernet is accepteduuid-eth:802-3-ethernet:eth0eth0
+ethernet is accepteduuid-eth2:ethernet:eth1eth1
+a bond profile is not a wired deviceuuid-bd:bond:bond0none
+the word ethernet in another column is not wireduuid-word:generic:ethernetnone

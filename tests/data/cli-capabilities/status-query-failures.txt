@@ -1,0 +1,10 @@
+|all|all-queries-fail
+|radio|radio-query-fail
+|devices|devices-query-fail
+|active|active-query-fail
+|table|table-query-fail
+--json|all|all-queries-fail
+--json|radio|radio-query-fail
+--json|devices|devices-query-fail
+--json|active|active-query-fail
+--json|table|table-query-fail

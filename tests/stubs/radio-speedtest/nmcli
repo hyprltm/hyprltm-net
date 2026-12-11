@@ -1,0 +1,19 @@
+#!/bin/sh
+printf '%s\n' "$*" >> "$NMCLI_LOG"
+printf 'nmcli|%s\n' "$*" >> "$EVENT_LOG"
+case "$*" in
+    "radio wifi") cat "$NM_STATE/wifi-sw" ;;
+    "radio wwan") cat "$NM_STATE/wan-sw" ;;
+    "-t -f WIFI-HW,WIFI radio") printf '%s:%s\n' "$(cat "$NM_STATE/wifi-hw")" "$(cat "$NM_STATE/wifi-sw")" ;;
+    "-t -f WWAN-HW,WWAN radio") printf '%s:%s\n' "$(cat "$NM_STATE/wan-hw")" "$(cat "$NM_STATE/wan-sw")" ;;
+    "-t -f TYPE device") [ "${DEVICE_QUERY_RC:-0}" -eq 0 ] || exit "$DEVICE_QUERY_RC"; cat "$NM_STATE/devices" ;;
+    "radio wifi off"|"radio wifi on"|"radio wwan off"|"radio wwan on")
+        [ -f "$NM_STATE/refuse" ] && exit 0
+        case "$*" in
+            "radio wifi off") printf 'disabled\n' > "$NM_STATE/wifi-sw" ;;
+            "radio wifi on") printf 'enabled\n' > "$NM_STATE/wifi-sw" ;;
+            "radio wwan off") printf 'disabled\n' > "$NM_STATE/wan-sw" ;;
+            "radio wwan on") printf 'enabled\n' > "$NM_STATE/wan-sw" ;;
+        esac ;;
+esac
+exit 0

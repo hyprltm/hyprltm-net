@@ -1,0 +1,138 @@
+// Shared menu geometry; palettes supply all colors. ltmnight.rasi imports this file last.
+
+window {
+    background-color: @background;
+    border: 2px;
+    border-color: @window-frame;
+    padding: 0;
+    border-radius: 10px;
+    width: 50%;
+    location: 0;
+    x-offset: 0;
+    y-offset: 0;
+    transparency: "real";
+}
+
+mainbox {
+    enabled: true;
+    spacing: 0em;
+    padding: 10px;
+    orientation: vertical;
+    children: [ inputbar, message, listview ];
+    background-color: transparent;
+}
+
+inputbar {
+    enabled: true;
+    spacing: 0.5em;
+    // A border in the frame tone would draw a rule only where the band and the
+    // frame differ, so the two bottom pixels are padding and the border stays 0.
+    padding: 8px 15px 10px 15px;
+    margin: 0 0 10px 0;
+    background-color: @search-field;
+    border: 0;
+    border-radius: 8px;
+}
+
+prompt {
+    enabled: true;
+    expand: false;
+    text-color: @prompt;
+    padding: 0px 5px;
+    background-color: transparent;
+    str: "";
+}
+
+entry {
+    enabled: true;
+    background-color: transparent;
+    text-color: @search-field-text;
+    caret-color: @info-message;
+    placeholder: "";
+    placeholder-color: @placeholder;
+    expand: true;
+}
+
+listview {
+    background-color: transparent;
+    border: 0;
+    padding: 5px;
+    cycle: true;
+    layout: vertical;
+    spacing: 2px;
+    scrollbar: false;
+    columns: 1;
+    dynamic: true;
+    fixed-height:false;
+    /* Eighteen rows plus the chrome stay inside a 1080p panel; a longer list scrolls. */
+    lines: 18;
+}
+
+element {
+    enabled: true;
+    padding: 5px 10px;
+    margin: 2px 0;
+    background-color: transparent;
+    text-color: @foreground;
+    border: 0;
+    border-radius: 5px;
+    orientation: horizontal;
+    children: [ element-text ];
+    vertical-align: 0.5;
+}
+
+element-icon {
+    background-color: transparent;
+    size: 0px;
+    margin: 0px;
+    enabled: false;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+    // A text style, not a color: the matched run keeps the row ink on any
+    // selection band. A color tint cannot clear 4.5:1 against both the page
+    // and the band, so the match cue stays a text style.
+    highlight: bold underline;
+    expand: true;
+    vertical-align: 0.5;
+    format: "{text}";
+}
+
+element selected {
+    background-color: @selected-row;
+    text-color: @selected-row-text;
+    border-radius: 5px;
+}
+
+scrollbar {
+    handle-color: @scrollbar-handle;
+    background-color: @scrollbar-track;
+    width: 4px;
+    padding: 0;
+    border-radius: 0px;
+}
+
+case-indicator {
+    enabled: false;
+}
+
+message {
+    enabled: true;
+    margin: 10px 0px 10px 0px;
+    padding: 10px;
+    border: 1px;
+    border-radius: 8px;
+    border-color: @message-border;
+    background-color: @message-background;
+    children: [ textbox ];
+}
+
+    textbox {
+        background-color: @message-background;
+        text-color: @message-text;
+        vertical-align: 0.5;
+        horizontal-align: 0.0;
+        highlight: none;
+    }

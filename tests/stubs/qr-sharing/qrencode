@@ -1,0 +1,16 @@
+#!/bin/sh
+output=""
+while [ "$#" -gt 0 ]; do
+    case "$1" in
+        -o) output="$2"; shift 2 ;;
+        *) shift ;;
+    esac
+done
+if [ -e "$output" ]; then
+    printf 'present\n' > "$QR_ENCODE_STATE"
+else
+    printf 'absent\n' > "$QR_ENCODE_STATE"
+fi
+cat > "$QR_CAPTURE"
+[ "${QR_STATUS:-0}" -eq 0 ] || exit "$QR_STATUS"
+printf 'PNG' > "$output"

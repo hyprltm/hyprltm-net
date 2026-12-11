@@ -1,0 +1,76 @@
+@import "hyprltm-net-layout.rasi"
+
+message { border-color: @feedback; }
+textbox { text-color: @feedback; }
+
+window {
+    width: 900px;
+    border-color: @window-frame;
+}
+
+mainbox {
+    children: [ dialog-box ];
+}
+
+dialog-box {
+    orientation: horizontal;
+    spacing: 14px;
+    padding: 0;
+    background-color: transparent;
+    children: [ content-box, qr-column ];
+}
+
+content-box {
+    orientation: vertical;
+    spacing: 8px;
+    padding: 0;
+    margin: 0;
+    background-color: transparent;
+    expand: true;
+    children: [ message, listview ];
+}
+
+message {
+    border: 1px;
+    background-color: transparent;
+    padding: 8px 10px;
+    margin: 0;
+}
+
+qr-column {
+    orientation: vertical;
+    spacing: 0;
+    padding: 4px;
+    background-color: transparent;
+    children: [ icon-current-entry ];
+    vertical-align: 0.5;
+    expand: false;
+    width: 328px;
+}
+
+icon-current-entry {
+    size: 280px;
+    expand: false;
+    padding: 18px;
+    border: 2px;
+    border-color: @window-frame;
+    border-radius: 10px;
+    background-color: @qr-card;
+    horizontal-align: 0.5;
+    vertical-align: 0.5;
+}
+
+listview {
+    expand: true;
+    lines: 8;
+    padding: 5px;
+    scrollbar: false;
+}
+
+inputbar {
+    enabled: false;
+}
+
+entry {
+    enabled: false;
+}

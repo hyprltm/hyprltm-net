@@ -1,0 +1,7 @@
+#!/bin/sh
+printf '%s\n' "$*" >> "$FONT_LOG"
+case "$*" in
+    *":charset=${FONT_MISSING_CODEPOINT:-__none__}"*) exit 0 ;;
+esac
+[ "${FONT_PRESENT:-}" = yes ] && printf 'Test Nerd Font\n'
+exit 0

@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+case "$*" in
+    "--colors no --escape yes --terse --fields TYPE,DEVICE device status")
+        printf 'wifi:wlan0\n' ;;
+    "--colors no --get-values WIFI general")
+        printf 'enabled\n' ;;
+    "-t -f WIFI-HW,WIFI radio")
+        printf 'enabled:enabled\n' ;;
+    "-t -f UUID,DEVICE connection show --active")
+        printf 'uuid-signal:wlan0\n' ;;
+    "--colors no --escape yes --terse --fields UUID,TYPE,DEVICE connection show --active")
+        printf 'uuid-signal:802-11-wireless:wlan0\n' ;;
+    "-e no -t -f 802-11-wireless.ssid,802-11-wireless.mode connection show uuid-signal")
+        printf '802-11-wireless.ssid:SignalNet\n802-11-wireless.mode:infrastructure\n' ;;
+    "-e no -g 802-11-wireless.ssid connection show uuid-signal")
+        printf 'SignalNet\n' ;;
+    "-e no -g 802-11-wireless-security.key-mgmt connection show uuid-signal") ;;
+    "-e no -g 802-11-wireless.hidden connection show uuid-signal")
+        printf 'no\n' ;;
+    "-e no -g 802-11-wireless-security.psk-flags connection show uuid-signal") ;;
+    "-s -g 802-11-wireless-security.psk connection show uuid-signal") ;;
+    "-e no -g connection.permissions connection show uuid-signal") ;;
+    "--colors no --escape no --terse --fields PERMISSION,VALUE general permissions")
+        printf 'org.freedesktop.NetworkManager.settings.modify.system:yes\n' ;;
+esac
+exit 0

@@ -1,0 +1,16 @@
+# Translation records are data: four prompt fragments intentionally end with a
+# space, which the parser preserves. Blank lines are not data.
+*.lang whitespace=-blank-at-eol
+
+# Fixture records are text data; one case ends with a space to test preservation.
+*.fixtures text eol=lf whitespace=-blank-at-eol,-blank-at-eof
+
+# A checkout is the program: a CRLF shebang breaks the ./ invocation, a CR in a
+# translation or config record is rejected, and a CR after an @import name becomes
+# part of the filename. Overriding is per attribute.
+*.sh text eol=lf
+*.lang text eol=lf
+*.conf.example text eol=lf
+*.rasi text eol=lf
+*.rasi.template text eol=lf
+*.tpl text eol=lf

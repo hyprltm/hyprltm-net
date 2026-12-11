@@ -1,0 +1,5 @@
+active|yes|0|yes|DUMP
+idle|no|0|yes|
+empty|yes|0|yes|
+failed|yes|1|yes|
+missing|yes|0|no|

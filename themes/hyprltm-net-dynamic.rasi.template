@@ -1,0 +1,41 @@
+// Input for matugen: render it to hyprltm-net-dynamic.rasi beside the installed
+// themes, and one wallpaper change repaints the whole interface. The generated
+// file loads the entry point by name, so it must stay in the same directory as
+// hyprltm-net.rasi, ltmnight.rasi, and hyprltm-net-layout.rasi.
+//
+// Colors come from Material roles. Warning and success have no role of their
+// own, so they borrow tertiary and primary from the same scheme. These tokens
+// stay opaque: the app applies ROFI_THEME_OPACITY to the rendered background,
+// the same way it does for wallust and Omarchy, so one setting controls the
+// transparency of every generated palette.
+//
+// The field and the row are separate surfaces: surface-container-high is the
+// field and secondary-container is the selected row, so a scheme can give them
+// different tones.
+@theme "hyprltm-net"
+
+* {
+    background: {{colors.surface.default.hex}};
+    foreground: {{colors.on_surface.default.hex}};
+
+    window-frame: {{colors.outline_variant.default.hex}};
+    search-field: {{colors.surface_container_high.default.hex}};
+    search-field-text: {{colors.on_surface.default.hex}};
+    selected-row: {{colors.secondary_container.default.hex}};
+    selected-row-text: {{colors.on_secondary_container.default.hex}};
+    scrollbar-track: {{colors.surface_container_highest.default.hex}};
+    scrollbar-handle: {{colors.outline.default.hex}};
+
+    prompt: {{colors.on_surface_variant.default.hex}};
+    placeholder: {{colors.on_surface_variant.default.hex}};
+
+    accent: {{colors.tertiary.default.hex}};
+
+    message-background: transparent;
+    message-border: {{colors.secondary.default.hex}};
+    message-text: {{colors.secondary.default.hex}};
+    error-message: {{colors.error.default.hex}};
+    warning-message: {{colors.tertiary.default.hex}};
+    success-message: {{colors.primary.default.hex}};
+    info-message: {{colors.secondary.default.hex}};
+}

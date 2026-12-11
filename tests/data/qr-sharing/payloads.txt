@@ -1,0 +1,8 @@
+personal payload escapes both values|reserved-ssid|wpa-psk|reserved-secret|no||WPA|escaped-ssid|escaped-secret|
+hidden network adds H:true|Home|wpa-psk|fixture|yes||WPA|Home|fixture|H:true;
+open network uses nopass and no password|Guest|none|empty|no||nopass|Guest||
+a hex-looking open name is quoted|Cafe|none|empty|no||nopass|"Cafe"||
+OWE uses nopass and no password|OpenNet|owe|empty|no||nopass|OpenNet||
+hex SSID is quoted and SAE maps to WPA|ABCD|sae|12345678|no||WPA|"ABCD"|12345678|
+a raw 64-hex PSK stays unquoted|Home|wpa-psk|0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef|no||WPA|Home|0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef|
+WEP key sets the type and the password|Old|none|empty|no|1234567890|WEP|Old|1234567890|
